@@ -360,6 +360,26 @@ def _check_graph(t: Template, reg: Registry, problems: List[Problem], draft: boo
             if g.concept_scheme not in t.vocabularies:
                 problems.append(Problem(where, f"graph.concept_scheme '{g.concept_scheme}' is not "
                                                f"in template.vocabularies {t.vocabularies}"))
+        if g.row_element:
+            # SPEC §2.4 — what tells one ROW's PropertyNode from its siblings':
+            # a node element of the PropertyNode the datamodel already has
+            if f.type not in ("term_list", "quantity_list") or g.verdict not in ("property",
+                                                                                 "vocabulary"):
+                problems.append(Problem(where, "graph.row_element is for a list box writing one "
+                                               "PropertyNode per row (term_list, quantity_list; "
+                                               "verdict property or vocabulary)"))
+            for element, scheme in g.row_element.items():
+                rule = reg.node_elements.get(element) or {}
+                if rule.get("em_json") != f"data.{element}" or \
+                        "PropertyNode" not in (rule.get("applies_to") or []):
+                    problems.append(Problem(where, f"graph.row_element '{element}' is not a node "
+                                                   f"element of PropertyNode in s3Dgraphy (node "
+                                                   f"datamodel {reg.node_datamodel_version}). "
+                                                   "Growing the datamodel is a decision."))
+                if scheme not in t.vocabularies:
+                    problems.append(Problem(where, f"graph.row_element '{element}': scheme "
+                                                   f"'{scheme}' is not in template.vocabularies "
+                                                   f"{t.vocabularies}"))
         if g.find:
             if f.type not in ("resource_ref_list", "record_ref_list"):
                 problems.append(Problem(where, "graph.find is for a reference list "

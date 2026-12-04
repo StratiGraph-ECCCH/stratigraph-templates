@@ -17,7 +17,7 @@
 
 record:
   template: iccd-us-2021
-  template_version: "4.1.0"   # quale versione della definizione ha seguito (SPEC §5)
+  template_version: "5.0.0"   # quale versione della definizione ha seguito (SPEC §5)
   status: revised              # lo stato del record (SPEC §5, em-record-status): già rielaborato
   uid: "01J9Z7QK4T8V2M6XW3B5Y0HRND"   # opaco, coniato da chi ha creato l'unità
 
@@ -65,7 +65,10 @@ record:
       biancastra (comuni), frammenti di intonaco dipinto (rari).
     componenti_organici: "Carboni sparsi (rari), radici recenti (comuni), frammenti ossei animali (rari)."
     consistenza: {concept: "https://w3id.org/extendedmatrix/vocab/us-consistenza/friabile", label: "friabile"}
-    colore: {label: "bruno chiaro (10YR 6/3)"}
+    # 5.0.0: COLORE è una lista di letture, ciascuna con la sua condizione
+    # (em-reading-condition): qui la lettura è quella asciutta, che il 10YR 6/3 dice
+    colore:
+      - {label: "bruno chiaro (10YR 6/3)", reading_condition: dry}
     misure:
       - {qualia: length, label: "lunghezza", value: "4,80", unit: "m"}
       - {qualia: width, label: "larghezza", value: "3,15", unit: "m"}

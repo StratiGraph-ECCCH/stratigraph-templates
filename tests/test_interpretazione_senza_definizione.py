@@ -79,7 +79,8 @@ def test_the_published_4_0_0_is_untouched(iccd_compiled):
     old = json.loads((Path(__file__).resolve().parents[1] / "dist/schede/iccd-us-2021/4.0.0.json")
                      .read_text(encoding="utf-8"))
     assert "fallback" not in old["recipe"]["fields"]["interpretazione"]
-    assert iccd_compiled["header"]["version"] == "4.1.0"
+    # 5.0.0 (COLORE, the readings moist and dry) keeps the fallback
+    assert iccd_compiled["header"]["version"] == "5.0.0"
 
 
 # ── the synonyms (skos:altLabel) ─────────────────────────────────────────────

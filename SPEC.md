@@ -220,7 +220,7 @@ of FLOTTAZIONE) and it cannot recur, by construction.
 | `integer`, `decimal` | number | |
 | `date` | `YYYY-MM-DD` | |
 | `term` | `{concept: <uri>, label: <str>}` | **a concept**, not a string (§3) |
-| `term_list` | list of the above | |
+| `term_list` | list of the above | a row may also carry the node elements its box declares in `row_element` (§2.4): COLORE `{concept, label, reading_condition}` |
 | `choice` | string = `options[].value` | mutually exclusive tick boxes |
 | `checkbox` | boolean | a single box |
 | `unit_ref_list` | list of unit ids | the relationship boxes (§2, verdict `edge`) |
@@ -453,6 +453,7 @@ is always something the datamodel already has, never a convention of a reader.
 | `accepts: [<qualia>]` | a `quantity_list` | the qualia a row may declare: a PropertyNode of one of them is this box's (`height` → MISURE). Checked against the qualia of the snapshot. Two boxes of one definition should not accept the same quale |
 | `where: {<key>: <value>}` | a `node` verdict | what the node carries in em.json `data` to be THIS box's: it is found only among the nodes that carry it, and created carrying it. For a place, the pair `kind` + `level` of the LocationNodeGroup (s3Dgraphy nodes 1.6.39/1.6.43, the values named in the module **em-place-level**: `sito`, `area`, `saggio`, `settore`, `quadrato`, `ambiente`) |
 | `sub_epoch_of: <field>` | a `node` verdict on an EpochNode | the epoch is a SUB-EPOCH (`has_sub_epoch`) of the epoch of that other box. When this box has a value the unit's `has_first_epoch` goes to it, and the other box is reached through `has_sub_epoch`; when it is empty the other box keeps the unit's edge (§9.3, `yields_to`). With the other box empty, the sub-epoch is found by name among the sub-epochs of any epoch, and created only under one |
+| `row_element: {<element>: {scheme: <id>}}` | a `term_list` or `quantity_list` writing one PropertyNode per row (verdict `property` or `vocabulary`) | what tells one ROW's PropertyNode from the other rows' of the same quale: a node element of PropertyNode (`data.<element>`), its value a concept KEY of the scheme. The row carries it beside its value (`$item.<element>`), the node is created carrying it. The element must be declared by the snapshot for PropertyNode, the scheme must be in `template.vocabularies`. A row without it is a value whose discriminant is not said |
 | `find: [name, url]` | `resource_ref_list`, `record_ref_list` | how a cited node is found, in order. In EM a document is cited by its NAME (D.nn); a name is never created by a sheet — the door numbers documents — while a url still creates the document as before |
 
 The ICCD US 2021 (3.0.0) uses all four: PERIODO reads the parent epoch and FASE
@@ -461,6 +462,15 @@ SAGGIO, SETTORE, QUADRATO `{kind: study, level: …}`, AMBIENTE
 `{kind: functional, level: ambiente}` — a room is a place that answers «where»,
 not a Functional Unit that answers «what», and IDENTIFICATIVO keeps the
 Functional Unit alone.
+
+The ICCD US 2021 **5.0.0** (E.D., 4 December 2026) adds `row_element`: COLORE is a
+list of readings, each a value and the condition of the sample it was read in —
+«7.5YR 4/3 allo stato umido, 10YR 6/3 allo stato asciutto». There stays ONE quale,
+`color`; each row is a PropertyNode `color` with `data.reading_condition` (s3Dgraphy
+nodes 1.6.58, the module **em-reading-condition**: `moist`, `dry`), so the moist and
+the dry colour are two nodes a reader tells apart, never «undecided». Two qualia
+(`color_moist`, `color_dry`, as QUOTE's rows are told apart) was the other form; it
+was not chosen.
 
 ### 2.5 · `anchors` — the acts a box hangs on
 
@@ -979,7 +989,10 @@ What a form and a sheet need, exactly as it is in the definition: `identity` (hu
 key, `pattern`, resolved `unit_field`, UID policy), `provenance`, `paragraphs`,
 `fields` (type, `required`, `repeatable`, `recorded_in`, `max_len`, labels **in every
 declared language**, `help`, `options`, `vocabulary`, `note`, and the paragraph it
-belongs to), `sheet` as it is, `notes`. No fallback labels: if a language is
+belongs to; `row_elements: {<element>: {scheme}}` when the binding declares
+`row_element` (§2.4), so a widget offers the element beside each row's value and a
+sheet rebuilt from the compiled form prints it — COLORE's «(asciutto)»), `sheet` as
+it is, `notes`. No fallback labels: if a language is
 declared, it is there.
 
 ### 9.3 · The ontological half — the recipe
@@ -1148,7 +1161,10 @@ demos, the unit type is still open (no `node_type` field).
 `resolve.$node.find.data` and into the `add_node`'s `data`; `sub_epoch_of` puts
 `sub_epoch_of: $field.<id>.node` in the find, an `add_edge has_sub_epoch` (when
 created) in the steps and `yields_to: <id>` on the other entry; `accepts` is
-`property.accepts`; `find` becomes `resolve.$node.find.any` (or `$item`'s for an
+`property.accepts`; `row_element` puts `<element>: $item.<element>` in the
+`add_node`'s `data` and `property.row_element.<element>: {scheme, em_json, from}`
+in the entry (a row whose `$item.<element>` is missing writes no such key);
+`find` becomes `resolve.$node.find.any` (or `$item`'s for an
 edge box). The
 compiler instead **refuses** what is inconsistent: an `attaches_to: property:<x>`
 that no field produces, a name with no em.json spelling, an edge that is deprecated or
@@ -1181,6 +1197,6 @@ now part of the format. Since 3.0.0 the discriminants of §2.4–§2.5 make them
 confirmation rather than the only way to know: a reader without a sign reads a
 box by its discriminant — a place by its `kind` + `level`, PERIODO as the parent
 of the unit's first epoch when that epoch has one (FASE the child), a quale by
-`accepts`, an act by its `act_kind` — and only when two nodes still answer does
+`accepts`, a row by its `row_element`, an act by its `act_kind` — and only when two nodes still answer does
 it say «undecided». A node with neither a sign nor a discriminant of this box
 is read with the LENS (same quale, nobody else's sign) and says so.

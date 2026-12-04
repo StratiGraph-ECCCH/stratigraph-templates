@@ -1,0 +1,31 @@
+# Modulo ORIGINATO: la condizione del campione quando se ne legge una qualità
+# (E.D., 4 dic 2026, MICRO il colore letto umido o asciutto, forma (b) del
+# referto «i suggerimenti, i vocabolari e l'interpretazione», decisione 3).
+# Resta UNA qualia `color`; la condizione è un elemento della PropertyNode,
+# data.reading_condition = la CHIAVE del concetto (s3Dgraphy node datamodel
+# 1.6.58). Due PropertyNode `color` della stessa unità sono distinte quando la
+# loro condizione è diversa. In RDF il concetto è il tipo (crm:P2_has_type)
+# dell'atto di osservazione (crmsci:S4_Observation) che ha letto il valore
+# (em_qualia_types 1.6.22).
+scheme:
+  id: em-reading-condition
+  authority: Extended Matrix
+  origin: originated
+  version: "0.1.0"
+  lifecycle: proposed
+  curators: ["@zalmoxes-laran"]
+  labels:
+    it: "Condizione di lettura del campione (umido, asciutto — Extended Matrix)"
+    en: "Reading condition of the sample (moist, dry — Extended Matrix)"
+  status: resolvable
+  uri: "https://w3id.org/extendedmatrix/vocab/reading-condition/"
+  license: "CC BY 4.0"
+  attribution: "Extended Matrix — vocabolario originato in StratiGraph WP3 (CNR-ISPC), deciso da E. Demetrescu il 4 dic 2026; termini dalle norme di descrizione del suolo (USDA Soil Survey Manual, FAO Guidelines for soil description), definizioni scritte qui."
+  resolve:
+    kind: skos_file
+    path: "vocabularies/skos/reading-condition.ttl"
+  note: >
+    Due concetti, moist e dry: i due stati in cui le norme di descrizione del
+    suolo chiedono il colore Munsell. Non aggiunti: «saturo» o «inzuppato»
+    (nessuna scheda a portata li chiede), una condizione di luce (è un'altra
+    cosa: l'illuminazione, non lo stato del campione).

@@ -144,6 +144,12 @@ class GraphBinding:
     #: UNIT when the unit has no <x> to attach to (SPEC §2.6, E.D. 30 Nov 2026:
     #: an interpretation without a definition is accepted). None = refused.
     fallback_property: Optional[str] = None
+    #: a LIST box writing one PropertyNode per row: the node elements each ROW
+    #: carries beside its value, element → the scheme its value is a concept
+    #: key of — `{reading_condition: em-reading-condition}`: COLORE's rows are
+    #: the moist and the dry colour, two PropertyNodes `color` told apart by
+    #: data.reading_condition (SPEC §2.4, E.D. 4 Dec 2026)
+    row_element: Dict[str, str] = dc_field(default_factory=dict)
 
 
 @dataclass
@@ -213,6 +219,16 @@ class Field:
     #: «incomplete because something is missing». Neither implies the other.
     recorded_in: str = RECORDED_IN_UNKNOWN
     note: Optional[str] = None          # divergence from a local tool, in the datum itself
+    #: what a ROW says beside its value, element → scheme (SPEC §2.4
+    #: `row_element`): from the graph binding, or from the compiled visual
+    #: half (`row_elements`) where the binding is not read back
+    _row_elements: Dict[str, str] = dc_field(default_factory=dict, repr=False)
+
+    @property
+    def row_elements(self) -> Dict[str, str]:
+        if self.graph is not None and self.graph.row_element:
+            return dict(self.graph.row_element)
+        return dict(self._row_elements)
 
     def label(self, lang: str) -> str:
         return label_of(self.labels, lang, f"field '{self.id}'")

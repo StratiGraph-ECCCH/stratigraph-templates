@@ -1,0 +1,53 @@
+# Reading condition — modulo SKOS originato in Extended Matrix (em-reading-condition, 0.1.0).
+#
+# PERCHE' ESISTE. Il colore di un deposito cambia con l'acqua che contiene: la
+# stessa terra è 7.5YR 4/3 umida e 10YR 6/3 asciutta, e una scheda che scrive
+# «il colore» senza dire in che stato l'ha letto scrive un dato a metà. E.D., 4
+# dic 2026 (MICRO il colore letto umido o asciutto): resta UNA qualia `color`, e
+# lo stato del campione al momento della lettura è un elemento della
+# PropertyNode, `data.reading_condition` = la CHIAVE di un concetto di questo
+# modulo (s3Dgraphy node datamodel 1.6.58). Due colori della stessa unità, uno
+# umido e uno asciutto, sono due PropertyNode `color` distinte da questo
+# elemento. In RDF il concetto è il tipo (crm:P2_has_type) dell'atto di
+# osservazione che ha letto il valore (em_qualia_types 1.6.22).
+#
+# Vale per qualunque qualia letta su un campione in una condizione; oggi la
+# usa solo il colore.
+#
+# DA DOVE VENGONO I TERMINI. Dalle norme di descrizione del suolo che chiedono
+# il colore Munsell in due stati, e dal frasario di StratiField (A28). Le
+# definizioni sono scritte qui.
+
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix em:   <https://w3id.org/extendedmatrix/vocab/reading-condition/> .
+
+em: a skos:ConceptScheme ;
+    dct:title "Reading condition"@en ;
+    dct:title "Condizione di lettura"@it ;
+    dct:description "The condition of the sample when a quality was read on it — moist or dry, for a colour. The key of a concept is the value of a PropertyNode's data.reading_condition; in RDF, the type (P2 has type) of the observation that read the value."@en ;
+    dct:creator "Extended Matrix — StratiGraph WP3, CNR-ISPC" ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionInfo "0.1.0" ;
+    dct:issued "2026-12-04"^^<http://www.w3.org/2001/XMLSchema#date> ;
+    skos:hasTopConcept em:moist, em:dry .
+
+em:moist a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:prefLabel "umido"@it ; skos:prefLabel "moist"@en ;
+    skos:altLabel "allo stato umido"@it ; skos:altLabel "bagnato"@it ; skos:altLabel "inumidito"@it ;
+    skos:altLabel "wet"@en ;
+    skos:definition "Il campione è letto con l'acqua che trattiene, o inumidito finché il colore non cambia più: lo stato in cui di norma si legge il colore Munsell di un deposito sul campo."@it ;
+    skos:definition "The sample is read with the water it holds, or moistened until its colour no longer changes: the condition in which the Munsell colour of a deposit is normally read in the field."@en ;
+    dct:source "USDA NRCS, Soil Survey Manual (Handbook 18, 2017), «Soil Color»: il colore si registra allo stato umido e, quando serve, allo stato asciutto" ;
+    dct:source "FAO, Guidelines for soil description (4ª ed., 2006), «Soil colour»: colore della matrice umido e asciutto" ;
+    dct:source "StratiGraph, frasario di StratiField, A28: «Il colore dell'unità 2404 allo stato umido è Munsell 7.5YR 4/3»" .
+
+em:dry a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:prefLabel "asciutto"@it ; skos:prefLabel "dry"@en ;
+    skos:altLabel "allo stato asciutto"@it ; skos:altLabel "secco"@it ;
+    skos:definition "Il campione è letto asciutto all'aria: di solito più chiaro, con un value Munsell più alto, dello stesso campione umido."@it ;
+    skos:definition "The sample is read air-dry: usually lighter, with a higher Munsell value, than the same sample moist."@en ;
+    dct:source "USDA NRCS, Soil Survey Manual (Handbook 18, 2017), «Soil Color»: il colore si registra allo stato umido e, quando serve, allo stato asciutto" ;
+    dct:source "FAO, Guidelines for soil description (4ª ed., 2006), «Soil colour»: colore della matrice umido e asciutto" ;
+    dct:source "StratiGraph, frasario di StratiField, A28: «… allo stato asciutto è 10YR 6/3»" .

@@ -91,6 +91,28 @@ def _term_label(
     return word
 
 
+def _row_elements(field: Field, item: Any, lang: str, vocab: Optional[Vocabularies]) -> str:
+    """What a row says beside its value (SPEC §2.4 `row_element`): COLORE's
+    «(asciutto)». The value is a concept KEY of the scheme; shown by its label
+    in ``lang``, the key itself when the scheme does not resolve it."""
+    if not isinstance(item, dict) or not field.row_elements:
+        return ""
+    said = []
+    for element, scheme_id in field.row_elements.items():
+        key = str(item.get(element) or "").strip()
+        if not key:
+            continue
+        label = key
+        scheme = vocab.schemes.get(scheme_id) if vocab is not None else None
+        if scheme is not None and scheme.uri:
+            try:
+                label = (vocab.concepts(scheme_id).get(scheme.uri + key) or {}).get(lang) or key
+            except VocabularyError:
+                pass
+        said.append(label)
+    return f" ({', '.join(said)})" if said else ""
+
+
 def _value_html(
     field: Field,
     value: Any,
@@ -127,7 +149,8 @@ def _value_html(
 
     if t in ("term", "term_list"):
         items = _as_list(value)
-        labels = [_term_label(field, i, lang, vocab, trace) for i in items]
+        labels = [_term_label(field, i, lang, vocab, trace) + _row_elements(field, i, lang, vocab)
+                  for i in items]
         text = " · ".join(labels)
         if mode == "form":
             return (

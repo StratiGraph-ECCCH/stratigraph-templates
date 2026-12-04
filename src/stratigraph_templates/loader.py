@@ -48,7 +48,7 @@ _GRAPH_KEYS = {
     "verdict", "node_type", "node_types", "edge_type", "direction", "qualia",
     "property_name", "attaches_to", "target", "note", "blocked_on",
     "accepts", "where", "sub_epoch_of", "find", "concept_scheme",
-    "fallback_property",
+    "fallback_property", "row_element",
 }
 _ANCHOR_KEYS = {"node_type", "edge_type", "direction", "where", "scope", "match", "note"}
 _CELL_KEYS = {"field", "block", "block_labels", "rows", "w", "label", "rotated", "style"}
@@ -98,7 +98,23 @@ def _graph(doc: Any, where: str) -> GraphBinding:
         find=[str(x) for x in (doc.get("find") or [])],
         concept_scheme=doc.get("concept_scheme"),
         fallback_property=doc.get("fallback_property"),
+        row_element=_row_element(doc.get("row_element"), f"{where}.graph.row_element"),
     )
+
+
+def _row_element(doc: Any, where: str) -> Dict[str, str]:
+    """`row_element: {<element>: {scheme: <id>}}` — or `{<element>: <id>}`."""
+    if doc is None:
+        return {}
+    if not isinstance(doc, dict):
+        raise TemplateSyntaxError(f"{where}: must be a mapping element → {{scheme: <id>}}")
+    out: Dict[str, str] = {}
+    for k, v in doc.items():
+        scheme = v.get("scheme") if isinstance(v, dict) else v
+        if not scheme:
+            raise TemplateSyntaxError(f"{where}.{k}: says no scheme")
+        out[str(k)] = str(scheme)
+    return out
 
 
 def _anchors(doc: Any) -> Dict[str, Anchor]:
@@ -308,7 +324,7 @@ def parse_template(doc: Dict[str, Any], path: Optional[str] = None) -> Template:
 #: the keys of a compiled field (SPEC §9.2) that are not keys of a definition's
 #: field: `paragraph` is said by the paragraphs, `provisional` by the schemes,
 #: `concept_vocabulary` by the graph binding (SPEC §2.6), which is not read back
-_COMPILED_ONLY_FIELD_KEYS = {"paragraph", "concept_vocabulary"}
+_COMPILED_ONLY_FIELD_KEYS = {"paragraph", "concept_vocabulary", "row_elements"}
 _VOCABULARY_REF_KEYS = {"scheme", "binding", "level_expr"}
 
 
@@ -355,7 +371,15 @@ def template_from_compiled(doc: Dict[str, Any]) -> Template:
     }
     if vis.get("sheet") is not None:
         t["sheet"] = vis["sheet"]
-    return parse_template({"template": t})
+    out = parse_template({"template": t})
+    # SPEC §2.4: the row elements are said in the visual half (the binding is not)
+    rows = {f.get("id"): f.get("row_elements") for f in vis.get("fields") or []
+            if isinstance(f, dict) and isinstance(f.get("row_elements"), dict)}
+    for field in out.fields:
+        if rows.get(field.id):
+            field._row_elements = {str(k): str((v or {}).get("scheme") if isinstance(v, dict) else v)
+                                   for k, v in rows[field.id].items()}
+    return out
 
 
 def load_template(path: str | Path) -> Template:

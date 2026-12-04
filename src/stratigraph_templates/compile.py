@@ -143,6 +143,10 @@ def _visual(t: Template) -> Dict[str, Any]:
             # (a picker beside the text: the term of a definition)
             "concept_vocabulary": ({"scheme": f.graph.concept_scheme}
                                    if f.graph and f.graph.concept_scheme else None),
+            # SPEC §2.4 `row_element`: what each row carries beside its value
+            # (COLORE: reading_condition, a key of em-reading-condition), so a
+            # widget offers it and a printed sheet says it
+            "row_elements": ({k: {"scheme": v} for k, v in f.row_elements.items()} or None),
             "provenance": dataclasses.asdict(f.provenance) if f.provenance else None,
             "note": f.note,
         }))
@@ -462,6 +466,11 @@ def _property_steps(ctx: _Ctx, f: Field, property_type: str, anchor: str,
         if registered:
             defaults["$item.qualia"] = property_type
         data["units"] = "$item.unit"
+    rows = dict(f.graph.row_element) if f.graph and f.graph.row_element and each else {}
+    for element in rows:
+        # SPEC §2.4: each row carries its discriminant, a node element of the
+        # PropertyNode (COLORE: data.reading_condition = moist | dry)
+        data[element] = f"$item.{element}"
     described_by = _described(ctx, property_type) if f.type not in LIST_TYPES else None
     term_of = _term_element(ctx, property_type) if f.type == "term" else None
     if term_of:
@@ -500,6 +509,9 @@ def _property_steps(ctx: _Ctx, f: Field, property_type: str, anchor: str,
                         {"scheme": f.vocabulary.scheme if f.vocabulary else None,
                          "em_json": term_of["em_json"], "node": "$prop", "from": "$value"}
                         if term_of else None),
+            "row_element": ({element: {"scheme": scheme, "em_json": f"data.{element}",
+                                       "from": f"$item.{element}"}
+                             for element, scheme in rows.items()} or None),
         }),
     }
     if defaults:

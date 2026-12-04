@@ -4,6 +4,46 @@ The version of the DEFINITION (SPEC §1.1), not of the standard (`standard.versi
 stays «2021»). Old versions stay in `dist/schede/iccd-us-2021/`: a record
 compiled with one of them is read back with that one (SPEC §9.4).
 
+## 5.0.0 — 4 December 2026 · the colour read moist or dry
+
+Decided by E.D. on 4 December 2026 (MICRO il colore letto umido o asciutto):
+the condition a colour was read in is a field of the PropertyNode — form (b)
+of the report «i suggerimenti, i vocabolari e l'interpretazione», decision 3.
+There stays ONE quale `color`; no `color_moist` / `color_dry`. MAJOR: the
+value of COLORE goes from one term to a list, so a record 4.1.0 would read
+back differently.
+
+- **COLORE is a list of readings** (`type: term_list`, `repeatable: true`):
+  each row a value (a term of iccd-us-colore / em-us-colore, or a Munsell
+  reading as a word) and its condition, `reading_condition: moist | dry`, a
+  concept key of the new module **em-reading-condition** 0.1.0
+  (ExtendedMatrix/vocabularies; «umido» / «asciutto», with «bagnato»,
+  «secco», «allo stato umido», «allo stato asciutto» as altLabels).
+- **One PropertyNode `color` per row**, carrying `data.reading_condition`
+  (s3Dgraphy node datamodel 1.6.58, qualia 1.6.22): the new binding key
+  `row_element: {reading_condition: {scheme: em-reading-condition}}` (SPEC
+  §2.4). The recipe puts `reading_condition: $item.reading_condition` in the
+  node's data and says it in `property.row_element`. The moist and the dry
+  colour of one unit are two nodes a reader tells apart; the s3Dgraphy merger
+  never merges them.
+- `template.vocabularies` gains em-reading-condition.
+- The printed sheet shows the condition beside each value: «bruno chiaro
+  (10YR 6/3) (asciutto)».
+- A row without a condition is a colour whose condition is not said: no key
+  is written.
+- This closes the «Not done» of 4.1.0 below.
+
+**For StratiField** (and EMStudio): a COLORE value is now a LIST. The phrase
+kit's A28 («… allo stato umido è …; allo stato asciutto è …») gives two rows,
+each with its condition, and two PropertyNodes `color`; reading back, a
+PropertyNode `color` goes to the row of its `data.reading_condition`. A
+record 4.1.0 (one term) is read with 4.1.0 (SPEC §9.4); a reader that migrates
+it makes it a list of one row without a condition.
+
+The snapshot of the datamodel was re-taken from the s3Dgraphy checkout next
+door (node datamodel 1.6.58, qualia 1.6.22), not from PyPI: no s3dgraphy dev
+with them is published yet.
+
 ## 4.1.0 — 4 December 2026 · an interpretation without a definition
 
 Decided by E.D. on 30 November 2026: an interpretation without a definition is

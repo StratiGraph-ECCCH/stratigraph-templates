@@ -58,7 +58,14 @@ template:
   # 4.1.0 (2026-12-04, decisione di E.D. del 30 nov) = un'INTERPRETAZIONE senza
   # definizione è accettata (`fallback_property: interpretation`): MINOR, un
   # record 4.0.0 si rilegge uguale, e ciò che la 4.0.0 rifiutava ora atterra.
-  version: "4.1.0"
+  # 5.0.0 (2026-12-04, decisione di E.D. del 4 dic, MICRO il colore letto umido
+  # o asciutto) = COLORE è una LISTA DI LETTURE: ogni riga un valore Munsell (o
+  # un termine) e la sua condizione, umido o asciutto (`row_element:
+  # reading_condition`, modulo em-reading-condition), cioè una PropertyNode
+  # `color` per riga con data.reading_condition (s3Dgraphy nodes 1.6.58,
+  # qualia 1.6.22). MAJOR: il valore di COLORE passa da un termine a una lista,
+  # un record 4.1.0 si rileggerebbe diversamente.
+  version: "5.0.0"
   standard:
     authority: ICCD
     code: US
@@ -108,6 +115,8 @@ template:
     - em-place-level
     - em-documentation-act
     - em-record-status
+    # 5.0.0: la condizione in cui si legge il colore (umido, asciutto)
+    - em-reading-condition
 
   # 3.0.0 (SPEC §2.5) · gli ATTI della documentazione dell'unità: E.D., 17 nov
   # 2026, «rilevamento e rielaborazione sono atti da tracciare» — autore e data,
@@ -505,14 +514,24 @@ template:
 
     - id: colore
       labels: {it: "COLORE", en: "COLOUR"}
-      type: term
+      type: term_list
       recorded_in: trench
       # Base A · tools.py:402 — SPOKEN_FIELDS["colore"], frase «il colore è».
+      repeatable: true
       vocabulary:
         scheme: iccd-us-colore
       graph:
         verdict: vocabulary
         qualia: color
+        # 5.0.0 (E.D., 4 dic 2026): ogni riga è una LETTURA, il valore e la
+        # condizione del campione in cui è letto — «7.5YR 4/3 allo stato umido,
+        # 10YR 6/3 allo stato asciutto». Una PropertyNode `color` per riga,
+        # distinta dalle altre da data.reading_condition (SPEC §2.4).
+        row_element:
+          reading_condition: {scheme: em-reading-condition}
+        note: "Una qualia sola, `color`; la condizione (umido, asciutto) è un elemento della
+               PropertyNode, non un'altra qualia (s3Dgraphy nodes 1.6.58). Una riga senza
+               condizione è un colore di cui lo stato non è detto."
 
     - id: misure
       labels: {it: "MISURE", en: "MEASUREMENTS"}

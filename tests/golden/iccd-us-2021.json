@@ -3,7 +3,7 @@
   "format_version": "1",
   "header": {
     "id": "iccd-us-2021",
-    "version": "4.1.0",
+    "version": "5.0.0",
     "standard": {
       "authority": "ICCD",
       "code": "US",
@@ -185,9 +185,18 @@
         "version": "0.1.0",
         "uri": "https://w3id.org/extendedmatrix/vocab/record-status/",
         "license": "CC BY 4.0"
+      },
+      {
+        "id": "em-reading-condition",
+        "authority": "Extended Matrix",
+        "status": "resolvable",
+        "origin": "originated",
+        "version": "0.1.0",
+        "uri": "https://w3id.org/extendedmatrix/vocab/reading-condition/",
+        "license": "CC BY 4.0"
       }
     ],
-    "digest": "sha256:5905e0bdae5bd01b4f87612e2ac44439476f48a81bc03b63ba5095f9a2c92225"
+    "digest": "sha256:7741b9ac190b00cf41328e0439f05d11a044e3ad33546fb8bd52a3b8afdb3b2e"
   },
   "visual": {
     "identity": {
@@ -727,9 +736,9 @@
       {
         "id": "colore",
         "paragraph": "definizione_fisica",
-        "type": "term",
+        "type": "term_list",
         "required": false,
-        "repeatable": false,
+        "repeatable": true,
         "recorded_in": "trench",
         "labels": {
           "it": "COLORE",
@@ -738,6 +747,11 @@
         "vocabulary": {
           "scheme": "iccd-us-colore",
           "provisional": "em-us-colore"
+        },
+        "row_elements": {
+          "reading_condition": {
+            "scheme": "em-reading-condition"
+          }
         }
       },
       {
@@ -3169,7 +3183,7 @@
       },
       "colore": {
         "verdict": "vocabulary",
-        "each": false,
+        "each": true,
         "resolve": {
           "$prop": {
             "mint": true
@@ -3183,9 +3197,10 @@
                 "id": "$prop",
                 "node_type": "property",
                 "name": "color",
-                "description": "$value.concept",
+                "description": "$item.concept",
                 "data": {
-                  "property_type": "color"
+                  "property_type": "color",
+                  "reading_condition": "$item.reading_condition"
                 }
               }
             }
@@ -3201,7 +3216,14 @@
         ],
         "property": {
           "property_type": "color",
-          "registered_qualia": true
+          "registered_qualia": true,
+          "row_element": {
+            "reading_condition": {
+              "scheme": "em-reading-condition",
+              "em_json": "data.reading_condition",
+              "from": "$item.reading_condition"
+            }
+          }
         },
         "scheme": "iccd-us-colore",
         "provisional": "em-us-colore"
