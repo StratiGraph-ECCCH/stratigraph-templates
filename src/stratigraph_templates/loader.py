@@ -48,6 +48,7 @@ _GRAPH_KEYS = {
     "verdict", "node_type", "node_types", "edge_type", "direction", "qualia",
     "property_name", "attaches_to", "target", "note", "blocked_on",
     "accepts", "where", "sub_epoch_of", "find", "concept_scheme",
+    "fallback_property",
 }
 _ANCHOR_KEYS = {"node_type", "edge_type", "direction", "where", "scope", "match", "note"}
 _CELL_KEYS = {"field", "block", "block_labels", "rows", "w", "label", "rotated", "style"}
@@ -96,6 +97,7 @@ def _graph(doc: Any, where: str) -> GraphBinding:
         sub_epoch_of=doc.get("sub_epoch_of"),
         find=[str(x) for x in (doc.get("find") or [])],
         concept_scheme=doc.get("concept_scheme"),
+        fallback_property=doc.get("fallback_property"),
     )
 
 

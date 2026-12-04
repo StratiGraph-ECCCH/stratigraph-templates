@@ -394,6 +394,48 @@ def _described(ctx: _Ctx, name: str) -> Optional[str]:
     return None
 
 
+def _fallback(ctx: _Ctx, f: Field, host: str) -> Dict[str, Any]:
+    """What a box `attaches_to: property:<x>` writes when the unit has no <x>
+    (`fallback_property`, SPEC §2.6): a PropertyNode of its own ON THE UNIT,
+    its value in `description` and `data.value` — the PropertyNode
+    `interpretation` that s3dgraphy.definition reads as the interpretation
+    «when the definition has none». Not a `definition` with an empty value:
+    that reader takes a description without a value as the DEFINITION (the EM
+    writer that keeps the value in the description), and the interpretation
+    would be read as what the unit is.
+
+    `when: unresolved:<host>` — the host neither minted by its box in this
+    record nor already on the unit. `moves_to_host`: once the host exists, the
+    text goes on it (`update_field` description, as the box's own step) and
+    this node is removed — one interpretation, in one place."""
+    g = f.graph
+    where = f"field '{f.id}'"
+    if not (g.attaches_to or "").startswith("property:"):
+        ctx.problems.append(f"{where}: fallback_property without attaches_to: property:<name> "
+                            f"(there is no host to fall back from)")
+    name = str(g.fallback_property)
+    if name == (g.attaches_to or "").split(":", 1)[-1]:
+        ctx.problems.append(f"{where}: fallback_property '{name}' is the host itself")
+    prop = ctx.node(PROPERTY_CLASS, where)
+    ctx.edge(PROPERTY_EDGE, where)
+    value = _value_ref(f)
+    return {
+        "when": f"unresolved:{host}",
+        "resolve": {"$prop": {"mint": True}},
+        "steps": [
+            {"emit": {"op": "add_node", "node": {
+                "id": "$prop", "node_type": prop["node_type"], "name": name,
+                "description": value,
+                "data": {"property_type": name, "value": value}}}},
+            {"emit": {"op": "add_edge", "edge_type": PROPERTY_EDGE,
+                      "source": "$unit", "target": "$prop"}},
+        ],
+        "property": {"property_type": name,
+                     "registered_qualia": name in ctx.reg.qualia},
+        "moves_to_host": True,
+    }
+
+
 def _term_element(ctx: _Ctx, property_type: str) -> Optional[Dict[str, Any]]:
     """The node element of a PropertyNode that holds the TERM of the property
     `property_type` (`concept`, `applies_when: {property_type: definition}`,
@@ -578,6 +620,8 @@ def _entry(ctx: _Ctx, f: Field) -> Dict[str, Any]:
             out = {**base, "each": False, "steps": [
                 {"emit": {"op": "update_field", "node_id": anchor, "field": name,
                           "value": _value_ref(f)}}]}
+            if g.fallback_property:
+                out["fallback"] = _fallback(ctx, f, anchor)
         else:
             out = {**base, **_property_steps(ctx, f, name, anchor,
                                              registered=bool(g.qualia) or name in ctx.reg.qualia)}

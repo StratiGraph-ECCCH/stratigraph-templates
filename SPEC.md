@@ -534,8 +534,25 @@ Two keys of the graph binding say it, both from what the datamodel already has
   box writes the description of the PropertyNode another box mints
   (`update_field` on `$field.<id>.prop`, `after: [<id>]`). That other box then
   writes its value in `data.value` too (`property.described_by`), so the two
-  places are two texts. A reader refuses the interpretation while there is no
-  definition: it has nowhere to go.
+  places are two texts.
+- **`fallback_property: <name>`** beside `attaches_to: "property:<x>"` (E.D.,
+  30 November 2026: «an interpretation without a definition is accepted»;
+  ICCD US 2021 4.1.0, es-ue-demo 0.3.0): when the unit has no <x> — neither
+  minted by its box in this record nor already on the unit — the box writes a
+  PropertyNode `<name>` of its own ON THE UNIT, its text in `description` and
+  `data.value`. Compiled into the entry's `fallback` `{when:
+  "unresolved:$field.<id>.prop", resolve, steps, property, moves_to_host:
+  true}`; the entry's own steps are unchanged, so a reader that ignores
+  `fallback` still refuses rather than writing elsewhere. `moves_to_host`:
+  once <x> exists, the text goes on it (the entry's own `update_field`) and
+  the fallback node is removed — one interpretation, in one place. For the
+  definition the name is `interpretation`: the PropertyNode the sheets up to
+  3.0.0 wrote, which `s3dgraphy.definition` reads as the interpretation «when
+  the definition has none». **Not** a `definition` with an empty value: that
+  reader takes a description without a value as the DEFINITION (the EM writer
+  that keeps the value in the description), and the interpretation would be
+  read as what the unit is. Without `fallback_property` a reader refuses the
+  interpretation while there is no definition: it has nowhere to go.
 
 A **`term` box** whose `property_name` is a property carrying its term as an
 element (the definition) writes the concept whole in `data.concept` and its
@@ -547,7 +564,7 @@ deprecated element is read by those who find it and never compiled as a target
 (the registry carries `deprecated`; a box with that `property_name` becomes
 the PropertyNode). The PropertyNode `interpretation` the sheets up to ICCD US
 2021 3.0.0 wrote is read as the interpretation when the definition has none,
-and is no longer written.
+and is written again only as the `fallback` above (4.1.0).
 
 ## 3 · The vocabulary, and alignment across countries
 
@@ -991,7 +1008,8 @@ An entry has **steps**; a step `emit`s an operation in the exact wire form (that
 | `$record.status` | the record's `status` (§5) |
 | `$anchor.<nome>` | an anchor: defined in `recipe.anchors` (§2.5), or named and not defined (see `open`) |
 
-`when` on a step says when to send it, and it has four values:
+`when` on a step says when to send it, and it has four values (a fifth,
+`unresolved:<ref>`, is said by an entry's `fallback` block as a whole, §2.6):
 
 | `when` | send the step only if |
 |---|---|

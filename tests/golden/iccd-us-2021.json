@@ -3,7 +3,7 @@
   "format_version": "1",
   "header": {
     "id": "iccd-us-2021",
-    "version": "4.0.0",
+    "version": "4.1.0",
     "standard": {
       "authority": "ICCD",
       "code": "US",
@@ -37,7 +37,7 @@
         "authority": "Extended Matrix",
         "status": "resolvable",
         "origin": "originated",
-        "version": "0.1.0",
+        "version": "0.1.1",
         "uri": "https://w3id.org/extendedmatrix/vocab/us-definizione/",
         "license": "CC BY 4.0",
         "unverified_languages": [
@@ -64,7 +64,7 @@
         "authority": "Extended Matrix",
         "status": "resolvable",
         "origin": "originated",
-        "version": "0.1.0",
+        "version": "0.1.1",
         "uri": "https://w3id.org/extendedmatrix/vocab/us-consistenza/",
         "license": "CC BY 4.0",
         "unverified_languages": [
@@ -91,7 +91,7 @@
         "authority": "Extended Matrix",
         "status": "resolvable",
         "origin": "originated",
-        "version": "0.1.0",
+        "version": "0.1.1",
         "uri": "https://w3id.org/extendedmatrix/vocab/us-colore/",
         "license": "CC BY 4.0",
         "unverified_languages": [
@@ -145,7 +145,7 @@
         "authority": "Extended Matrix",
         "status": "resolvable",
         "origin": "originated",
-        "version": "0.1.0",
+        "version": "0.1.1",
         "uri": "https://w3id.org/extendedmatrix/vocab/us-affidabilita/",
         "license": "CC BY 4.0",
         "unverified_languages": [
@@ -187,7 +187,7 @@
         "license": "CC BY 4.0"
       }
     ],
-    "digest": "sha256:52156fc0e2ea888c91d781b4c7c4a21eda0b1b78f973174dcccd1d91b80a5528"
+    "digest": "sha256:5905e0bdae5bd01b4f87612e2ac44439476f48a81bc03b63ba5095f9a2c92225"
   },
   "visual": {
     "identity": {
@@ -3763,6 +3763,44 @@
             }
           }
         ],
+        "fallback": {
+          "when": "unresolved:$field.definizione.prop",
+          "resolve": {
+            "$prop": {
+              "mint": true
+            }
+          },
+          "steps": [
+            {
+              "emit": {
+                "op": "add_node",
+                "node": {
+                  "id": "$prop",
+                  "node_type": "property",
+                  "name": "interpretation",
+                  "description": "$value",
+                  "data": {
+                    "property_type": "interpretation",
+                    "value": "$value"
+                  }
+                }
+              }
+            },
+            {
+              "emit": {
+                "op": "add_edge",
+                "edge_type": "has_property",
+                "source": "$unit",
+                "target": "$prop"
+              }
+            }
+          ],
+          "property": {
+            "property_type": "interpretation",
+            "registered_qualia": false
+          },
+          "moves_to_host": true
+        },
         "after": [
           "definizione"
         ]

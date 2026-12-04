@@ -121,13 +121,14 @@ def test_il_compilato_dice_il_provvisorio_sul_campo_sulla_ricetta_e_nella_testat
         assert header[i + 1] == f"em-us-{m}", "il provvisorio subito dopo lo schema che sostituisce"
     ours = next(v for v in compiled["header"]["vocabularies"] if v["id"] == "em-us-definizione")
     assert ours["provisional_for"] == "iccd-us-definizione"
-    assert ours["version"] == "0.1.0" and ours["origin"] == "originated"
+    # 0.1.1 (4 Dec 2026): the altLabels, a patch
+    assert ours["version"] == "0.1.1" and ours["origin"] == "originated"
 
 
 def test_la_definizione_ha_alzato_la_versione(compiled):
     # 1.0.2 = i concetti provvisori; 2.0.0 (natura → origin_type) e 2.0.1 (la
     # guardia di AP21i) li tengono tutti.
-    assert compiled["header"]["version"] in ("1.0.2", "2.0.0", "2.0.1", "3.0.0", "4.0.0")
+    assert compiled["header"]["version"] in ("1.0.2", "2.0.0", "2.0.1", "3.0.0", "4.0.0", "4.1.0")
     index = json.loads((REPO_ROOT / "dist/schede/index.json").read_text(encoding="utf-8"))
     assert {"1.0.0", "1.0.1", "1.0.2", "2.0.0", "2.0.1"} <= set(index["schede"]["iccd-us-2021"]["versions"]), \
         "le versioni vecchie restano: un record 1.0.1 si rilegge con la 1.0.1"
@@ -160,7 +161,8 @@ def test_ogni_concetto_ha_una_fonte_e_tutte_le_lingue(vocabs, m):
 def test_le_lingue_in_bozza_sono_dichiarate(vocabs, m):
     s = vocabs.schemes[f"em-us-{m}"]
     assert set(s.unverified_languages) == LANGS - {"it"}
-    assert s.version == "0.1.0" and s.license == "CC BY 4.0"
+    # 0.1.1 where the module took its altLabels (4 Dec 2026), a patch
+    assert s.version == ("0.1.0" if m == "stato-conservazione" else "0.1.1") and s.license == "CC BY 4.0"
     assert s.uri == f"https://w3id.org/extendedmatrix/vocab/us-{m}/"
 
 

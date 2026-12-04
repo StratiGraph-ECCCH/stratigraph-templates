@@ -1,4 +1,4 @@
-# Definition of the stratigraphic unit — modulo SKOS originato in Extended Matrix (em-us-definizione, 0.1.0).
+# Definition of the stratigraphic unit — modulo SKOS originato in Extended Matrix (em-us-definizione, 0.1.1).
 #
 # PERCHE' ESISTE. Il modello ICCD US 2021 prescrive per la casella «DEFINIZIONE»
 # un termine controllato, ma l'ICCD non ha pubblicato lo SKOS dei modelli da
@@ -14,6 +14,12 @@
 #
 # NAMESPACE. w3id.org/extendedmatrix, come em-taph-weathering (SPEC §3).
 
+# 0.1.1 (4 dicembre 2026). skos:altLabel @it, nessun concetto cambia: le varianti
+# di FORMA di un'etichetta (genere dell'aggettivo, la forma che la fonte stessa
+# usa), perché chi scrive o detta «terra rossa» o «strato compatto» trovi il
+# termine. Nessuna equivalenza di significato; le sigle del thesaurus PyArchInit
+# non sono altLabel (sono codici, e ambigui: Stc vale per tre concetti).
+#
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dct:  <http://purl.org/dc/terms/> .
 @prefix owl:  <http://www.w3.org/2002/07/owl#> .
@@ -25,7 +31,7 @@ em: a skos:ConceptScheme ;
     dct:description "Terms for the DEFINITION box of a stratigraphic unit sheet (ICCD US 2021), gathered from the PyArchInit thesaurus; restated, not transcribed."@en ;
     dct:creator "Extended Matrix — StratiGraph WP3, CNR-ISPC" ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionInfo "0.1.0" ;
+    owl:versionInfo "0.1.1" ;
     dct:issued "2026-09-27"^^<http://www.w3.org/2001/XMLSchema#date> ;
     skos:editorialNote "Labels in en, ro, el, es, pl, he, de are drafts, not yet verified by a person who answers for them."@en ;
     skos:hasTopConcept em:strato, em:taglio, em:riempimento, em:deposito, em:struttura-in-muratura, em:piano-d-uso, em:battuto, em:rasatura, em:spoliazione .
@@ -214,6 +220,7 @@ em:strato-di-carbone-e-cenere a skos:Concept ; skos:inScheme em: ;
 em:strato-di-cenere-vulcanica a skos:Concept ; skos:inScheme em: ;
     skos:broader em:strato ;
     skos:prefLabel "strato di cenere vulcanica"@it ; skos:prefLabel "volcanic ash layer"@en ; skos:prefLabel "strat de cenușă vulcanică"@ro ; skos:prefLabel "στρώμα ηφαιστειακής τέφρας"@el ; skos:prefLabel "estrato de ceniza volcánica"@es ; skos:prefLabel "warstwa popiołu wulkanicznego"@pl ; skos:prefLabel "שכבת אפר געשי"@he ; skos:prefLabel "vulkanische Ascheschicht"@de ;
+    skos:altLabel "cenere vulcanica"@it ;
     skos:definition "Strato composto in prevalenza di cenere vulcanica."@it ;
     skos:definition "A layer made up mainly of volcanic ash."@en ;
     dct:source "PyArchInit thesaurus, tipologia 2.3 «Definizione stratigrafica» (pyarchinit_thesaurus_sigle, nome_tabella US): sigla CE «Cenere vulcanica», descrizione «Strato di cenere vulcanica»" .

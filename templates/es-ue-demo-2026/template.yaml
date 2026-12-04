@@ -20,12 +20,14 @@ template:
   id: es-ue-demo-2026
   # versione della definizione (SPEC §1.1): 0.x perché è una demo inventata,
   # non una lettura di una norma che qualcuno cita
-  version: "0.2.0"
+  version: "0.3.0"
   # 0.1.1 (2026-10-21): DEFINICIÓN è l'elemento `definition` del nodo
   # 0.2.0 (2026-11-17, MICRO-K, correzione di E.D.): DEFINICIÓN, un termine, è
   # il TERMINE della PropertyNode `definition` (data.concept, l'etichetta il
   # suo valore: nodes 1.6.48 depreca l'elemento); INTERPRETACIÓN è la
   # description di quella stessa PropertyNode
+  # 0.3.0 (2026-12-04, E.D. 30 nov): INTERPRETACIÓN senza DEFINICIÓN è
+  # accettata, su una PropertyNode `interpretation` dell'unità (SPEC §2.6)
   standard:
     authority: "DEMO"
     code: "UE"
@@ -141,10 +143,13 @@ template:
         enabled: true
         authors: [human, ai]
       # 0.2.0: la description della PropertyNode della DEFINICIÓN (MICRO-K)
+      # 0.3.0: senza DEFINICIÓN, una PropertyNode `interpretation` sull'unità
+      # (E.D., 30 nov 2026; SPEC §2.6), come nella US ICCD 4.1.0
       graph:
         verdict: property
         property_name: description
         attaches_to: "property:definition"
+        fallback_property: interpretation
 
     - id: igual_a
       labels: {es: "IGUAL A", it: "UGUALE A"}

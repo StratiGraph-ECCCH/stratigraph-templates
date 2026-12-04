@@ -6,7 +6,7 @@ scheme:
   id: em-us-definizione
   authority: Extended Matrix
   origin: originated
-  version: "0.1.0"
+  version: "0.1.1"
   lifecycle: proposed
   curators: ["@zalmoxes-laran"]
   labels:

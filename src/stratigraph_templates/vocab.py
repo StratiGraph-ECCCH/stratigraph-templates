@@ -131,6 +131,21 @@ def _read_skos(path: Path) -> Dict[str, Dict[str, str]]:
     return out
 
 
+def _read_skos_alt(path: Path) -> Dict[str, Dict[str, List[str]]]:
+    """concept URI -> {lang: [altLabel, ...]}: the SYNONYMS a SKOS module
+    declares (4 Dec 2026). Sorted, so that a reader vendoring them writes the
+    same bytes twice."""
+    from rdflib import Graph
+    from rdflib.namespace import SKOS
+    g = Graph()
+    fmt = "turtle" if path.suffix in (".ttl", ".turtle") else "xml"
+    g.parse(str(path), format=fmt)
+    out: Dict[str, Dict[str, List[str]]] = {}
+    for s, _, o in g.triples((None, SKOS.altLabel, None)):
+        out.setdefault(str(s), {}).setdefault(str(o.language or ""), []).append(str(o))
+    return {c: {lang: sorted(v) for lang, v in by.items()} for c, by in out.items()}
+
+
 def _read_idai_valuelist(scheme: "Scheme") -> Dict[str, Dict[str, str]]:
     """concept locator -> {lang: label} for ONE valuelist of iDAI.field, read at
     the commit the scheme names from a local checkout (`git show`, never the
@@ -339,6 +354,21 @@ class Vocabularies:
             )
         self._concepts[scheme_id] = _read_skos(path)
         return self._concepts[scheme_id]
+
+    def alt_labels(self, scheme_id: str) -> Dict[str, Dict[str, List[str]]]:
+        """concept -> {lang: [altLabel]}: the synonyms the scheme's SKOS file
+        declares (`skos:altLabel`), empty for a scheme without one (declared,
+        iDAI.field valuelists). Never resolved through an alignment: a
+        synonym is the module's own word for ITS concept."""
+        scheme = self.schemes.get(scheme_id)
+        if scheme is None:
+            raise VocabularyError(f"unknown vocabulary scheme '{scheme_id}'")
+        if scheme.status != "resolvable" or scheme.resolve.get("kind") == "idai_field_valuelist":
+            return {}
+        path = scheme.skos_file()
+        if path is None or not path.is_file():
+            return {}
+        return _read_skos_alt(path)
 
     def effective(self, scheme_id: str) -> str:
         """The scheme whose concepts answer for ``scheme_id``: itself, or its

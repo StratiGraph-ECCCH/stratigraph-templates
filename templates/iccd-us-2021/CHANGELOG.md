@@ -4,6 +4,44 @@ The version of the DEFINITION (SPEC §1.1), not of the standard (`standard.versi
 stays «2021»). Old versions stay in `dist/schede/iccd-us-2021/`: a record
 compiled with one of them is read back with that one (SPEC §9.4).
 
+## 4.1.0 — 4 December 2026 · an interpretation without a definition
+
+Decided by E.D. on 30 November 2026: an interpretation without a definition is
+accepted. MINOR: a record 4.0.0 reads back the same; what 4.0.0 refused now
+lands.
+
+- **INTERPRETAZIONE** keeps its place when there is a definition: the
+  description of the PropertyNode `definition` (4.0.0, unchanged).
+- **Without a definition** (`fallback_property: interpretation`, SPEC §2.6)
+  it writes a PropertyNode `interpretation` on the unit, its text in
+  `description` and `data.value`: the node s3Dgraphy (`s3dgraphy.definition`)
+  already reads as the interpretation «when the definition has none». The
+  recipe says it in the entry's `fallback` (`when:
+  unresolved:$field.definizione.prop`, `moves_to_host: true`): when the
+  definition is written, the text moves onto its description and that node
+  is removed.
+- **Why not a `definition` with an empty value**, which would keep one node:
+  s3dgraphy.definition reads a description without a value as the
+  DEFINITION (the EM writer keeps the value in the description), so the
+  interpretation would be read as what the unit is. Changing that reader is
+  a decision for s3Dgraphy, not taken here.
+- The provisional modules em-us-definizione, em-us-colore, em-us-consistenza
+  and em-us-affidabilita are 0.1.1 (their `skos:altLabel`): the header of the
+  compiled sheet names their version, so it changes with them.
+- **Not done: the colour read moist and dry.** COLORE stays one term. The
+  datamodel has one quale for it (`color`) and nothing on a PropertyNode that
+  says the state of the sample a reading was taken on; two `color`
+  PropertyNodes without a discriminant would be the «undecided» SPEC §2.4
+  forbids. It needs, in s3Dgraphy, either two qualia (`color_moist`,
+  `color_dry`, as the elevation qualia tell QUOTE's rows apart) or a node
+  element of PropertyNode for the reading condition; then COLORE becomes a
+  list of readings that `accepts` them, like QUOTE.
+
+**For StratiField** (and EMStudio): execute `fallback` when
+`$field.definizione.prop` does not resolve, instead of refusing; when the
+definition is written and the unit carries the fallback node, move its text
+onto the definition's description and remove it.
+
 ## 4.0.0 — 17 November 2026 · the definition is the property
 
 Correction of E.D. on 17 November 2026 (MICRO-K-DEFINIZIONE-E-PASSI §A), which

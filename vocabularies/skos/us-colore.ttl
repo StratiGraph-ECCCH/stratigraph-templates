@@ -1,4 +1,4 @@
-# Colour of the deposit — modulo SKOS originato in Extended Matrix (em-us-colore, 0.1.0).
+# Colour of the deposit — modulo SKOS originato in Extended Matrix (em-us-colore, 0.1.1).
 #
 # PERCHE' ESISTE. Il modello ICCD US 2021 prescrive per la casella «COLORE»
 # un termine controllato, ma l'ICCD non ha pubblicato lo SKOS dei modelli da
@@ -14,6 +14,12 @@
 #
 # NAMESPACE. w3id.org/extendedmatrix, come em-taph-weathering (SPEC §3).
 
+# 0.1.1 (4 dicembre 2026). skos:altLabel @it, nessun concetto cambia: le varianti
+# di FORMA di un'etichetta (genere dell'aggettivo, la forma che la fonte stessa
+# usa), perché chi scrive o detta «terra rossa» o «strato compatto» trovi il
+# termine. Nessuna equivalenza di significato; le sigle del thesaurus PyArchInit
+# non sono altLabel (sono codici, e ambigui: Stc vale per tre concetti).
+#
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dct:  <http://purl.org/dc/terms/> .
 @prefix owl:  <http://www.w3.org/2002/07/owl#> .
@@ -25,7 +31,7 @@ em: a skos:ConceptScheme ;
     dct:description "Colour names for the COLOUR box of a stratigraphic unit sheet (ICCD US 2021), gathered from the PyArchInit thesaurus. Names, not Munsell notations: a Munsell reading stays a free annotation."@en ;
     dct:creator "Extended Matrix — StratiGraph WP3, CNR-ISPC" ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionInfo "0.1.0" ;
+    owl:versionInfo "0.1.1" ;
     dct:issued "2026-09-27"^^<http://www.w3.org/2001/XMLSchema#date> ;
     skos:editorialNote "Labels in en, ro, el, es, pl, he, de are drafts, not yet verified by a person who answers for them."@en ;
     skos:hasTopConcept em:arancione, em:azzurro, em:bianco, em:blu, em:giallo, em:giallorosso, em:grigio, em:marrone, em:nero, em:rosato, em:rosso, em:verde .
@@ -38,12 +44,14 @@ em:arancione a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
 
 em:azzurro a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
     skos:prefLabel "azzurro"@it ; skos:prefLabel "light blue"@en ; skos:prefLabel "albastru deschis"@ro ; skos:prefLabel "γαλάζιο"@el ; skos:prefLabel "azul claro"@es ; skos:prefLabel "błękitny"@pl ; skos:prefLabel "תכלת"@he ; skos:prefLabel "hellblau"@de ;
+    skos:altLabel "azzurra"@it ;
     skos:definition "Colore del deposito percepito come azzurro, a occhio nudo e con luce diurna."@it ;
     skos:definition "Colour of the deposit perceived as light blue, by eye and in daylight."@en ;
     dct:source "PyArchInit thesaurus, tipologia 201.201, descrizione «Colore di una US» (pyarchinit_thesaurus_sigle, nome_tabella US): sigla Azz «Azzurro»" .
 
 em:bianco a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
     skos:prefLabel "bianco"@it ; skos:prefLabel "white"@en ; skos:prefLabel "alb"@ro ; skos:prefLabel "λευκό"@el ; skos:prefLabel "blanco"@es ; skos:prefLabel "biały"@pl ; skos:prefLabel "לבן"@he ; skos:prefLabel "weiß"@de ;
+    skos:altLabel "bianca"@it ;
     skos:definition "Colore del deposito percepito come bianco, a occhio nudo e con luce diurna."@it ;
     skos:definition "Colour of the deposit perceived as white, by eye and in daylight."@en ;
     dct:source "PyArchInit thesaurus, tipologia 201.201, descrizione «Colore di una US» (pyarchinit_thesaurus_sigle, nome_tabella US): sigla Bia «Bianco»" .
@@ -56,6 +64,7 @@ em:blu a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
 
 em:giallo a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
     skos:prefLabel "giallo"@it ; skos:prefLabel "yellow"@en ; skos:prefLabel "galben"@ro ; skos:prefLabel "κίτρινο"@el ; skos:prefLabel "amarillo"@es ; skos:prefLabel "żółty"@pl ; skos:prefLabel "צהוב"@he ; skos:prefLabel "gelb"@de ;
+    skos:altLabel "gialla"@it ;
     skos:definition "Colore del deposito percepito come giallo, a occhio nudo e con luce diurna."@it ;
     skos:definition "Colour of the deposit perceived as yellow, by eye and in daylight."@en ;
     dct:source "PyArchInit thesaurus, tipologia 201.201, descrizione «Colore di una US» (pyarchinit_thesaurus_sigle, nome_tabella US): sigla Gia «Giallo»" ;
@@ -65,6 +74,7 @@ em:giallo a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
 em:giallo-chiaro a skos:Concept ; skos:inScheme em: ;
     skos:broader em:giallo ;
     skos:prefLabel "giallo chiaro"@it ; skos:prefLabel "light yellow"@en ; skos:prefLabel "galben deschis"@ro ; skos:prefLabel "ανοιχτό κίτρινο"@el ; skos:prefLabel "amarillo claro"@es ; skos:prefLabel "jasnożółty"@pl ; skos:prefLabel "צהוב בהיר"@he ; skos:prefLabel "hellgelb"@de ;
+    skos:altLabel "gialla chiara"@it ;
     skos:definition "Colore del deposito percepito come giallo chiaro, a occhio nudo e con luce diurna."@it ;
     skos:definition "Colour of the deposit perceived as light yellow, by eye and in daylight."@en ;
     dct:source "PyArchInit thesaurus, tipologia 201.201, descrizione «Colore di una US» (pyarchinit_thesaurus_sigle, nome_tabella US): sigla Gic «Giallo chiaro»" ;
@@ -73,6 +83,7 @@ em:giallo-chiaro a skos:Concept ; skos:inScheme em: ;
 em:giallo-scuro a skos:Concept ; skos:inScheme em: ;
     skos:broader em:giallo ;
     skos:prefLabel "giallo scuro"@it ; skos:prefLabel "dark yellow"@en ; skos:prefLabel "galben închis"@ro ; skos:prefLabel "σκούρο κίτρινο"@el ; skos:prefLabel "amarillo oscuro"@es ; skos:prefLabel "ciemnożółty"@pl ; skos:prefLabel "צהוב כהה"@he ; skos:prefLabel "dunkelgelb"@de ;
+    skos:altLabel "gialla scura"@it ;
     skos:definition "Colore del deposito percepito come giallo scuro, a occhio nudo e con luce diurna."@it ;
     skos:definition "Colour of the deposit perceived as dark yellow, by eye and in daylight."@en ;
     dct:source "PyArchInit thesaurus, tipologia 201.201, descrizione «Colore di una US» (pyarchinit_thesaurus_sigle, nome_tabella US): sigla Gis «Giallo scuro»" ;
@@ -80,12 +91,14 @@ em:giallo-scuro a skos:Concept ; skos:inScheme em: ;
 
 em:giallorosso a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
     skos:prefLabel "giallorosso"@it ; skos:prefLabel "yellowish red"@en ; skos:prefLabel "galben-roșcat"@ro ; skos:prefLabel "κιτρινοκόκκινο"@el ; skos:prefLabel "amarillo rojizo"@es ; skos:prefLabel "żółtoczerwony"@pl ; skos:prefLabel "צהוב-אדמדם"@he ; skos:prefLabel "gelbrot"@de ;
+    skos:altLabel "giallorossa"@it ;
     skos:definition "Colore del deposito percepito come giallorosso, a occhio nudo e con luce diurna."@it ;
     skos:definition "Colour of the deposit perceived as yellowish red, by eye and in daylight."@en ;
     dct:source "PyArchInit thesaurus, tipologia 201.201, descrizione «Colore di una US» (pyarchinit_thesaurus_sigle, nome_tabella US): sigla GRO «Giallorosso»" .
 
 em:grigio a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
     skos:prefLabel "grigio"@it ; skos:prefLabel "grey"@en ; skos:prefLabel "gri"@ro ; skos:prefLabel "γκρι"@el ; skos:prefLabel "gris"@es ; skos:prefLabel "szary"@pl ; skos:prefLabel "אפור"@he ; skos:prefLabel "grau"@de ;
+    skos:altLabel "grigia"@it ;
     skos:definition "Colore del deposito percepito come grigio, a occhio nudo e con luce diurna."@it ;
     skos:definition "Colour of the deposit perceived as grey, by eye and in daylight."@en ;
     dct:source "PyArchInit thesaurus, tipologia 201.201, descrizione «Colore di una US» (pyarchinit_thesaurus_sigle, nome_tabella US): sigla Gri «Grigio»" ;
@@ -94,6 +107,7 @@ em:grigio a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
 em:grigio-chiaro a skos:Concept ; skos:inScheme em: ;
     skos:broader em:grigio ;
     skos:prefLabel "grigio chiaro"@it ; skos:prefLabel "light grey"@en ; skos:prefLabel "gri deschis"@ro ; skos:prefLabel "ανοιχτό γκρι"@el ; skos:prefLabel "gris claro"@es ; skos:prefLabel "jasnoszary"@pl ; skos:prefLabel "אפור בהיר"@he ; skos:prefLabel "hellgrau"@de ;
+    skos:altLabel "grigia chiara"@it ;
     skos:definition "Colore del deposito percepito come grigio chiaro, a occhio nudo e con luce diurna."@it ;
     skos:definition "Colour of the deposit perceived as light grey, by eye and in daylight."@en ;
     dct:source "PyArchInit thesaurus, tipologia 201.201, descrizione «Colore di una US» (pyarchinit_thesaurus_sigle, nome_tabella US): sigla Grc «Grigio chiaro»" .
@@ -101,6 +115,7 @@ em:grigio-chiaro a skos:Concept ; skos:inScheme em: ;
 em:grigio-scuro a skos:Concept ; skos:inScheme em: ;
     skos:broader em:grigio ;
     skos:prefLabel "grigio scuro"@it ; skos:prefLabel "dark grey"@en ; skos:prefLabel "gri închis"@ro ; skos:prefLabel "σκούρο γκρι"@el ; skos:prefLabel "gris oscuro"@es ; skos:prefLabel "ciemnoszary"@pl ; skos:prefLabel "אפור כהה"@he ; skos:prefLabel "dunkelgrau"@de ;
+    skos:altLabel "grigia scura"@it ;
     skos:definition "Colore del deposito percepito come grigio scuro, a occhio nudo e con luce diurna."@it ;
     skos:definition "Colour of the deposit perceived as dark grey, by eye and in daylight."@en ;
     dct:source "PyArchInit thesaurus, tipologia 201.201, descrizione «Colore di una US» (pyarchinit_thesaurus_sigle, nome_tabella US): sigla Grs «Grigio scuro»" .
@@ -130,6 +145,7 @@ em:marrone a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
 em:marrone-chiaro a skos:Concept ; skos:inScheme em: ;
     skos:broader em:marrone ;
     skos:prefLabel "marrone chiaro"@it ; skos:prefLabel "light brown"@en ; skos:prefLabel "maro deschis"@ro ; skos:prefLabel "ανοιχτό καφέ"@el ; skos:prefLabel "marrón claro"@es ; skos:prefLabel "jasnobrązowy"@pl ; skos:prefLabel "חום בהיר"@he ; skos:prefLabel "hellbraun"@de ;
+    skos:altLabel "marrone chiara"@it ;
     skos:definition "Colore del deposito percepito come marrone chiaro, a occhio nudo e con luce diurna."@it ;
     skos:definition "Colour of the deposit perceived as light brown, by eye and in daylight."@en ;
     dct:source "PyArchInit thesaurus, tipologia 201.201, descrizione «Colore di una US» (pyarchinit_thesaurus_sigle, nome_tabella US): sigla Mac «Marrone chiaro»" ;
@@ -138,6 +154,7 @@ em:marrone-chiaro a skos:Concept ; skos:inScheme em: ;
 em:marrone-scuro a skos:Concept ; skos:inScheme em: ;
     skos:broader em:marrone ;
     skos:prefLabel "marrone scuro"@it ; skos:prefLabel "dark brown"@en ; skos:prefLabel "maro închis"@ro ; skos:prefLabel "σκούρο καφέ"@el ; skos:prefLabel "marrón oscuro"@es ; skos:prefLabel "ciemnobrązowy"@pl ; skos:prefLabel "חום כהה"@he ; skos:prefLabel "dunkelbraun"@de ;
+    skos:altLabel "marrone scura"@it ;
     skos:definition "Colore del deposito percepito come marrone scuro, a occhio nudo e con luce diurna."@it ;
     skos:definition "Colour of the deposit perceived as dark brown, by eye and in daylight."@en ;
     dct:source "PyArchInit thesaurus, tipologia 201.201, descrizione «Colore di una US» (pyarchinit_thesaurus_sigle, nome_tabella US): sigla Mas «Marrone scuro»" ;
@@ -145,6 +162,7 @@ em:marrone-scuro a skos:Concept ; skos:inScheme em: ;
 
 em:nero a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
     skos:prefLabel "nero"@it ; skos:prefLabel "black"@en ; skos:prefLabel "negru"@ro ; skos:prefLabel "μαύρο"@el ; skos:prefLabel "negro"@es ; skos:prefLabel "czarny"@pl ; skos:prefLabel "שחור"@he ; skos:prefLabel "schwarz"@de ;
+    skos:altLabel "nera"@it ;
     skos:definition "Colore del deposito percepito come nero, a occhio nudo e con luce diurna."@it ;
     skos:definition "Colour of the deposit perceived as black, by eye and in daylight."@en ;
     dct:source "PyArchInit thesaurus, tipologia 201.201, descrizione «Colore di una US» (pyarchinit_thesaurus_sigle, nome_tabella US): sigla Ner «Nero»" ;
@@ -152,12 +170,14 @@ em:nero a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
 
 em:rosato a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
     skos:prefLabel "rosato"@it ; skos:prefLabel "pinkish"@en ; skos:prefLabel "rozaliu"@ro ; skos:prefLabel "ροδαλό"@el ; skos:prefLabel "rosado"@es ; skos:prefLabel "różowawy"@pl ; skos:prefLabel "ורדרד"@he ; skos:prefLabel "rosa"@de ;
+    skos:altLabel "rosata"@it ;
     skos:definition "Colore del deposito percepito come rosato, a occhio nudo e con luce diurna."@it ;
     skos:definition "Colour of the deposit perceived as pinkish, by eye and in daylight."@en ;
     dct:source "PyArchInit thesaurus, tipologia 201.201, descrizione «Colore di una US» (pyarchinit_thesaurus_sigle, nome_tabella US): sigla RoS «Rosato»" .
 
 em:rosso a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
     skos:prefLabel "rosso"@it ; skos:prefLabel "red"@en ; skos:prefLabel "roșu"@ro ; skos:prefLabel "κόκκινο"@el ; skos:prefLabel "rojo"@es ; skos:prefLabel "czerwony"@pl ; skos:prefLabel "אדום"@he ; skos:prefLabel "rot"@de ;
+    skos:altLabel "rossa"@it ;
     skos:definition "Colore del deposito percepito come rosso, a occhio nudo e con luce diurna."@it ;
     skos:definition "Colour of the deposit perceived as red, by eye and in daylight."@en ;
     dct:source "PyArchInit thesaurus, tipologia 201.201, descrizione «Colore di una US» (pyarchinit_thesaurus_sigle, nome_tabella US): sigla Ros «Rosso»" .

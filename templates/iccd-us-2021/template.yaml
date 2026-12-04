@@ -55,7 +55,10 @@ template:
   # (`concept_scheme`, data.concept). L'INTERPRETAZIONE è la DESCRIPTION di
   # quella stessa PropertyNode, non più una PropertyNode `interpretation`.
   # MAJOR: un record 3.0.0 si rileggerebbe diversamente.
-  version: "4.0.0"
+  # 4.1.0 (2026-12-04, decisione di E.D. del 30 nov) = un'INTERPRETAZIONE senza
+  # definizione è accettata (`fallback_property: interpretation`): MINOR, un
+  # record 4.0.0 si rilegge uguale, e ciò che la 4.0.0 rifiutava ora atterra.
+  version: "4.1.0"
   standard:
     authority: ICCD
     code: US
@@ -718,12 +721,20 @@ template:
       # argomentato DELLA STESSA PropertyNode della DEFINIZIONE — la sua
       # description (il valore è la definizione breve) —, così testo,
       # definizione e fonti stanno insieme. Finché la description è uguale al
-      # valore l'interpretazione non c'è. Un lettore la rifiuta senza una
-      # definizione (non ha dove scriverla).
+      # valore l'interpretazione non c'è.
+      # 4.1.0 · E.D. (2026-11-30): un'interpretazione SENZA definizione è
+      # accettata. Senza la PropertyNode `definition` la casella scrive una
+      # PropertyNode `interpretation` sull'unità — quella che
+      # s3dgraphy.definition legge come interpretazione «when the definition
+      # has none» — e, quando la definizione arriva, il testo passa sulla sua
+      # description e quel nodo si toglie (SPEC §2.6). Non una `definition`
+      # dal valore vuoto: s3Dgraphy leggerebbe la descrizione come la
+      # DEFINIZIONE.
       graph:
         verdict: property
         property_name: description
         attaches_to: "property:definition"
+        fallback_property: interpretation
         note: "Il campo dettato in trincea e ripulito da un modello: porta autore AI e stato di
                validazione umana, per campo (Clock(ts, by) del CRDT). Fino alla 3.0.0 era una
                PropertyNode `interpretation`, che i lettori leggono ancora."

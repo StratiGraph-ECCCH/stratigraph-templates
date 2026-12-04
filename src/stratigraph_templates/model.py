@@ -140,6 +140,10 @@ class GraphBinding:
     #: PropertyNode this box writes (data.concept on the same node — the term
     #: of DEFINIZIONE, SPEC §2.6). Optional: the box's value stays its text.
     concept_scheme: Optional[str] = None
+    #: `attaches_to: property:<x>` only: the PropertyNode the box writes ON THE
+    #: UNIT when the unit has no <x> to attach to (SPEC §2.6, E.D. 30 Nov 2026:
+    #: an interpretation without a definition is accepted). None = refused.
+    fallback_property: Optional[str] = None
 
 
 @dataclass
