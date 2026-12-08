@@ -3,15 +3,15 @@
   "source": "s3dgraphy working tree at ../s3Dgraphy/src/s3dgraphy/JSON_config",
   "taken_from": {
     "config_dir": "../s3Dgraphy/src/s3dgraphy/JSON_config",
-    "git_commit": "14887e2107afa784de335b419f2a6aa778b6956f",
+    "git_commit": "fe45dabda3150379a9b28939d3ba017275a70f1b",
     "git_dirty": false
   },
   "taken_on": "2026-12-08",
-  "node_datamodel_version": "1.6.64",
-  "connections_version": "1.6.64",
-  "qualia_version": "1.6.24",
+  "node_datamodel_version": "1.6.68",
+  "connections_version": "1.6.65",
+  "qualia_version": "1.6.25",
   "em_ttl_version": "1.6.36",
-  "s3dgraphy_version": "1.6.0.dev165",
+  "s3dgraphy_version": "1.6.0.dev171",
   "operations": [
     "add_node",
     "update_field",
@@ -1297,6 +1297,8 @@
     "circumference",
     "color",
     "completeness",
+    "computation_descriptor",
+    "computation_parameter",
     "confidence_level",
     "conservation_state",
     "conservation_status",
@@ -1306,6 +1308,8 @@
     "dating_method",
     "defensive_function",
     "depth",
+    "depth_bottom",
+    "depth_top",
     "diameter",
     "domestic_function",
     "duration",
@@ -1317,6 +1321,9 @@
     "elevation_min_relative",
     "elevation_min_usm",
     "elevation_relative",
+    "evidence_category",
+    "evidence_type_max",
+    "evidence_type_min",
     "exhibition_history",
     "feature_shape",
     "finish",
@@ -1352,6 +1359,8 @@
     "primary_function",
     "provenance_history",
     "publication_history",
+    "record_field",
+    "refers_to_time",
     "relative_chronology",
     "religious_significance",
     "review_status",
@@ -1686,6 +1695,26 @@
       ],
       "kind": "node_element",
       "em_json": "data.borehole",
+      "value": null,
+      "rdf": null
+    },
+    "burial_map": {
+      "declared_on": "CombinerNode",
+      "applies_to": [
+        "CombinerNode"
+      ],
+      "kind": "node_element",
+      "em_json": "data.burial_map",
+      "value": null,
+      "rdf": null
+    },
+    "campaign": {
+      "declared_on": "DTCAcquisitionNode",
+      "applies_to": [
+        "DTCAcquisitionNode"
+      ],
+      "kind": "node_element",
+      "em_json": "data.campaign",
       "value": null,
       "rdf": null
     },
@@ -2082,6 +2111,30 @@
         "quale_accepts": "reading_condition"
       }
     },
+    "record": {
+      "declared_on": "ExtractorNode",
+      "applies_to": [
+        "ExtractorNode",
+        "ResourceNode"
+      ],
+      "kind": "node_element",
+      "em_json": "data.record",
+      "value": null,
+      "rdf": null,
+      "also_declared_on": [
+        "ResourceNode"
+      ]
+    },
+    "refers_to": {
+      "declared_on": "ExtractorNode",
+      "applies_to": [
+        "ExtractorNode"
+      ],
+      "kind": "node_element",
+      "em_json": "data.refers_to",
+      "value": "object",
+      "rdf": null
+    },
     "scale": {
       "declared_on": "FunctionalUnitNodeGroup",
       "applies_to": [
@@ -2326,53 +2379,53 @@
     }
   },
   "datamodel": {
-    "digest": "sha256:1bbdc01964d7c93ae12bcbb32bcfce30146c892d11feb05007796af915c85c4b",
+    "digest": "sha256:f5829b6e837076862b3c8b3919d441a6c392752c3ac39a4de66e4222196ddb62",
     "versions": {
-      "nodes": "1.6.64",
-      "node_registry": "1.6.64",
-      "connections": "1.6.64",
-      "visual_rules": "1.6.57",
-      "qualia": "1.6.24",
-      "translations": "1.29"
+      "nodes": "1.6.68",
+      "node_registry": "1.6.68",
+      "connections": "1.6.65",
+      "visual_rules": "1.6.60",
+      "qualia": "1.6.25",
+      "translations": "1.30"
     },
     "digests": {
-      "nodes": "sha256:e872a55cba788670cdd57e723e92196795d0c1211943a502a432153880734b3b",
-      "node_registry": "sha256:49c8f9d7b8c8d223f4b61f611e064225ccb6e8ffd1e278ec4c50dfb103a830ae",
-      "connections": "sha256:0b11f626e2a7c989ed233358433b9858d2dc587e45cffdc21f38f2f487c5567a",
-      "visual_rules": "sha256:df6a7a949263b53a5171ee10b3f6358fa770f03bcfcdaa47e719c46d6e4c46f7",
-      "qualia": "sha256:14c9eb468be0fca12f21b9bc12075ee5aae325e3c48d5358e89a667543e0b772",
-      "translations": "sha256:c5e3ec58eed9d1c62556dd749c4667eb7d6d93f7fee2d80b6c00ebcbc63819fb"
+      "nodes": "sha256:e48bb89dd64b9d6451f94c44b61f9a35b95d610f47a81ecee40893f8718e9f36",
+      "node_registry": "sha256:430cc6da58ec502dce77286661a8c18df695e0e5f5a7ee4aa5f8bb9574703c32",
+      "connections": "sha256:88cd1a53aa770b79412529c2b9e42c49af1b2dd43e384f18476bd1590ad205c8",
+      "visual_rules": "sha256:c73503d71b4103f33fba1e44e6367db28cc0a091ccb1b70274b703586aff7217",
+      "qualia": "sha256:a02670421f1b35c1777ca294064d24a82d87b0aefccb04f0ed3d78f92181ae0f",
+      "translations": "sha256:84506ffb222a45777d2c75f802a9fc1a05e287741dc915f05b9aed12d3f50f6c"
     },
     "files": {
       "nodes": {
         "file": "s3Dgraphy_node_datamodel.json",
-        "digest": "sha256:e872a55cba788670cdd57e723e92196795d0c1211943a502a432153880734b3b",
-        "version": "1.6.64"
+        "digest": "sha256:e48bb89dd64b9d6451f94c44b61f9a35b95d610f47a81ecee40893f8718e9f36",
+        "version": "1.6.68"
       },
       "node_registry": {
         "file": "node_registry.generated.json",
-        "digest": "sha256:49c8f9d7b8c8d223f4b61f611e064225ccb6e8ffd1e278ec4c50dfb103a830ae",
-        "version": "1.6.64"
+        "digest": "sha256:430cc6da58ec502dce77286661a8c18df695e0e5f5a7ee4aa5f8bb9574703c32",
+        "version": "1.6.68"
       },
       "connections": {
         "file": "s3Dgraphy_connections_datamodel.json",
-        "digest": "sha256:0b11f626e2a7c989ed233358433b9858d2dc587e45cffdc21f38f2f487c5567a",
-        "version": "1.6.64"
+        "digest": "sha256:88cd1a53aa770b79412529c2b9e42c49af1b2dd43e384f18476bd1590ad205c8",
+        "version": "1.6.65"
       },
       "visual_rules": {
         "file": "em_visual_rules.json",
-        "digest": "sha256:df6a7a949263b53a5171ee10b3f6358fa770f03bcfcdaa47e719c46d6e4c46f7",
-        "version": "1.6.57"
+        "digest": "sha256:c73503d71b4103f33fba1e44e6367db28cc0a091ccb1b70274b703586aff7217",
+        "version": "1.6.60"
       },
       "qualia": {
         "file": "em_qualia_types.json",
-        "digest": "sha256:14c9eb468be0fca12f21b9bc12075ee5aae325e3c48d5358e89a667543e0b772",
-        "version": "1.6.24"
+        "digest": "sha256:a02670421f1b35c1777ca294064d24a82d87b0aefccb04f0ed3d78f92181ae0f",
+        "version": "1.6.25"
       },
       "translations": {
         "file": "datamodel_translations.json",
-        "digest": "sha256:c5e3ec58eed9d1c62556dd749c4667eb7d6d93f7fee2d80b6c00ebcbc63819fb",
-        "version": "1.29"
+        "digest": "sha256:84506ffb222a45777d2c75f802a9fc1a05e287741dc915f05b9aed12d3f50f6c",
+        "version": "1.30"
       }
     }
   }
