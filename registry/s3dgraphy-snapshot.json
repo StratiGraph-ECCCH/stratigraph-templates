@@ -3,15 +3,15 @@
   "source": "s3dgraphy working tree at ../s3Dgraphy/src/s3dgraphy/JSON_config",
   "taken_from": {
     "config_dir": "../s3Dgraphy/src/s3dgraphy/JSON_config",
-    "git_commit": "013ae1912942a2437164ace6ff051d4f824811da",
+    "git_commit": "14887e2107afa784de335b419f2a6aa778b6956f",
     "git_dirty": false
   },
-  "taken_on": "2026-12-07",
-  "node_datamodel_version": "1.6.62",
-  "connections_version": "1.6.63",
-  "qualia_version": "1.6.23",
-  "em_ttl_version": "1.6.34",
-  "s3dgraphy_version": "1.6.0.dev164",
+  "taken_on": "2026-12-08",
+  "node_datamodel_version": "1.6.64",
+  "connections_version": "1.6.64",
+  "qualia_version": "1.6.24",
+  "em_ttl_version": "1.6.36",
+  "s3dgraphy_version": "1.6.0.dev165",
   "operations": [
     "add_node",
     "update_field",
@@ -200,6 +200,7 @@
     "includes_study",
     "is_after",
     "is_bonded_to",
+    "is_comparable_to",
     "is_in_activity",
     "is_in_district",
     "is_in_functional_unit",
@@ -946,6 +947,22 @@
         "subject": "source"
       }
     },
+    "is_comparable_to": {
+      "reverse": null,
+      "symmetric": true,
+      "type_tag": null,
+      "deprecated": false,
+      "spelling_of": null,
+      "rdf": {
+        "predicate": "http://www.cidoc-crm.org/cidoc-crm/P130_shows_features_of",
+        "subproperty": null,
+        "extension": "https://w3id.org/em/ontology#isComparableTo",
+        "extension_when": null,
+        "inverse_extension": null,
+        "inverse_extension_when": null,
+        "subject": "source"
+      }
+    },
     "is_in_activity": {
       "reverse": "includes_in_activity",
       "symmetric": false,
@@ -1327,6 +1344,7 @@
     "orientation",
     "origin_type",
     "ownership_chain",
+    "palaeosurface",
     "patina",
     "period_attribution",
     "porosity",
@@ -1394,8 +1412,12 @@
   "em_ttl_terms": [
     "https://w3id.org/em/ontology#AIAuthor",
     "https://w3id.org/em/ontology#AnnotationRegion",
+    "https://w3id.org/em/ontology#Assertion",
     "https://w3id.org/em/ontology#Author",
     "https://w3id.org/em/ontology#Combiner",
+    "https://w3id.org/em/ontology#ComparisonRoleBoundary",
+    "https://w3id.org/em/ontology#ComparisonRoleExposure",
+    "https://w3id.org/em/ontology#ComparisonRoleSupport",
     "https://w3id.org/em/ontology#ContinuityNode",
     "https://w3id.org/em/ontology#DisplacedSpecialFind",
     "https://w3id.org/em/ontology#DistrictRural",
@@ -1415,6 +1437,7 @@
     "https://w3id.org/em/ontology#FunctionalScaleComponent",
     "https://w3id.org/em/ontology#FunctionalScaleRegion",
     "https://w3id.org/em/ontology#FunctionalScaleRoom",
+    "https://w3id.org/em/ontology#FunctionalScaleSettlement",
     "https://w3id.org/em/ontology#FunctionalScaleTerritory",
     "https://w3id.org/em/ontology#FunctionalUnit",
     "https://w3id.org/em/ontology#GCPSet",
@@ -1481,6 +1504,7 @@
     "https://w3id.org/em/ontology#checkedAt",
     "https://w3id.org/em/ontology#checksum",
     "https://w3id.org/em/ontology#checksumAt",
+    "https://w3id.org/em/ontology#comparisonRole",
     "https://w3id.org/em/ontology#confidenceLevel",
     "https://w3id.org/em/ontology#contentDigest",
     "https://w3id.org/em/ontology#contrastsWith",
@@ -1505,6 +1529,7 @@
     "https://w3id.org/em/ontology#hasVisualReference",
     "https://w3id.org/em/ontology#hypothesizedBy",
     "https://w3id.org/em/ontology#inheritsQualia",
+    "https://w3id.org/em/ontology#isComparableTo",
     "https://w3id.org/em/ontology#isInActivity",
     "https://w3id.org/em/ontology#isOnResource",
     "https://w3id.org/em/ontology#lastEditedBy",
@@ -1654,6 +1679,16 @@
       "value": null,
       "rdf": null
     },
+    "borehole": {
+      "declared_on": "DocumentNode",
+      "applies_to": [
+        "DocumentNode"
+      ],
+      "kind": "node_element",
+      "em_json": "data.borehole",
+      "value": null,
+      "rdf": null
+    },
     "catalog_stamp": {
       "declared_on": "DocumentNode",
       "applies_to": [
@@ -1662,6 +1697,16 @@
       "kind": "node_element",
       "em_json": "data.catalog_stamp",
       "value": null,
+      "rdf": null
+    },
+    "collar_elevation": {
+      "declared_on": "DocumentNode",
+      "applies_to": [
+        "DocumentNode"
+      ],
+      "kind": "node_element",
+      "em_json": "data.collar_elevation",
+      "value": "float (m, the vertical of the CRS of the borehole's region)",
       "rdf": null
     },
     "combiner": {
@@ -1882,6 +1927,16 @@
       "value": null,
       "rdf": null
     },
+    "interpolation": {
+      "declared_on": "CombinerNode",
+      "applies_to": [
+        "CombinerNode"
+      ],
+      "kind": "node_element",
+      "em_json": "data.interpolation",
+      "value": null,
+      "rdf": null
+    },
     "landmark": {
       "declared_on": "ExtractorNode",
       "applies_to": [
@@ -2041,6 +2096,7 @@
         "concepts": {
           "region": "em:FunctionalScaleRegion",
           "territory": "em:FunctionalScaleTerritory",
+          "settlement": "em:FunctionalScaleSettlement",
           "complex": "em:FunctionalScaleComplex",
           "building": "em:FunctionalScaleBuilding",
           "room": "em:FunctionalScaleRoom",
@@ -2076,6 +2132,16 @@
       "kind": "node_element",
       "em_json": "data.source_strength",
       "value": "enum: certain | probable | to_verify",
+      "rdf": null
+    },
+    "spot_height": {
+      "declared_on": "ExtractorNode",
+      "applies_to": [
+        "ExtractorNode"
+      ],
+      "kind": "node_element",
+      "em_json": "data.spot_height",
+      "value": null,
       "rdf": null
     },
     "step_m": {
@@ -2260,53 +2326,53 @@
     }
   },
   "datamodel": {
-    "digest": "sha256:a2f978e76b4cd9e614aa5b99d77e85b09b3b3186d6de64a17e5d9461ce4ce8b1",
+    "digest": "sha256:1bbdc01964d7c93ae12bcbb32bcfce30146c892d11feb05007796af915c85c4b",
     "versions": {
-      "nodes": "1.6.62",
-      "node_registry": "1.6.62",
-      "connections": "1.6.63",
-      "visual_rules": "1.6.53",
-      "qualia": "1.6.23",
-      "translations": "1.28"
+      "nodes": "1.6.64",
+      "node_registry": "1.6.64",
+      "connections": "1.6.64",
+      "visual_rules": "1.6.57",
+      "qualia": "1.6.24",
+      "translations": "1.29"
     },
     "digests": {
-      "nodes": "sha256:4ec25b06780896739780b0400e2fad2fe24f269f6504b5cecb4d8830adadb6ec",
-      "node_registry": "sha256:f65782d66ac7d8b1c175626999de2811b8c38099b49e2a3ae3d1206e2cc8a120",
-      "connections": "sha256:f9fc61f9449b75fcea3cf88b7b8dd5b9da93cc81b95bd5eaf955dfcc11246bfa",
-      "visual_rules": "sha256:40b9457e4312badc46987045155f510cc4762d9771041b330304991626aa7854",
-      "qualia": "sha256:350361e64fa83da229eef6734723abe0cefb45356db202caa44bf5e7fd6e1aae",
-      "translations": "sha256:db0dd93d177f39bd4e899e72aa5d0b04b9364e9e03d911eb7bf9d690f60ca402"
+      "nodes": "sha256:e872a55cba788670cdd57e723e92196795d0c1211943a502a432153880734b3b",
+      "node_registry": "sha256:49c8f9d7b8c8d223f4b61f611e064225ccb6e8ffd1e278ec4c50dfb103a830ae",
+      "connections": "sha256:0b11f626e2a7c989ed233358433b9858d2dc587e45cffdc21f38f2f487c5567a",
+      "visual_rules": "sha256:df6a7a949263b53a5171ee10b3f6358fa770f03bcfcdaa47e719c46d6e4c46f7",
+      "qualia": "sha256:14c9eb468be0fca12f21b9bc12075ee5aae325e3c48d5358e89a667543e0b772",
+      "translations": "sha256:c5e3ec58eed9d1c62556dd749c4667eb7d6d93f7fee2d80b6c00ebcbc63819fb"
     },
     "files": {
       "nodes": {
         "file": "s3Dgraphy_node_datamodel.json",
-        "digest": "sha256:4ec25b06780896739780b0400e2fad2fe24f269f6504b5cecb4d8830adadb6ec",
-        "version": "1.6.62"
+        "digest": "sha256:e872a55cba788670cdd57e723e92196795d0c1211943a502a432153880734b3b",
+        "version": "1.6.64"
       },
       "node_registry": {
         "file": "node_registry.generated.json",
-        "digest": "sha256:f65782d66ac7d8b1c175626999de2811b8c38099b49e2a3ae3d1206e2cc8a120",
-        "version": "1.6.62"
+        "digest": "sha256:49c8f9d7b8c8d223f4b61f611e064225ccb6e8ffd1e278ec4c50dfb103a830ae",
+        "version": "1.6.64"
       },
       "connections": {
         "file": "s3Dgraphy_connections_datamodel.json",
-        "digest": "sha256:f9fc61f9449b75fcea3cf88b7b8dd5b9da93cc81b95bd5eaf955dfcc11246bfa",
-        "version": "1.6.63"
+        "digest": "sha256:0b11f626e2a7c989ed233358433b9858d2dc587e45cffdc21f38f2f487c5567a",
+        "version": "1.6.64"
       },
       "visual_rules": {
         "file": "em_visual_rules.json",
-        "digest": "sha256:40b9457e4312badc46987045155f510cc4762d9771041b330304991626aa7854",
-        "version": "1.6.53"
+        "digest": "sha256:df6a7a949263b53a5171ee10b3f6358fa770f03bcfcdaa47e719c46d6e4c46f7",
+        "version": "1.6.57"
       },
       "qualia": {
         "file": "em_qualia_types.json",
-        "digest": "sha256:350361e64fa83da229eef6734723abe0cefb45356db202caa44bf5e7fd6e1aae",
-        "version": "1.6.23"
+        "digest": "sha256:14c9eb468be0fca12f21b9bc12075ee5aae325e3c48d5358e89a667543e0b772",
+        "version": "1.6.24"
       },
       "translations": {
         "file": "datamodel_translations.json",
-        "digest": "sha256:db0dd93d177f39bd4e899e72aa5d0b04b9364e9e03d911eb7bf9d690f60ca402",
-        "version": "1.28"
+        "digest": "sha256:c5e3ec58eed9d1c62556dd749c4667eb7d6d93f7fee2d80b6c00ebcbc63819fb",
+        "version": "1.29"
       }
     }
   }
