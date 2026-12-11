@@ -3,7 +3,7 @@
   "source": "s3dgraphy working tree at ../s3Dgraphy/src/s3dgraphy/JSON_config",
   "taken_from": {
     "config_dir": "../s3Dgraphy/src/s3dgraphy/JSON_config",
-    "git_commit": "5f2be25b44a2f16deffd96d49c83a78016fcc9c3",
+    "git_commit": "b34879472c9b2f8cfc23cd89b354e3d1e801aeaa",
     "git_dirty": false
   },
   "taken_on": "2026-12-11",
@@ -11,7 +11,7 @@
   "connections_version": "1.6.65",
   "qualia_version": "1.6.26",
   "em_ttl_version": "1.6.36",
-  "s3dgraphy_version": "1.6.0.dev187",
+  "s3dgraphy_version": "1.6.0.dev188",
   "operations": [
     "add_node",
     "update_field",
