@@ -1,0 +1,469 @@
+# THE CATALOGUE OF THE FIELD TOOLS — what an assistant may ask a StratiGraph node
+# to do, family by family.
+#
+# Decided by E.D. on 13 December 2026 (NIGHT MCP2, «le famiglie diventano
+# strumenti»). Two planes: the MECHANISM of the node's MCP surface (who comes in,
+# proposal → preview → confirmation, the author is whoever confirms, provenance,
+# risk) is one and lives in the server; the FAMILIES of commands (F01–F12) decide
+# which typed tools a client sees, and they are written HERE, because this
+# repository is the one place that says what can be asked in the field.
+#
+# A tool PROPOSES; it never writes. Every proposal is born beside the room and a
+# person confirms it. The server reads the compiled form of this file
+# (`stratigraph-templates phrasebook-build` → `dist/phrasebook/tools.json`, vendored
+# by the server's `sync-phrasebook.sh`), exactly as StratiField reads the compiled
+# sheets.
+#
+# Each tool carries:
+#   name, family, intents   the tool, its family (families.csv), and the intents of
+#                           the phrasebook it answers (phrases.csv, column `intents`)
+#   status                  available | unavailable (with `reason`)
+#   risk                    read      — answers, proposes nothing
+#                           normal    — a proposal, confirmed with any gesture
+#                           delicate  — a proposal that changes or removes what is
+#                                       already written: never direct, and its
+#                                       confirmation declares an explicit gesture
+#                                       (touch, click, keyboard), never the voice
+#   escalates               `on_overwrite`: a normal tool becomes delicate when the
+#                           value it would write replaces one already written
+#   fields                  name, type, required, and for closed values `from:` a
+#                           list of this file (unit_kinds, relations, quantities,
+#                           correctable) or `scheme:` a vocabulary of
+#                           vocabularies/schemes (the compiled form carries its terms)
+#   sheet_fields            the boxes of the reference sheet the tool fills; a tool
+#                           is offered on a sheet only if the sheet has them
+#   checks                  what the node verifies BEFORE making the proposal
+#   emits                   the generic operations the proposal is made of — the
+#                           translation itself is the server's code, which follows
+#                           the reference sheet's recipe box by box
+#   readback                the sentence read back to the person, by language.
+#                           `{slot}` is a value; `[ … ]` is dropped when a slot in it
+#                           is empty
+#
+# Languages of the readback: en and it today. A language is added here, by a
+# person who answers for it, never by the server.
+
+phrasebook_version: "0.1.0"
+reference_sheet: iccd-us-2021
+
+# The labels a person says for a unit, and the node type each one is born as.
+# USM (masonry) is a US by datamodel: the label stays in the name.
+unit_kinds:
+  US: US
+  USM: US
+  USN: USN
+  USD: USD
+  USVs: USVs
+  USVn: USVn
+
+# The stratigraphic relations, as a person says them, and the edge each one writes
+# (from the reference sheet's recipe, box by box; `has_same_time` and `is_part_of`
+# from the datamodel, as StratiField's RELATION_WORDS).
+#   direction: forward (unit → other) | swap (other → unit) | symmetric
+relations:
+  - {id: overlies,        edge_type: overlies,      direction: forward,   sheet_field: copre,           en: overlies,            it: copre}
+  - {id: is_overlain_by,  edge_type: overlies,      direction: swap,      sheet_field: coperto_da,      en: is overlain by,      it: coperto da}
+  - {id: cuts,            edge_type: cuts,          direction: forward,   sheet_field: taglia,          en: cuts,                it: taglia}
+  - {id: is_cut_by,       edge_type: cuts,          direction: swap,      sheet_field: tagliato_da,     en: is cut by,           it: tagliato da}
+  - {id: fills,           edge_type: fills,         direction: forward,   sheet_field: riempie,         en: fills,               it: riempie}
+  - {id: is_filled_by,    edge_type: fills,         direction: swap,      sheet_field: riempito_da,     en: is filled by,        it: riempito da}
+  - {id: abuts,           edge_type: abuts,         direction: forward,   sheet_field: si_appoggia_a,   en: abuts,               it: si appoggia a}
+  - {id: is_abutted_by,   edge_type: abuts,         direction: swap,      sheet_field: gli_si_appoggia, en: is abutted by,       it: gli si appoggia}
+  - {id: is_after,        edge_type: is_after,      direction: forward,   sheet_field: posteriore_a,    en: is later than,       it: posteriore a}
+  - {id: is_before,       edge_type: is_after,      direction: swap,      sheet_field: anteriore_a,     en: is earlier than,     it: anteriore a}
+  - {id: equals,          edge_type: equals,        direction: symmetric, sheet_field: uguale_a,        en: is the same as,      it: uguale a}
+  - {id: bonded_to,       edge_type: bonded_to,     direction: symmetric, sheet_field: si_lega_a,       en: is bonded to,        it: si lega a}
+  - {id: has_same_time,   edge_type: has_same_time, direction: symmetric, sheet_field: "",              en: is contemporary with, it: contemporaneo a}
+  - {id: is_part_of,      edge_type: is_part_of,    direction: forward,   sheet_field: "",              en: is part of,          it: è parte di}
+
+# What can be measured on a unit (F04). `elevation` goes to the box QUOTE, the rest
+# to MISURE, as the recipe says (`per_item_from: $item.qualia`).
+quantities:
+  - {id: elevation, sheet_field: quote,  en: elevation, it: quota}
+  - {id: length,    sheet_field: misure, en: length,    it: lunghezza}
+  - {id: width,     sheet_field: misure, en: width,     it: larghezza}
+  - {id: thickness, sheet_field: misure, en: thickness, it: spessore}
+  - {id: depth,     sheet_field: misure, en: depth,     it: profondità}
+  - {id: height,    sheet_field: misure, en: height,    it: altezza}
+  - {id: diameter,  sheet_field: misure, en: diameter,  it: diametro}
+
+# The written values that F02/F08 fill and F10 corrects. `target` says where the
+# value lives in the graph: the unit's own `description`, or a property node of
+# that `property_type` hanging from the unit with `has_property` (the recipe).
+correctable:
+  - {id: description,              target: description,  sheet_field: descrizione,          en: description,              it: descrizione}
+  - {id: color,                    target: property,     sheet_field: colore,               en: colour,                   it: colore,                 scheme: iccd-us-colore}
+  - {id: texture,                  target: property,     sheet_field: consistenza,          en: consistency,              it: consistenza,            scheme: iccd-us-consistenza}
+  - {id: conservation_state,       target: property,     sheet_field: stato_conservazione,  en: state of conservation,    it: stato di conservazione, scheme: iccd-us-stato-conservazione}
+  - {id: certainty_level,          target: property,     sheet_field: affidabilita,         en: reliability,              it: affidabilità,           scheme: iccd-us-affidabilita}
+  - {id: formation_mode_description, target: property,   sheet_field: modo_formazione,      en: mode of formation,        it: modo di formazione}
+  - {id: inorganic_components,     target: property,     sheet_field: componenti_inorganici, en: inorganic components,    it: componenti inorganici}
+  - {id: organic_components,       target: property,     sheet_field: componenti_organici,  en: organic components,       it: componenti organici}
+  - {id: criteria_of_distinction,  target: property,     sheet_field: criteri_distinzione,  en: criteria of distinction,  it: criteri di distinzione}
+  - {id: observations,             target: property,     sheet_field: osservazioni,         en: observations,             it: osservazioni}
+  - {id: interpretation,           target: property,     sheet_field: interpretazione,      en: interpretation,           it: interpretazione}
+  - {id: dating,                   target: property,     sheet_field: datazione,            en: dating,                   it: datazione}
+
+tools:
+  # ── F01 · opening and managing records ────────────────────────────────────
+  - name: create_unit
+    family: F01
+    intents: [crea_unita]
+    status: available
+    risk: normal
+    summary:
+      en: Propose a new stratigraphic unit, with its number and, if said, its area.
+      it: Propone una nuova unità stratigrafica, col suo numero e, se detta, la sua area.
+    fields:
+      - {name: kind, type: choice, from: unit_kinds, required: true}
+      - {name: number, type: integer, required: true}
+      - {name: area, type: text, required: false}
+      - {name: description, type: longtext, required: false}
+    sheet_fields: [us, area, descrizione]
+    checks: [kind_is_known, number_is_free_in_area]
+    emits: [add_node, add_edge, update_field]
+    readback:
+      en: "Create {kind} {number}[ in area {area}][: {description}]."
+      it: "Crea {kind} {number}[ nell'area {area}][: {description}]."
+
+  - name: open_unit
+    family: F01
+    intents: [apri_unita, rileggi_unita]
+    status: available
+    risk: read
+    summary:
+      en: The record of one unit, its relations and its attachments, with a sentence that reads it back.
+      it: La scheda di un'unità, i suoi rapporti e i suoi allegati, con la frase che la rilegge.
+    fields:
+      - {name: unit, type: unit_ref, required: true}
+      - {name: area, type: text, required: false}
+    sheet_fields: []
+    checks: [unit_exists]
+    emits: []
+    readback:
+      en: "{kind} {number}[ in area {area}][: {description}]."
+      it: "{kind} {number}[ nell'area {area}][: {description}]."
+
+  - name: next_unit_number
+    family: F01
+    intents: [numera_unita]
+    status: available
+    risk: read
+    side_effect: reservation
+    summary:
+      en: Keep the next free number aside for a kind of unit in an area — the same reservation as POST /v1/rooms/{room}/numbers. Nothing is written in the study.
+      it: Tiene da parte il prossimo numero libero per un tipo di unità in un'area — la stessa prenotazione di POST /v1/rooms/{room}/numbers. Nello studio non si scrive niente.
+    fields:
+      - {name: kind, type: choice, from: unit_kinds, required: true}
+      - {name: area, type: text, required: false}
+    sheet_fields: [us]
+    checks: [kind_is_known]
+    emits: []
+    readback:
+      en: "{kind} {number}[ in area {area}] is kept aside for you."
+      it: "{kind} {number}[ nell'area {area}] è tenuto da parte per te."
+
+  - name: delete_unit
+    family: F01
+    intents: []
+    status: available
+    risk: delicate
+    summary:
+      en: Propose to delete a unit, with its properties and its relations. Delicate — confirmed only with an explicit gesture.
+      it: Propone di cancellare un'unità, con le sue proprietà e i suoi rapporti. Delicata — si conferma solo con un gesto esplicito.
+    fields:
+      - {name: unit, type: unit_ref, required: true}
+      - {name: area, type: text, required: false}
+    sheet_fields: []
+    checks: [unit_exists]
+    emits: [remove_edge, remove_node]
+    readback:
+      en: "Delete {kind} {number}[ in area {area}], its properties and its relations."
+      it: "Cancella {kind} {number}[ nell'area {area}], le sue proprietà e i suoi rapporti."
+
+  # ── F02 · describing deposits and structures ──────────────────────────────
+  - name: describe_unit
+    family: F02
+    intents: [descrivi_unita, colore, compila_campo]
+    status: available
+    risk: normal
+    escalates: on_overwrite
+    summary:
+      en: Propose the description of a unit — free text and the closed values of the sheet (colour, consistency, state of conservation, reliability). Say at least one.
+      it: Propone la descrizione di un'unità — testo libero e i valori chiusi della scheda (colore, consistenza, stato di conservazione, affidabilità). Almeno uno.
+    fields:
+      - {name: unit, type: unit_ref, required: true}
+      - {name: area, type: text, required: false}
+      - {name: description, type: longtext, required: false, correctable: description}
+      - {name: color, type: term, scheme: iccd-us-colore, required: false, correctable: color}
+      - {name: texture, type: term, scheme: iccd-us-consistenza, required: false, correctable: texture}
+      - {name: conservation_state, type: term, scheme: iccd-us-stato-conservazione, required: false, correctable: conservation_state}
+      - {name: certainty_level, type: term, scheme: iccd-us-affidabilita, required: false, correctable: certainty_level}
+      - {name: formation_mode_description, type: longtext, required: false, correctable: formation_mode_description}
+      - {name: inorganic_components, type: longtext, required: false, correctable: inorganic_components}
+      - {name: organic_components, type: longtext, required: false, correctable: organic_components}
+      - {name: criteria_of_distinction, type: longtext, required: false, correctable: criteria_of_distinction}
+      - {name: observations, type: longtext, required: false, correctable: observations}
+    sheet_fields: [descrizione, colore, consistenza, stato_conservazione, affidabilita, modo_formazione, componenti_inorganici, componenti_organici, criteri_distinzione, osservazioni]
+    checks: [unit_exists, terms_in_vocabulary, at_least_one_value]
+    emits: [update_field, add_node, add_edge]
+    readback:
+      en: "{kind} {number}: {values}."
+      it: "{kind} {number}: {values}."
+
+  # ── F03 · stratigraphic relationships ─────────────────────────────────────
+  - name: add_relation
+    family: F03
+    intents: [rapporto, parte_di]
+    status: available
+    risk: normal
+    summary:
+      en: Propose a stratigraphic relation between two units that exist in this room.
+      it: Propone un rapporto stratigrafico fra due unità che esistono in questa stanza.
+    fields:
+      - {name: unit, type: unit_ref, required: true}
+      - {name: relation, type: choice, from: relations, required: true}
+      - {name: other, type: unit_ref, required: true}
+      - {name: area, type: text, required: false}
+      - {name: other_area, type: text, required: false}
+    sheet_fields: [copre, coperto_da, taglia, tagliato_da, riempie, riempito_da, si_appoggia_a, gli_si_appoggia, posteriore_a, anteriore_a, uguale_a, si_lega_a]
+    checks: [unit_exists, other_exists, not_the_same_unit, relation_not_already_there]
+    emits: [add_edge]
+    readback:
+      en: "{unit_name} {relation} {other_name}."
+      it: "{unit_name} {relation} {other_name}."
+
+  - name: remove_relation
+    family: F03
+    intents: [rimuovi_rapporto]
+    status: available
+    risk: delicate
+    summary:
+      en: Propose to remove a relation already recorded between two units. Delicate — confirmed only with an explicit gesture.
+      it: Propone di togliere un rapporto già registrato fra due unità. Delicata — si conferma solo con un gesto esplicito.
+    fields:
+      - {name: unit, type: unit_ref, required: true}
+      - {name: relation, type: choice, from: relations, required: true}
+      - {name: other, type: unit_ref, required: true}
+      - {name: area, type: text, required: false}
+      - {name: other_area, type: text, required: false}
+    sheet_fields: [copre, coperto_da, taglia, tagliato_da, riempie, riempito_da, si_appoggia_a, gli_si_appoggia, posteriore_a, anteriore_a, uguale_a, si_lega_a]
+    checks: [unit_exists, other_exists, relation_is_there]
+    emits: [remove_edge]
+    readback:
+      en: "Remove the relation: {unit_name} {relation} {other_name}."
+      it: "Togli il rapporto: {unit_name} {relation} {other_name}."
+
+  # ── F04 · measurements, coordinates and codes ─────────────────────────────
+  - name: record_measurement
+    family: F04
+    intents: [misure_e_quote]
+    status: available
+    risk: normal
+    summary:
+      en: Propose one measurement or elevation of a unit, with its unit of measure.
+      it: Propone una misura o una quota di un'unità, con la sua unità di misura.
+    fields:
+      - {name: unit, type: unit_ref, required: true}
+      - {name: area, type: text, required: false}
+      - {name: quantity, type: choice, from: quantities, required: true}
+      - {name: value, type: number, required: true}
+      - {name: units, type: choice, values: [m, cm, mm, m a.s.l.], required: true}
+      - {name: point, type: text, required: false}
+    sheet_fields: [quote, misure]
+    checks: [unit_exists]
+    emits: [add_node, add_edge]
+    readback:
+      en: "{kind} {number}: {quantity} {value} {units}[ at point {point}]."
+      it: "{kind} {number}: {quantity} {value} {units}[ al punto {point}]."
+
+  # ── F05 · finds, F06 · samples — declared, not yet available ──────────────
+  - name: record_find
+    family: F05
+    intents: [registra_reperto]
+    status: unavailable
+    reason:
+      en: "Finds wait for the datamodel: a find has a node type (SF) but no record sheet of its own yet, so a tool would have nowhere to write what is said. See the design note «StratiField — the sheets and nodes missing from the datamodel» (13 December 2026)."
+      it: "I reperti aspettano il datamodel: un reperto ha un tipo di nodo (SF) ma non ancora una scheda sua, e uno strumento non avrebbe dove scrivere quello che si dice. Vedi la nota «StratiField — le schede e i nodi che mancano nel datamodel» (13 dicembre 2026)."
+    risk: normal
+    summary:
+      en: Not available yet — finds wait for the datamodel.
+      it: Non ancora disponibile — i reperti aspettano il datamodel.
+    fields: []
+    sheet_fields: []
+    checks: []
+    emits: []
+    readback: {en: "", it: ""}
+
+  - name: record_sample
+    family: F06
+    intents: [registra_campione]
+    status: unavailable
+    reason:
+      en: "Samples wait for the datamodel: there is no node type for a sample yet, and no edge that ties it to the unit it was taken from. See the design note «StratiField — the sheets and nodes missing from the datamodel» (13 December 2026)."
+      it: "I campioni aspettano il datamodel: non c'è ancora un tipo di nodo per il campione, né un arco che lo leghi all'unità da cui è preso. Vedi la nota «StratiField — le schede e i nodi che mancano nel datamodel» (13 dicembre 2026)."
+    risk: normal
+    summary:
+      en: Not available yet — samples wait for the datamodel.
+      it: Non ancora disponibile — i campioni aspettano il datamodel.
+    fields: []
+    sheet_fields: []
+    checks: []
+    emits: []
+    readback: {en: "", it: ""}
+
+  # ── F07 · photos, drawings and 3D (attaching only) ────────────────────────
+  - name: attach_file
+    family: F07
+    intents: [allega_foto, allega_foto_multiple, allega_documento]
+    status: available
+    risk: normal
+    summary:
+      en: Propose to attach to a unit a file ALREADY deposited in this room's bucket (POST /v1/rooms/{room}/objects), named by its digest.
+      it: Propone di allegare a un'unità un file GIÀ depositato nel bucket della stanza (POST /v1/rooms/{room}/objects), nominato col suo digest.
+    fields:
+      - {name: unit, type: unit_ref, required: true}
+      - {name: area, type: text, required: false}
+      - {name: object, type: object_ref, required: true}
+      - {name: label, type: text, required: false}
+    sheet_fields: [fotografie, piante, sezioni, prospetti]
+    checks: [unit_exists, object_is_in_bucket, not_already_attached]
+    emits: [add_node, add_edge]
+    readback:
+      en: "Attach {object_name} to {kind} {number}[: {label}]."
+      it: "Allega {object_name} a {kind} {number}[: {label}]."
+
+  # ── F08 · interpretation and dating ───────────────────────────────────────
+  - name: interpret_unit
+    family: F08
+    intents: [interpretazione]
+    status: available
+    risk: normal
+    escalates: on_overwrite
+    summary:
+      en: Propose the interpretation of a unit, as the archaeologist says it — uncertainty included.
+      it: Propone l'interpretazione di un'unità, come la dice l'archeologo — incertezza compresa.
+    fields:
+      - {name: unit, type: unit_ref, required: true}
+      - {name: area, type: text, required: false}
+      - {name: interpretation, type: longtext, required: true, correctable: interpretation}
+    sheet_fields: [interpretazione]
+    checks: [unit_exists]
+    emits: [add_node, add_edge, update_field]
+    readback:
+      en: "{kind} {number}, interpretation: {interpretation}."
+      it: "{kind} {number}, interpretazione: {interpretation}."
+
+  - name: date_unit
+    family: F08
+    intents: [datazione]
+    status: available
+    risk: normal
+    escalates: on_overwrite
+    summary:
+      en: Propose the dating of a unit, in the words of whoever dates it.
+      it: Propone la datazione di un'unità, nelle parole di chi la data.
+    fields:
+      - {name: unit, type: unit_ref, required: true}
+      - {name: area, type: text, required: false}
+      - {name: dating, type: text, required: true, correctable: dating}
+    sheet_fields: [datazione]
+    checks: [unit_exists]
+    emits: [add_node, add_edge, update_field]
+    readback:
+      en: "{kind} {number}, dating: {dating}."
+      it: "{kind} {number}, datazione: {dating}."
+
+  # ── F10 · corrections, confirmations and checks ───────────────────────────
+  - name: correct_value
+    family: F10
+    intents: [correggi_valore]
+    status: available
+    risk: delicate
+    summary:
+      en: Propose to change a value already written on a unit. Delicate — confirmed only with an explicit gesture.
+      it: Propone di cambiare un valore già scritto su un'unità. Delicata — si conferma solo con un gesto esplicito.
+    fields:
+      - {name: unit, type: unit_ref, required: true}
+      - {name: area, type: text, required: false}
+      - {name: field, type: choice, from: correctable, required: true}
+      - {name: value, type: longtext, required: true}
+    sheet_fields: []
+    checks: [unit_exists, value_is_written, terms_in_vocabulary]
+    emits: [update_field]
+    readback:
+      en: "{kind} {number}: change {field} from «{before}» to «{value}»."
+      it: "{kind} {number}: cambia {field} da «{before}» a «{value}»."
+
+  - name: cancel_last_proposal
+    family: F10
+    intents: [annulla]
+    status: available
+    risk: read
+    side_effect: discards_a_proposal
+    summary:
+      en: «Undo» before anything is written — throw away your most recent proposal still waiting in this room. What is already confirmed is undone by remove_relation, delete_unit or correct_value.
+      it: «Annulla» prima che si scriva — butta la tua proposta più recente ancora in attesa in questa stanza. Quello che è già confermato si annulla con remove_relation, delete_unit o correct_value.
+    fields: []
+    sheet_fields: []
+    checks: [a_proposal_of_yours_is_waiting]
+    emits: []
+    readback:
+      en: "Discarded: {readback}"
+      it: "Buttata: {readback}"
+
+  - name: missing_fields
+    family: F10
+    intents: [campi_mancanti, verifica]
+    status: available
+    risk: read
+    summary:
+      en: Which boxes of a unit are still empty, among those the field tools can fill.
+      it: Quali caselle di un'unità sono ancora vuote, fra quelle che gli strumenti di campo sanno riempire.
+    fields:
+      - {name: unit, type: unit_ref, required: true}
+      - {name: area, type: text, required: false}
+    sheet_fields: []
+    checks: [unit_exists]
+    emits: []
+    readback:
+      en: "{kind} {number} still lacks: {missing}."
+      it: "A {kind} {number} mancano ancora: {missing}."
+
+  # ── F11 · questions to the record (read only) ─────────────────────────────
+  - name: query_units
+    family: F11
+    intents: [interroga, elenca_unita]
+    status: available
+    risk: read
+    summary:
+      en: The units of this room, filtered by kind, area or a word in their name or description.
+      it: Le unità di questa stanza, filtrate per tipo, area o una parola nel nome o nella descrizione.
+    fields:
+      - {name: kind, type: choice, from: unit_kinds, required: false}
+      - {name: area, type: text, required: false}
+      - {name: text, type: text, required: false}
+    sheet_fields: []
+    checks: []
+    emits: []
+    readback:
+      en: "{count} units[ of kind {kind}][ in area {area}]."
+      it: "{count} unità[ di tipo {kind}][ nell'area {area}]."
+
+  - name: operations_from_recording
+    family: F11
+    intents: []
+    status: available
+    risk: read
+    summary:
+      en: The operations written, and the proposals waiting, that came from one recording — to find what to review when its transcript is corrected.
+      it: Le operazioni scritte, e le proposte in attesa, nate da una registrazione — per ritrovare che cosa rivedere quando la sua trascrizione viene corretta.
+    fields:
+      - {name: object, type: object_ref, required: true}
+      - {name: transcript_version, type: text, required: false}
+    sheet_fields: []
+    checks: []
+    emits: []
+    readback:
+      en: "{count} operations and {waiting} proposals came from this recording."
+      it: "{count} operazioni e {waiting} proposte vengono da questa registrazione."

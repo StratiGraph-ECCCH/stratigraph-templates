@@ -28,6 +28,7 @@ pages/spec
 :maxdepth: 2
 
 pages/usage
+pages/phrasebook
 ```
 
 ```{toctree}

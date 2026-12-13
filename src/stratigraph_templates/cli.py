@@ -18,6 +18,7 @@ from .vocab import Vocabularies, VocabularyError
 from .xsd_extract import extract_xsd
 from .packages import PackageError
 from . import idai_extract
+from . import phrasebook as phrasebook_module
 
 
 def _all_template_ids() -> List[str]:
@@ -289,6 +290,32 @@ def cmd_vocab(args) -> int:
     return 0
 
 
+def cmd_phrasebook_build(args) -> int:
+    """Check the phrasebook (families, tools, phrases) and compile it to
+    dist/phrasebook/ — what the server vendors with its sync-phrasebook.sh."""
+    out = Path(args.out)
+    if args.check:
+        book = phrasebook_module.load()
+        import json as _json
+        snapshot = _json.loads(phrasebook_module.SNAPSHOT_PATH.read_text(encoding="utf-8"))
+        problems = phrasebook_module.check(
+            book, snapshot=snapshot, sheets=phrasebook_module._latest_sheets(),
+            known_schemes=_vocab().scheme_ids())
+        if problems:
+            raise phrasebook_module.PhrasebookError(problems)
+        print(f"✓ phrasebook holds: {len(book['catalogue']['tools'])} tools, "
+              f"{len(book['families'])} families, {len(book['phrases'])} phrases")
+        return 0
+    told = phrasebook_module.build(out)
+    available = [t["name"] for t in told["tools"] if t["status"] == "available"]
+    print(f"✓ phrasebook {told['phrasebook_version']} → {out}")
+    print(f"    {told['digest']}")
+    print(f"    {len(told['tools'])} tools ({len(available)} available), "
+          f"{len(told['families'])} families, {told['phrases']['count']} phrases in "
+          f"{', '.join(told['phrases']['languages'])}")
+    return 0
+
+
 def main(argv: Optional[List[str]] = None) -> int:
     ap = argparse.ArgumentParser(prog="stratigraph-templates", description=__doc__)
     ap.add_argument("--snapshot", action="store_true",
@@ -360,6 +387,12 @@ def main(argv: Optional[List[str]] = None) -> int:
     p.add_argument("--check", action="store_true", help="compile and say, write nothing")
     p.set_defaults(func=cmd_package_build)
 
+    p = sub.add_parser("phrasebook-build",
+                       help="check the phrasebook and compile it to dist/phrasebook/")
+    p.add_argument("-o", "--out", default=str(phrasebook_module.DIST_DIR))
+    p.add_argument("--check", action="store_true", help="check and say, write nothing")
+    p.set_defaults(func=cmd_phrasebook_build)
+
     p = sub.add_parser("vocab", help="list schemes, or resolve a concept label")
     p.add_argument("--scheme")
     p.add_argument("--concept")
@@ -371,7 +404,8 @@ def main(argv: Optional[List[str]] = None) -> int:
         return args.func(args)
     except (ValidationError, RenderError, VocabularyError, MissingLabel, RegistryUnavailable,
             RegistryDivergence, CompileError, FileNotFoundError,
-            idai_extract.IdaiFieldError, PackageError) as exc:
+            idai_extract.IdaiFieldError, PackageError,
+            phrasebook_module.PhrasebookError) as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 2
 

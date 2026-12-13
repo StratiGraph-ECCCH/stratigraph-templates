@@ -90,6 +90,8 @@ vocabularies/fixtures/         fake micro-schemes, for testing
 examples/                      test data
 registry/                      snapshot of what s3Dgraphy declares — THE source for validate and build
 dist/schede/                   the COMPILED definitions (self-contained JSON): what an app vendors
+phrasebook/                    what can be asked in the field: families, tools, phrases
+dist/phrasebook/               the COMPILED phrasebook (tools.json, phrases.json): what the node vendors
 src/stratigraph_templates/     the reference implementation (reads, validates, renders)
 drafts/                        drafts extracted from XSD standards: proposals, not truth
 tests/                         the suite, and the broken definitions the gates must catch
@@ -165,6 +167,71 @@ git clone --filter=blob:none --sparse https://github.com/dainst/idai-field.git
 git -C idai-field sparse-checkout set core/config core/src/configuration core/src/model/configuration
 git -C idai-field cat-file -e 4b5c1e2c3c499d4bd125d0eda61cc6f5c94ffcd4^{commit} && echo ok
 ```
+
+## The phrasebook — what can be asked in the field
+
+The phrasebook says what a person on an excavation can ask a StratiGraph node to
+do, by voice or through an assistant. It lives in `phrasebook/`, beside the
+sheets and the vocabularies, because it answers the same question as they do,
+asked out loud: what can be recorded, and how.
+
+Version 0.1.0 holds the 276 phrases of task T7.3 that the partners of the case
+studies have already read aloud, in seven languages, sorted into twelve families
+of commands.
+
+### Families, tools and phrases
+
+A **family** groups the commands of one kind of work: opening records (F01),
+describing deposits (F02), stratigraphic relationships (F03), measurements
+(F04), finds (F05), samples (F06), photos and drawings (F07), interpretation and
+dating (F08), the field diary (F09), corrections (F10), questions to the record
+(F11), geophysics (F12).
+
+A **tool** is what a node offers an assistant for one family: `create_unit`,
+`describe_unit`, `add_relation`, `record_measurement` and the others. Each tool
+declares its fields with their types, the closed values a field accepts (taken
+from the vocabularies of this repository), a risk class, and the sentence the
+node reads back to the person before anything is written.
+
+A **phrase** is something a person says. Each phrase names the tool it calls and
+the fields of that tool, and carries a status: `proposed` until a person who
+answers for it verifies it with their ORCID iD.
+
+### The risk class
+
+Every tool proposes and never writes: a person confirms. The risk class says how
+that confirmation happens.
+
+- `read` tools answer and propose nothing.
+- `normal` tools make a proposal that any gesture confirms, the voice included.
+- `delicate` tools change or remove what is already written: changing a value,
+  removing a relation, deleting a unit. Their confirmation declares an explicit
+  gesture, a touch, a click or a key, never the voice.
+
+A `normal` tool that would replace a value already written becomes `delicate` for
+that proposal.
+
+### What is available
+
+F01, F02, F03, F04, F08, F10 and F11 are available, and F07 for attaching a file
+already deposited in the room's bucket. Finds (F05) and samples (F06) are
+declared and wait for the datamodel. The field diary (F09) and geophysics (F12)
+are dictated text and requests for analysis, and are not tools.
+
+### Building it
+
+```
+.venv/bin/stratigraph-templates phrasebook-build
+```
+
+The build checks the families, the tools and the phrases against each other,
+against the reference sheet and against the registry snapshot of s3Dgraphy, and
+writes `dist/phrasebook/tools.json` and `dist/phrasebook/phrases.json`.
+StratiGraph Server vendors that folder and offers the tools on its MCP surface.
+
+A node can add its own phrases for one excavation or one community in a local
+folder. It counts them and declares the number, and good local phrases come back
+to this repository as proposals.
 
 ## The five kinds of definition
 

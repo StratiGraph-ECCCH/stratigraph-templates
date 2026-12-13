@@ -45,6 +45,7 @@ README = {
     "compiled": "The compiled form",
     "kinds": "The five kinds of definition",
     "usage": "Usage",
+    "phrasebook": "The phrasebook",
     "licences": "Licences",
 }
 
@@ -194,6 +195,8 @@ def wrappers(lang: str) -> None:
     # 4 · usage — the README examples, then the real help of every command
     #     (generated headings sit ONE level below «## Usage», the page title)
     page("usage", include("README.md", section(readme, README["usage"])) + "\n" + cli_reference(lang))
+    # 5 · the phrasebook — what can be asked in the field (13 Dec 2026)
+    page("phrasebook", include("README.md", section(readme, README["phrasebook"])))
     # 6 · licences — the README summary, then LICENSING.md in full
     page("licences-summary", include("README.md", section(readme, README["licences"])))
     page("licensing", include("LICENSING.md"))

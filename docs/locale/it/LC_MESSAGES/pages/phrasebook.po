@@ -1,0 +1,77 @@
+# Italian translation of the stratigraph-templates documentation.
+# The English text (README.md, SPEC.md, LICENSING.md) is the source; each msgstr is
+# the original Italian of that paragraph. Refresh with sphinx-build -b gettext +
+# sphinx-intl update -l it.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: stratigraph-templates 0.1\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-13 12:56+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: Emanuel Demetrescu <emanuel.demetrescu@cnr.it>\n"
+"Language: it\n"
+"Language-Team: Italian\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "The phrasebook — what can be asked in the field"
+msgstr "Il frasario — che cosa si può chiedere sul campo"
+
+msgid "The phrasebook says what a person on an excavation can ask a StratiGraph node to do, by voice or through an assistant. It lives in `phrasebook/`, beside the sheets and the vocabularies, because it answers the same question as they do, asked out loud: what can be recorded, and how."
+msgstr "Il frasario dice che cosa una persona sullo scavo può chiedere a un nodo StratiGraph, a voce o attraverso un assistente. Vive in `phrasebook/`, accanto alle schede e ai vocabolari, perché risponde alla loro stessa domanda detta ad alta voce: che cosa si può registrare, e come."
+
+msgid "Version 0.1.0 holds the 276 phrases of task T7.3 that the partners of the case studies have already read aloud, in seven languages, sorted into twelve families of commands."
+msgstr "La versione 0.1.0 contiene le 276 frasi del task T7.3 che i partner dei casi studio hanno già letto ad alta voce, in sette lingue, ordinate in dodici famiglie di comandi."
+
+msgid "Families, tools and phrases"
+msgstr "Famiglie, strumenti e frasi"
+
+msgid "A **family** groups the commands of one kind of work: opening records (F01), describing deposits (F02), stratigraphic relationships (F03), measurements (F04), finds (F05), samples (F06), photos and drawings (F07), interpretation and dating (F08), the field diary (F09), corrections (F10), questions to the record (F11), geophysics (F12)."
+msgstr "Una **famiglia** raccoglie i comandi di un tipo di lavoro: aprire le schede (F01), descrivere i depositi (F02), i rapporti stratigrafici (F03), le misure (F04), i reperti (F05), i campioni (F06), foto e disegni (F07), interpretazione e datazione (F08), il diario di campo (F09), le correzioni (F10), le domande alla scheda (F11), la geofisica (F12)."
+
+msgid "A **tool** is what a node offers an assistant for one family: `create_unit`, `describe_unit`, `add_relation`, `record_measurement` and the others. Each tool declares its fields with their types, the closed values a field accepts (taken from the vocabularies of this repository), a risk class, and the sentence the node reads back to the person before anything is written."
+msgstr "Uno **strumento** è ciò che un nodo offre a un assistente per una famiglia: `create_unit`, `describe_unit`, `add_relation`, `record_measurement` e gli altri. Ogni strumento dichiara i suoi campi con il loro tipo, i valori chiusi che un campo accetta (presi dai vocabolari di questo repository), una classe di rischio e la frase che il nodo rilegge alla persona prima che si scriva qualcosa."
+
+msgid "A **phrase** is something a person says. Each phrase names the tool it calls and the fields of that tool, and carries a status: `proposed` until a person who answers for it verifies it with their ORCID iD."
+msgstr "Una **frase** è qualcosa che una persona dice. Ogni frase nomina lo strumento che chiama e i campi di quello strumento, e porta uno stato: `proposed` finché una persona che ne risponde non la verifica col suo ORCID iD."
+
+msgid "The risk class"
+msgstr "La classe di rischio"
+
+msgid "Every tool proposes and never writes: a person confirms. The risk class says how that confirmation happens."
+msgstr "Ogni strumento propone e non scrive mai: conferma una persona. La classe di rischio dice come avviene quella conferma."
+
+msgid "`read` tools answer and propose nothing."
+msgstr "Gli strumenti `read` rispondono e non propongono niente."
+
+msgid "`normal` tools make a proposal that any gesture confirms, the voice included."
+msgstr "Gli strumenti `normal` fanno una proposta che qualunque gesto conferma, voce compresa."
+
+msgid "`delicate` tools change or remove what is already written: changing a value, removing a relation, deleting a unit. Their confirmation declares an explicit gesture, a touch, a click or a key, never the voice."
+msgstr "Gli strumenti `delicate` cambiano o tolgono ciò che è già scritto: cambiare un valore, togliere un rapporto, cancellare un'unità. La loro conferma dichiara un gesto esplicito, un tocco, un clic o un tasto, mai la voce."
+
+msgid "A `normal` tool that would replace a value already written becomes `delicate` for that proposal."
+msgstr "Uno strumento `normal` che sostituirebbe un valore già scritto diventa `delicate` per quella proposta."
+
+msgid "What is available"
+msgstr "Che cosa è disponibile"
+
+msgid "F01, F02, F03, F04, F08, F10 and F11 are available, and F07 for attaching a file already deposited in the room's bucket. Finds (F05) and samples (F06) are declared and wait for the datamodel. The field diary (F09) and geophysics (F12) are dictated text and requests for analysis, and are not tools."
+msgstr "Sono disponibili F01, F02, F03, F04, F08, F10 e F11, e F07 per allegare un file già depositato nel bucket della stanza. I reperti (F05) e i campioni (F06) sono dichiarati e aspettano il datamodel. Il diario di campo (F09) e la geofisica (F12) sono testo dettato e richieste di analisi, e non sono strumenti."
+
+msgid "Building it"
+msgstr "Compilarlo"
+
+msgid ".venv/bin/stratigraph-templates phrasebook-build\n"
+msgstr ".venv/bin/stratigraph-templates phrasebook-build\n"
+
+msgid "The build checks the families, the tools and the phrases against each other, against the reference sheet and against the registry snapshot of s3Dgraphy, and writes `dist/phrasebook/tools.json` and `dist/phrasebook/phrases.json`. StratiGraph Server vendors that folder and offers the tools on its MCP surface."
+msgstr "La compilazione controlla famiglie, strumenti e frasi fra loro, contro la scheda di riferimento e contro l'istantanea del registro di s3Dgraphy, e scrive `dist/phrasebook/tools.json` e `dist/phrasebook/phrases.json`. StratiGraph Server copia quella cartella e offre gli strumenti sulla sua superficie MCP."
+
+msgid "A node can add its own phrases for one excavation or one community in a local folder. It counts them and declares the number, and good local phrases come back to this repository as proposals."
+msgstr "Un nodo può aggiungere le sue frasi, di uno scavo o di una comunità, in una cartella locale. Le conta e ne dichiara il numero, e le frasi locali buone risalgono a questo repository come proposte."
+
