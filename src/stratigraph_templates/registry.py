@@ -530,6 +530,8 @@ def from_s3dgraphy() -> Registry:
 
         for group in target_groups():
             for t in group.get("targets", []):
+                if not t.get("em_type"):  # a CIDOC-direct target has no EM type to record
+                    continue
                 targets[t["em_type"]] = t.get("cidoc", "")
     except Exception:  # the curated catalogue is a bonus, not a precondition
         targets = {}
