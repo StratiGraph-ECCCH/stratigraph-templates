@@ -3,15 +3,15 @@
   "source": "s3dgraphy working tree at ../s3Dgraphy/src/s3dgraphy/JSON_config",
   "taken_from": {
     "config_dir": "../s3Dgraphy/src/s3dgraphy/JSON_config",
-    "git_commit": "cae5b0dc890c4ec3fe37c852ac8ef6d9cbf78fdf",
+    "git_commit": "d9204c0884f6e9833a96ee79f65b937b3df15658",
     "git_dirty": false
   },
-  "taken_on": "2026-12-13",
+  "taken_on": "2026-12-14",
   "node_datamodel_version": "1.6.74",
   "connections_version": "1.6.70",
   "qualia_version": "1.6.26",
   "em_ttl_version": "1.6.39",
-  "s3dgraphy_version": "1.6.0.dev194",
+  "s3dgraphy_version": "1.6.0.dev195",
   "operations": [
     "add_node",
     "update_field",
