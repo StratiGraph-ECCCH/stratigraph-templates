@@ -1,0 +1,34 @@
+# Modulo ORIGINATO: il tipo di un punto quota, cioè il RAPPORTO del punto con
+# l'interfaccia (E.D., 7 dic 2026, MICRO-PT9 · la paleosuperficie d'epoca e il
+# gradiente di evidenza; tavola «Classificazione dei punti quota (ED)»). Il
+# codice PQ NON è un grado di certezza: dice che rapporto ha il punto con
+# l'interfaccia da restituire. Fonte che decide: Demetrescu E., Fontana S.
+# 2011, pp. 212–216; per Pq8–Pq11, che il paper non ha, le tabelle di lavoro
+# del 2011, definizioni confermate da E.D. il 7 dic 2026. Il valore è il codice
+# della tabella (skos:notation), conservato in ExtractorNode.data.spot_height
+# .type_max / .type_min (s3Dgraphy, chiave provvisoria proposta in MICRO-PT9).
+scheme:
+  id: em-spot-height-type
+  authority: Extended Matrix
+  origin: originated
+  version: "0.1.0"
+  lifecycle: proposed
+  curators: ["@zalmoxes-laran"]
+  labels:
+    it: "Tipo di punto quota (rapporto con l'interfaccia — Extended Matrix)"
+    en: "Spot height type (relation with the interface — Extended Matrix)"
+  status: resolvable
+  uri: "https://w3id.org/extendedmatrix/vocab/spot-height-type/"
+  license: "CC BY 4.0"
+  attribution: "Extended Matrix — vocabolario originato in StratiGraph WP3 (CNR-ISPC) dalla classificazione dei punti quota di E. Demetrescu per la linea C della metropolitana di Roma (Demetrescu & Fontana 2011), deciso da E. Demetrescu il 7 dic 2026."
+  resolve:
+    kind: skos_file
+    path: "vocabularies/skos/spot-height-type.ttl"
+  note: >
+    Undici concetti, pq1–pq11, con la notazione della tabella (Pq1 … Pq11) e
+    tre raccolte: terreno (Pq1 sull'interfaccia, unico valore numerico
+    diretto; Pq2 limite inferiore, l'interfaccia originaria era più alta; Pq3
+    limite superiore, l'interfaccia è più in basso, segnale di anomalia),
+    strutture e piani (Pq4–Pq10, da integrare con il terreno circostante, non
+    interpolati con esso), senza definizione (Pq11). Non aggiunti: gradi di
+    certezza (il codice non lo è), codici di altri progetti.

@@ -51,6 +51,14 @@ SHIPPED = {
     "dai-idaifield-layer-2026": "la CONFIGURAZIONE APERTA di un'applicazione (iDAI.field, DAI), letta "
                                 "a un commit: nessun foglio di carta, chiave umana di un campo solo, "
                                 "etichette in tedesco nell'origine",
+    # MICRO-DM1 (s3Dgraphy, E.D. 15 dic 2026): tre schede che NON descrivono
+    # un'unità stratigrafica — la prima volta che il nodo descritto è un altro
+    "em-campione-2026": "il nodo descritto NON è un'unità: un SampleNode (crmsci:S13), deciso da una "
+                        "casella node_type a un'opzione, legato all'unità da sampled_from",
+    "em-reperto-campo-2026": "il reperto singolo (SF/RSF) dai campi minimi ICCD RA: la materia da un "
+                             "vocabolario ICCD vero, il contenimento come arco is_part_of",
+    "em-sacchetto-campo-2026": "una scheda ATTACCATA all'unità (logica ICCD TMA): righe con due "
+                               "row_element e una casella bloccata dal compilatore, non dal datamodel",
 }
 
 

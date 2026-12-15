@@ -1,0 +1,29 @@
+# Modulo ORIGINATO: la parte di un recipiente o di un oggetto che un conteggio
+# di sacchetto conta (E.D., 15 dic 2026, MICRO-DM1, decisione 2: il sacchetto
+# segue la logica della Tabella Materiali ICCD — conteggi per classe e per
+# parte). Il valore che il grafo porta è la CHIAVE del concetto:
+# data.find_part di una PropertyNode `finds_count` (s3Dgraphy node datamodel
+# 1.6.75). Assente = il conteggio è di tutta la classe (il totale).
+scheme:
+  id: em-find-part
+  authority: Extended Matrix
+  origin: originated
+  version: "0.1.0"
+  lifecycle: proposed
+  curators: ["@zalmoxes-laran"]
+  labels:
+    it: "Parte contata in un sacchetto di reperti (orlo, fondo, parete, ansa — Extended Matrix)"
+    en: "Part counted in a bag of finds (rim, base, body, handle — Extended Matrix)"
+  status: resolvable
+  uri: "https://w3id.org/extendedmatrix/vocab/find-part/"
+  license: "CC BY 4.0"
+  attribution: "Extended Matrix — vocabolario originato in StratiGraph WP3 (CNR-ISPC), deciso da E. Demetrescu il 15 dic 2026; termini dal frasario del task T7.3 (A31) e dalla pratica della Tabella Materiali ICCD, definizioni scritte qui."
+  resolve:
+    kind: skos_file
+    path: "vocabularies/skos/find-part.ttl"
+  note: >
+    Quattro concetti: rim, base, body (le tre parti che la frase A31 conta:
+    «2 orli, 1 fondo e 9 frammenti di parete») e handle (l'ansa, la quarta
+    parte diagnostica che la Tabella Materiali conta di solito). Stato
+    proposto: da confrontare con il vocabolario della TMA quando l'ICCD lo
+    pubblica in SKOS; allora questo modulo diventa `provisional` (SPEC §3.2).

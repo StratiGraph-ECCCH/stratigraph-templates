@@ -214,9 +214,12 @@ that proposal.
 ### What is available
 
 F01, F02, F03, F04, F08, F10 and F11 are available, and F07 for attaching a file
-already deposited in the room's bucket. Finds (F05) and samples (F06) are
-declared and wait for the datamodel. The field diary (F09) and geophysics (F12)
-are dictated text and requests for analysis, and are not tools.
+already deposited in the room's bucket. For finds (F05) and samples (F06) the
+datamodel is ready (the sample node, its edge to the unit, the bag as counts on
+the unit) and so are their field sheets; the server tools are still to be built.
+«Save as a draft» is not a state: the record stays «from the field» and the
+missing-boxes check (F10) says what is still empty. The field diary (F09) and
+geophysics (F12) are dictated text and requests for analysis, and are not tools.
 
 ### Building it
 

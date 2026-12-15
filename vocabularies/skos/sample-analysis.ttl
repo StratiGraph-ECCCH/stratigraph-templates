@@ -1,0 +1,56 @@
+# Sample analysis — modulo SKOS originato in Extended Matrix (em-sample-analysis, 0.1.0).
+#
+# PERCHE' ESISTE. Un campione si preleva PER un'analisi: 10 kg di sedimento per
+# la flottazione, carbone per il radiocarbonio, un blocco orientato per la
+# micromorfologia, 50 ml per i pollini. E.D., 15 dic 2026 (MICRO-DM1): il
+# campione è un nodo di s3Dgraphy (SampleNode, crmsci:S13 Sample) e l'analisi
+# prevista è la sua qualia `planned_analysis`, un concetto di questo modulo
+# (data.concept = {concept, label}; ripetibile).
+#
+# DA DOVE VENGONO I TERMINI. Dalle frasi del kit del task T7.3 che i partner dei
+# casi studio hanno letto ad alta voce (stratigraph-templates phrasebook,
+# A37–A42 e S5). Le definizioni sono scritte qui.
+
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix em:   <https://w3id.org/extendedmatrix/vocab/sample-analysis/> .
+
+em: a skos:ConceptScheme ;
+    dct:title "Sample analysis"@en ;
+    dct:title "Analisi del campione"@it ;
+    dct:description "The analysis a sample is taken for. A concept is the value of the quale planned_analysis of a SampleNode (s3Dgraphy em_qualia_types 1.6.27): data.concept carries it, the label is the value."@en ;
+    dct:creator "Extended Matrix — StratiGraph WP3, CNR-ISPC" ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionInfo "0.1.0" ;
+    dct:issued "2026-12-15"^^<http://www.w3.org/2001/XMLSchema#date> ;
+    skos:hasTopConcept em:flotation, em:radiocarbon, em:micromorphology, em:pollen .
+
+em:flotation a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:prefLabel "flottazione"@it ; skos:prefLabel "flotation"@en ;
+    skos:definition "Il sedimento è messo in acqua perché i resti leggeri — semi, carboni, frammenti vegetali — salgano in superficie e si separino dalla frazione pesante."@it ;
+    skos:definition "The sediment is put in water so that the light remains — seeds, charcoal, plant fragments — float and separate from the heavy fraction."@en ;
+    dct:source "stratigraph-templates phrasebook, A37: «10 kg di sedimento per flottazione»" .
+
+em:radiocarbon a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:prefLabel "radiocarbonio"@it ; skos:prefLabel "radiocarbon"@en ;
+    skos:altLabel "C14"@it ; skos:altLabel "datazione al radiocarbonio"@it ; skos:altLabel "datazione radiocarbonica"@it ;
+    skos:altLabel "C14"@en ; skos:altLabel "radiocarbon dating"@en ;
+    skos:definition "Il campione organico — carbone, osso, semi — è datato misurando il carbonio 14 che resta."@it ;
+    skos:definition "The organic sample — charcoal, bone, seeds — is dated by measuring the carbon-14 that remains."@en ;
+    dct:source "stratigraph-templates phrasebook, A38 («destinato alla datazione radiocarbonica») e S5 («per la datazione al C14»)" .
+
+em:micromorphology a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:prefLabel "micromorfologia"@it ; skos:prefLabel "micromorphology"@en ;
+    skos:altLabel "analisi micromorfologica"@it ;
+    skos:definition "Un blocco di sedimento indisturbato e orientato è consolidato e tagliato in sezione sottile per leggerne al microscopio la struttura e la formazione."@it ;
+    skos:definition "An undisturbed, oriented block of sediment is consolidated and cut into a thin section to read its structure and formation under the microscope."@en ;
+    dct:source "stratigraph-templates phrasebook, A39: «blocco di sedimento orientato per analisi micromorfologiche»" .
+
+em:pollen a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:prefLabel "pollini"@it ; skos:prefLabel "pollen"@en ;
+    skos:altLabel "analisi polliniche"@it ; skos:altLabel "palinologia"@it ;
+    skos:altLabel "pollen analysis"@en ; skos:altLabel "palynology"@en ;
+    skos:definition "Il sedimento è trattato per estrarne i pollini e le spore, che dicono la vegetazione intorno al sito."@it ;
+    skos:definition "The sediment is processed to extract pollen and spores, which tell the vegetation around the site."@en ;
+    dct:source "stratigraph-templates phrasebook, A40: «per analisi polliniche»" .

@@ -1,0 +1,50 @@
+# Find class — modulo SKOS originato in Extended Matrix (em-find-class, 0.1.0).
+#
+# PERCHE' ESISTE. Un sacchetto si conta per classe: «tre frammenti di osso
+# animale», «il sacchetto di ceramica P031» (frasario T7.3, A31, A33). E.D., 15
+# dic 2026 (MICRO-DM1): ogni conteggio è una PropertyNode `finds_count`
+# dell'unità con data.find_class = la CHIAVE di un concetto di questo modulo
+# (s3Dgraphy node datamodel 1.6.75).
+#
+# DA DOVE VENGONO I TERMINI. Dalle frasi del kit. Le definizioni sono scritte
+# qui.
+
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix em:   <https://w3id.org/extendedmatrix/vocab/find-class/> .
+
+em: a skos:ConceptScheme ;
+    dct:title "Find class"@en ;
+    dct:title "Classe dei reperti"@it ;
+    dct:description "The class of the finds a count of a bag counts. The key of a concept is the value of data.find_class of a PropertyNode finds_count."@en ;
+    dct:creator "Extended Matrix — StratiGraph WP3, CNR-ISPC" ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionInfo "0.1.0" ;
+    dct:issued "2026-12-15"^^<http://www.w3.org/2001/XMLSchema#date> ;
+    skos:hasTopConcept em:pottery, em:glass, em:metal, em:animal_bone .
+
+em:pottery a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:prefLabel "ceramica"@it ; skos:prefLabel "pottery"@en ;
+    skos:definition "Frammenti di recipienti e oggetti di argilla cotta."@it ;
+    skos:definition "Fragments of vessels and objects of fired clay."@en ;
+    dct:source "stratigraph-templates phrasebook, A31 («il sacchetto di ceramica P031»), CARD-2, SFD-2" .
+
+em:glass a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:prefLabel "vetro"@it ; skos:prefLabel "glass"@en ;
+    skos:definition "Frammenti di recipienti e oggetti di vetro."@it ;
+    skos:definition "Fragments of vessels and objects of glass."@en ;
+    dct:source "stratigraph-templates phrasebook, A34: «un recipiente di vetro integro»" .
+
+em:metal a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:prefLabel "metallo"@it ; skos:prefLabel "metal"@en ;
+    skos:definition "Oggetti e frammenti di metallo: ferro, bronzo, piombo."@it ;
+    skos:definition "Objects and fragments of metal: iron, bronze, lead."@en ;
+    dct:source "stratigraph-templates phrasebook, A32: «un chiodo di ferro»" .
+
+em:animal_bone a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:prefLabel "osso animale"@it ; skos:prefLabel "animal bone"@en ;
+    skos:altLabel "ossa animali"@it ; skos:altLabel "frammenti ossei animali"@it ; skos:altLabel "faunal remains"@en ;
+    skos:definition "Resti ossei di animali."@it ;
+    skos:definition "Bone remains of animals."@en ;
+    dct:source "stratigraph-templates phrasebook, A33: «3 frammenti ossei animali»" .

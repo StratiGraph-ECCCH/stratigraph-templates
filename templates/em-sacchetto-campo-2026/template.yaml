@@ -1,0 +1,154 @@
+# Extended Matrix — SACCHETTO: i reperti di un'unità contati per contenitore,
+# classe e parte, sulla logica della Tabella Materiali ICCD (TMA), 2026.
+#
+# Decisione di E.D., 15 dic 2026, ore 15:25 (MICRO-DM1, decisione 2): il
+# sacchetto NON è un tipo di nodo — documenta l'unità, non ha una storia sua.
+# Questa scheda è ATTACCATA ALL'UNITÀ: una registrazione per unità e
+# contenitore, con i conteggi per classe e per parte (orli, fondi, pareti…).
+# Ogni riga è una PropertyNode `finds_count` dell'unità (s3Dgraphy
+# em_qualia_types 1.6.27) con data.container, data.find_class, data.find_part
+# (node datamodel 1.6.75). Un pezzo notevole che esce dal sacchetto si
+# registra con em-reperto-campo-2026 (DAL SACCHETTO).
+#
+# LA CASELLA CONTENITORE non arriva ancora sulle righe: il compilatore di
+# questo repository scrive un row_element solo da un termine di uno schema
+# (SPEC §2.4), e il numero del sacchetto è un testo del record, non un
+# concetto. Finché il compilatore non sa copiare un campo del record su ogni
+# riga, la casella è `none` con `blocked_on` (SPEC §2.2); chi crea il record
+# fuori dal compilato (lo strumento record_find del server, s3dgraphy.sampling.
+# add_count) scrive data.container su ogni conteggio.
+#
+# 1.0.0 (2026-12-15, MICRO-DM1) = la prima lettura.
+
+template:
+  id: em-sacchetto-campo-2026
+  version: "1.0.0"
+  standard:
+    authority: "Extended Matrix"
+    code: "TMA-CAMPO"
+    version: "2026"
+    kind: field_model
+    title:
+      it: "Sacchetto — conteggio dei reperti di un'unità per contenitore (logica ICCD TMA)"
+      en: "Bag — finds of a unit counted by container (the logic of ICCD TMA)"
+    source: "Logica della Tabella Materiali ICCD (TMA) ridotta al campo; frasario T7.3 (A31, A33); decisione di E.D. del 15 dic 2026 (MICRO-DM1)"
+    license: "CC BY 4.0"
+    attribution: "Extended Matrix — StratiGraph WP3, CNR-ISPC; logica derivata dalla normativa ICCD TMA (MiC — ICCD)"
+
+  source_language: it
+  languages: [it, en]
+
+  identity:
+    human_key:
+      fields: [localita, area, us]
+      pattern: "US {us} — {area} ({localita})"
+      unit_field: us
+      # la scheda descrive l'UNITÀ (come la US 2021, con la stessa chiave): il
+      # sacchetto non è un nodo e non ha un nome nel grafo
+    uid:
+      policy: minted_by_creator
+      opaque: true
+      display: on_request
+      derive_from_human_key: false
+    deduplication: by_human_key_in_context
+
+  provenance:
+    per_field: true
+    authors: [human, ai]
+    states: [asserted, ai_drafted, human_validated]
+    clock: s3dgraphy_crdt_field_clock
+
+  vocabularies:
+    - em-find-class
+    - em-find-part
+    - em-place-level
+
+  paragraphs:
+    - id: unita
+      labels: {it: "Unità", en: "Unit"}
+      fields: [us, localita, area]
+    - id: contenitore
+      labels: {it: "Contenitore", en: "Container"}
+      fields: [contenitore]
+    - id: conteggi
+      labels: {it: "Conteggi", en: "Counts"}
+      fields: [conteggi, osservazioni]
+
+  fields:
+    - id: us
+      labels: {it: "US", en: "SU"}
+      type: identifier
+      recorded_in: trench
+      required: true
+      graph:
+        verdict: identity
+        note: "L'unità che il sacchetto documenta. La scheda non decide il tipo dell'unità
+               (nessuna casella `node_type`): l'unità c'è già, la scrive la scheda US."
+
+    - id: localita
+      labels: {it: "LOCALITÀ", en: "LOCALITY"}
+      type: text
+      recorded_in: trench
+      required: true
+      graph:
+        verdict: node
+        node_type: LocationNodeGroup
+        edge_type: is_in_location
+        direction: outgoing
+        target: LocationNodeGroup
+        where: {kind: toponym, level: sito}
+
+    - id: area
+      labels: {it: "AREA/EDIFICIO/STRUTTURA", en: "AREA / BUILDING / STRUCTURE"}
+      type: text
+      recorded_in: trench
+      graph:
+        verdict: node
+        node_type: LocationNodeGroup
+        edge_type: is_in_location
+        direction: outgoing
+        target: LocationNodeGroup
+        where: {kind: study, level: area}
+
+    - id: contenitore
+      labels: {it: "CONTENITORE (SACCHETTO)", en: "CONTAINER (BAG)"}
+      type: text
+      recorded_in: trench
+      required: true
+      graph:
+        verdict: none
+        blocked_on:
+          needs: "un row_element preso da un campo del record (non da uno schema): data.container
+                  su ogni riga di CONTEGGI — SPEC §2.4 lo ammette oggi solo da un termine"
+          reported: "s3Dgraphy MICRO-DM1, referto del 15 dic 2026 — lavoro per la chat che tiene
+                     stratigraph-templates"
+        note: "Il numero scritto sul sacchetto (P031). Il datamodel ha già l'elemento
+               (PropertyNode data.container, node datamodel 1.6.75)."
+
+    - id: conteggi
+      labels: {it: "CONTEGGI", en: "COUNTS"}
+      type: quantity_list
+      recorded_in: trench
+      repeatable: true
+      graph:
+        verdict: property
+        qualia: finds_count
+        accepts: [finds_count]
+        row_element:
+          find_class: em-find-class
+          find_part: em-find-part
+        note: "Una riga per classe e parte: «12 frammenti di ceramica: 2 orli, 1 fondo, 9
+               pareti» = (pottery, —, 12), (pottery, rim, 2), (pottery, base, 1),
+               (pottery, body, 9). Una riga senza parte è il totale della classe."
+
+    - id: osservazioni
+      labels: {it: "OSSERVAZIONI", en: "OBSERVATIONS"}
+      type: longtext
+      recorded_in: lab
+      # le osservazioni sui pezzi si scrivono di solito al lavaggio: la stessa
+      # ragione per cui la US 2021 marca da laboratorio i RIFERIMENTI TABELLE MATERIALI
+      graph:
+        verdict: property
+        property_name: observations
+        note: "Le osservazioni sui reperti del sacchetto vanno sull'unità («uno presenta
+               possibili tracce di taglio», A33): un conteggio non porta commenti."

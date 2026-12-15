@@ -1,0 +1,134 @@
+# Spot height type — modulo SKOS originato in Extended Matrix (em-spot-height-type, 0.1.0).
+#
+# PERCHE' ESISTE. Una paleosuperficie ricostruita dai punti quota (carotaggi,
+# sondaggi, quote di scavo) è buona quanto il rapporto di ogni punto con
+# l'interfaccia che si vuole restituire. Il codice PQ della classificazione di
+# E.D. per la linea C (Demetrescu & Fontana 2011) NON è un grado di certezza:
+# dice se il punto sta SULL'interfaccia, se ne è un limite (sopra o sotto), o
+# se appartiene a una struttura. Solo Pq1 dà un numero direttamente
+# utilizzabile; Pq2 un'indicazione relativa (>); Pq3, con altre informazioni,
+# può denunciare un'anomalia; Pq4–7 attengono a viabilità e oggetti
+# architettonici, da integrare con il terreno circostante.
+#
+# DA DOVE VENGONO I TERMINI. Pq1–Pq7: Demetrescu E., Fontana S. 2011,
+# «Metodologia di restituzione delle stratigrafie archeologiche sepolte», in
+# R. Rea (a cura di), Cantieristica archeologica e opere pubbliche. La linea C
+# della metropolitana di Roma. Tratta T4: stazioni San Giovanni, Lodi.
+# Indagini 2010–2011, Electa, pp. 212–216, e la tavola «Classificazione dei
+# punti quota (ED)». Pq8–Pq11 non sono nel paper: le definizioni vengono dalle
+# tabelle di lavoro del 2011 («Punti quota Celio 8-2-11.ods», «Carotaggi Utili
+# 11-2-11 con PQ_riordino.ods»), confermate da E.D. il 7 dic 2026; Pq11 non ha
+# descrizione e resta «codice senza definizione».
+#
+# Il valore nel grafo è la notazione della tabella (Pq1 …), conservata
+# com'è; la chiave del concetto è pq1 ….
+
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix em:   <https://w3id.org/extendedmatrix/vocab/spot-height-type/> .
+
+em: a skos:ConceptScheme ;
+    dct:title "Spot height type"@en ;
+    dct:title "Tipo di punto quota"@it ;
+    dct:description "The relation of a spot height with the interface to restore (on it, a lower or an upper bound, a structure): not a degree of certainty. The notation is the code of the table (Pq1 …); in the graph, the value of an extractor's spot height type."@en ;
+    dct:creator "Extended Matrix — StratiGraph WP3, CNR-ISPC" ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionInfo "0.1.0" ;
+    dct:issued "2026-12-07"^^<http://www.w3.org/2001/XMLSchema#date> ;
+    skos:hasTopConcept em:pq1, em:pq2, em:pq3, em:pq4, em:pq5, em:pq6, em:pq7, em:pq8, em:pq9, em:pq10, em:pq11 .
+
+em:terrain a skos:Collection ;
+    skos:prefLabel "punti del terreno"@it ; skos:prefLabel "terrain points"@en ;
+    skos:definition "Punti che dicono qualcosa dell'interfaccia di un terreno: su di essa (Pq1) o un suo limite (Pq2, Pq3)."@it ;
+    skos:member em:pq1, em:pq2, em:pq3 .
+
+em:structures a skos:Collection ;
+    skos:prefLabel "strutture e piani"@it ; skos:prefLabel "structures and floors"@en ;
+    skos:definition "Punti di viabilità, strutture, pavimenti, fondazioni, infrastrutture sotterranee: si mostrano come strutture e si integrano con il terreno circostante, non si interpolano con esso."@it ;
+    skos:member em:pq4, em:pq5, em:pq6, em:pq7, em:pq8, em:pq9, em:pq10 .
+
+em:undefined a skos:Collection ;
+    skos:prefLabel "codici senza definizione"@it ; skos:prefLabel "codes without a definition"@en ;
+    skos:definition "Codici presenti nelle tabelle senza una descrizione: esclusi dall'interpolazione, mostrati con un glifo neutro e l'avviso «codice PQ senza definizione»."@it ;
+    skos:member em:pq11 .
+
+em:pq1 a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ; skos:notation "Pq1" ;
+    skos:prefLabel "sull'interfaccia"@it ; skos:prefLabel "on the interface"@en ;
+    skos:altLabel "punto quota terreno, superficie integra"@it ;
+    skos:definition "Punto quota del terreno con la superficie integra, sull'interfaccia superiore della stratigrafia (non antropica, nella tavola): l'unico punto che fornisce un valore numerico direttamente utilizzabile per restituire l'interfaccia sepolta."@it ;
+    skos:definition "A spot height of the ground where the surface is intact, on the upper interface of the stratigraphy: the only point that gives a number directly usable to restore the buried interface."@en ;
+    skos:scopeNote "relation: on_interface — si interpola"@it ;
+    dct:source "Demetrescu E., Fontana S. 2011, in R. Rea (a cura di), La linea C della metropolitana di Roma. Tratta T4, Electa, pp. 212–216: «Soltanto Pq1 fornisce informazioni numeriche direttamente utilizzabili ai fini della restituzione delle interfacce sepolte»" .
+
+em:pq2 a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ; skos:notation "Pq2" ;
+    skos:prefLabel "limite inferiore (interfaccia tagliata)"@it ; skos:prefLabel "lower bound (interface cut)"@en ;
+    skos:altLabel "punto quota non originario"@it ;
+    skos:definition "Punto quota non originario perché l'interfaccia è tagliata da interventi posteriori (fondazioni murarie romane, nella tavola): l'interfaccia originaria era più alta (> Pq2); il punto è insieme la superficie della US negativa che l'ha tagliata, il resto dopo il taglio."@it ;
+    skos:definition "A spot height that is not original because the interface was cut by later works: the original interface was higher (> Pq2); the point is the surface of the negative unit that cut it."@en ;
+    skos:scopeNote "relation: lower_bound — non si interpola per default; si verifica dopo («da verificare» se la superficie scende sotto)"@it ;
+    dct:source "Demetrescu E., Fontana S. 2011, pp. 212–216: «Pq2 offre un'indicazione relativa (> di) per la ricostruzione dell'interfaccia originaria di un determinato periodo»" .
+
+em:pq3 a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ; skos:notation "Pq3" ;
+    skos:prefLabel "limite superiore (interfaccia più in basso)"@it ; skos:prefLabel "upper bound (interface lower)"@en ;
+    skos:altLabel "il carotaggio non raggiunge la stratigrafia attesa"@it ;
+    skos:definition "Il carotaggio non raggiunge la stratigrafia attesa: il punto non è un valore discreto, dice che l'interfaccia attesa è più in basso (< Pq3); correlato ad altre informazioni può denunciare un'anomalia dell'interfaccia."@it ;
+    skos:definition "The core does not reach the expected stratigraphy: the point is not a discrete value, it says the expected interface is lower (< Pq3); with other information it may reveal an anomaly."@en ;
+    skos:scopeNote "relation: upper_bound — non si interpola; si verifica dopo («da verificare» se la superficie sale sopra)"@it ;
+    dct:source "Demetrescu E., Fontana S. 2011, pp. 212–216: «Pq3, correlato ad altre informazioni, può denunciare anomalie dell'interfaccia»" .
+
+em:pq4 a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ; skos:notation "Pq4" ;
+    skos:prefLabel "pavimentazione esterna o viabilità"@it ; skos:prefLabel "outdoor paving or road"@en ;
+    skos:definition "Punto su pavimentazioni esterne e viabilità, riferito all'interfaccia superiore della stratigrafia romana (nella tavola)."@it ;
+    skos:definition "A point on outdoor paving or a road, referred to the upper interface of the Roman stratigraphy."@en ;
+    skos:scopeNote "relation: structure"@it ;
+    dct:source "Demetrescu E., Fontana S. 2011, pp. 212–216 e tavola «Classificazione dei punti quota (ED)»" .
+
+em:pq5 a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ; skos:notation "Pq5" ;
+    skos:prefLabel "sommità di resti di strutture sepolte"@it ; skos:prefLabel "top of buried remains"@en ;
+    skos:definition "Sommità di resti di strutture sepolte."@it ;
+    skos:definition "The top of the remains of buried structures."@en ;
+    skos:scopeNote "relation: structure"@it ;
+    dct:source "Demetrescu E., Fontana S. 2011, pp. 212–216 e tavola «Classificazione dei punti quota (ED)»" .
+
+em:pq6 a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ; skos:notation "Pq6" ;
+    skos:prefLabel "piano di spiccato o pavimento interno"@it ; skos:prefLabel "wall base level or indoor floor"@en ;
+    skos:definition "Piani di spiccato di strutture e pavimentazioni interne."@it ;
+    skos:definition "The level a wall rises from, and indoor floors."@en ;
+    skos:scopeNote "relation: structure"@it ;
+    dct:source "Demetrescu E., Fontana S. 2011, pp. 212–216 e tavola «Classificazione dei punti quota (ED)»" .
+
+em:pq7 a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ; skos:notation "Pq7" ;
+    skos:prefLabel "fondo di fondazione"@it ; skos:prefLabel "foundation bottom"@en ;
+    skos:definition "Punto quota minimo relativo a fondazioni di strutture murarie."@it ;
+    skos:definition "The lowest point of the foundations of a wall."@en ;
+    skos:scopeNote "relation: structure"@it ;
+    dct:source "Demetrescu E., Fontana S. 2011, pp. 212–216 e tavola «Classificazione dei punti quota (ED)»" .
+
+em:pq8 a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ; skos:notation "Pq8" ;
+    skos:prefLabel "piano superiore della fondazione"@it ; skos:prefLabel "top of the foundation"@en ;
+    skos:definition "Piano superiore della fondazione: nei sondaggi sta fra lo spiccato (Pq6) e il fondo (Pq7)."@it ;
+    skos:definition "The top of a foundation: in the soundings it lies between the wall base (Pq6) and the bottom (Pq7)."@en ;
+    skos:scopeNote "relation: structure"@it ;
+    dct:source "Tabelle di lavoro 2011, «Punti quota Celio 8-2-11.ods» e «Carotaggi Utili 11-2-11 con PQ_riordino.ods»; definizione confermata da E. Demetrescu il 7 dic 2026" .
+
+em:pq9 a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ; skos:notation "Pq9" ;
+    skos:prefLabel "interfaccia di distruzione di una fondazione"@it ; skos:prefLabel "destruction interface of a foundation"@en ;
+    skos:definition "Interfaccia di distruzione di una fondazione, resti di strutture in fondazione."@it ;
+    skos:definition "The destruction interface of a foundation; remains of structures in foundation."@en ;
+    skos:scopeNote "relation: structure"@it ;
+    dct:source "Tabelle di lavoro 2011, «Punti quota Celio 8-2-11.ods» e «Carotaggi Utili 11-2-11 con PQ_riordino.ods»; definizione confermata da E. Demetrescu il 7 dic 2026" .
+
+em:pq10 a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ; skos:notation "Pq10" ;
+    skos:prefLabel "estradosso di fogne e cunicoli"@it ; skos:prefLabel "extrados of sewers and tunnels"@en ;
+    skos:definition "Estradosso o copertura di fogne e cunicoli (infrastrutture sotterranee)."@it ;
+    skos:definition "The extrados or cover of sewers and tunnels (underground infrastructures)."@en ;
+    skos:scopeNote "relation: structure"@it ;
+    dct:source "Tabelle di lavoro 2011, «Punti quota Celio 8-2-11.ods» e «Carotaggi Utili 11-2-11 con PQ_riordino.ods»; definizione confermata da E. Demetrescu il 7 dic 2026" .
+
+em:pq11 a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ; skos:notation "Pq11" ;
+    skos:prefLabel "codice senza definizione"@it ; skos:prefLabel "code without a definition"@en ;
+    skos:definition "Codice presente nelle tabelle del 2011 senza alcuna descrizione: escluso dall'interpolazione, mostrato con un glifo neutro e l'avviso «codice PQ senza definizione». Il significato non si inventa."@it ;
+    skos:definition "A code found in the 2011 tables with no description: excluded from the interpolation, shown with a neutral glyph and the warning «PQ code without a definition». Its meaning is not invented."@en ;
+    skos:scopeNote "relation: undefined"@it ;
+    dct:source "Tabelle di lavoro 2011 (nessuna descrizione trovata accanto al codice); stato confermato da E. Demetrescu il 7 dic 2026" .

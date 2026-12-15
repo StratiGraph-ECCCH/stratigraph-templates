@@ -1,0 +1,54 @@
+# Find part — modulo SKOS originato in Extended Matrix (em-find-part, 0.1.0).
+#
+# PERCHE' ESISTE. Un sacchetto di ceramica si conta per parti: «12 frammenti, di
+# cui 2 orli, 1 fondo e 9 pareti» (frasario T7.3, A31). E.D., 15 dic 2026
+# (MICRO-DM1): il sacchetto NON è un nodo, documenta l'unità; ogni conteggio è
+# una PropertyNode `finds_count` dell'unità con data.container (il sacchetto),
+# data.find_class e data.find_part = la CHIAVE di un concetto di questo modulo
+# (s3Dgraphy node datamodel 1.6.75). È la logica della Tabella Materiali ICCD.
+#
+# DA DOVE VENGONO I TERMINI. Dalla frase A31 del kit e dalla pratica della
+# Tabella Materiali. Le definizioni sono scritte qui.
+
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix em:   <https://w3id.org/extendedmatrix/vocab/find-part/> .
+
+em: a skos:ConceptScheme ;
+    dct:title "Find part"@en ;
+    dct:title "Parte del reperto"@it ;
+    dct:description "The part of a vessel or object a count of a bag counts. The key of a concept is the value of data.find_part of a PropertyNode finds_count; absent = the whole class."@en ;
+    dct:creator "Extended Matrix — StratiGraph WP3, CNR-ISPC" ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionInfo "0.1.0" ;
+    dct:issued "2026-12-15"^^<http://www.w3.org/2001/XMLSchema#date> ;
+    skos:hasTopConcept em:rim, em:base, em:body, em:handle .
+
+em:rim a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:prefLabel "orlo"@it ; skos:prefLabel "rim"@en ;
+    skos:altLabel "orli"@it ; skos:altLabel "rims"@en ;
+    skos:definition "Il frammento del bordo superiore del recipiente, la parte che dice la forma."@it ;
+    skos:definition "A fragment of the upper edge of the vessel, the part that tells the shape."@en ;
+    dct:source "stratigraph-templates phrasebook, A31: «2 orli»" .
+
+em:base a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:prefLabel "fondo"@it ; skos:prefLabel "base"@en ;
+    skos:altLabel "fondi"@it ; skos:altLabel "bases"@en ;
+    skos:definition "Il frammento della base del recipiente, su cui poggia."@it ;
+    skos:definition "A fragment of the base of the vessel, on which it stands."@en ;
+    dct:source "stratigraph-templates phrasebook, A31: «1 fondo»" .
+
+em:body a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:prefLabel "parete"@it ; skos:prefLabel "body sherd"@en ;
+    skos:altLabel "pareti"@it ; skos:altLabel "frammento di parete"@it ; skos:altLabel "body sherds"@en ; skos:altLabel "body"@en ;
+    skos:definition "Il frammento della parete del recipiente, né orlo né fondo."@it ;
+    skos:definition "A fragment of the wall of the vessel, neither rim nor base."@en ;
+    dct:source "stratigraph-templates phrasebook, A31: «9 frammenti di parete»" .
+
+em:handle a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:prefLabel "ansa"@it ; skos:prefLabel "handle"@en ;
+    skos:altLabel "anse"@it ; skos:altLabel "handles"@en ;
+    skos:definition "Il frammento dell'ansa, la presa applicata al recipiente."@it ;
+    skos:definition "A fragment of the handle applied to the vessel."@en ;
+    dct:source "Tabella Materiali ICCD, pratica del conteggio per parti (orli, fondi, pareti, anse)" .

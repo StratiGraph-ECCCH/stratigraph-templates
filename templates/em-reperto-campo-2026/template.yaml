@@ -1,0 +1,204 @@
+# Extended Matrix — REPERTO: scheda leggera da campo del reperto singolo, 2026,
+# ricavata dai campi minimi della scheda ICCD RA (Reperti Archeologici).
+#
+# Decisione di E.D., 15 dic 2026, ore 15:25 (MICRO-DM1, decisione 2): il
+# reperto singolo RESTA un SF (e un RSF, il ricollocato), con una scheda
+# leggera da campo: numero, unità, materiale, classe o oggetto, misure, stato
+# di conservazione, in situ o prelevato, osservazioni. Il sacchetto di
+# frammenti contati NON è questa scheda: è em-sacchetto-campo-2026, attaccata
+# all'unità. Un pezzo notevole uscito da un sacchetto diventa un SF e dichiara
+# il sacchetto da cui viene (DAL SACCHETTO, la qualia from_container: una
+# proprietà, non un arco — il sacchetto non è un nodo).
+#
+# NON È LA SCHEDA RA: la RA è un tracciato di CATALOGO (XSD, decine di
+# paragrafi). Di essa questa scheda prende solo ciò che si dice sul campo, e
+# lo dichiara in `standard.source`; l'autorità della scheda è Extended Matrix,
+# non l'ICCD. La MATERIA usa il vocabolario dell'ICCD (iccd-ra-materia).
+#
+# 1.0.0 (2026-12-15, MICRO-DM1) = la prima lettura.
+
+template:
+  id: em-reperto-campo-2026
+  version: "1.0.0"
+  standard:
+    authority: "Extended Matrix"
+    code: "RA-CAMPO"
+    version: "2026"
+    kind: field_model
+    title:
+      it: "Reperto — scheda leggera da campo (dai campi minimi ICCD RA)"
+      en: "Find — light field record (from the minimum fields of ICCD RA)"
+    source: "Campi minimi della scheda ICCD RA — Reperti Archeologici (MiC — ICCD) ridotti al campo; frasario T7.3 (A32, A34, A36, CARD-2, SFD-2); decisione di E.D. del 15 dic 2026 (MICRO-DM1)"
+    license: "CC BY 4.0"
+    attribution: "Extended Matrix — StratiGraph WP3, CNR-ISPC; campi derivati dalla normativa ICCD RA (MiC — ICCD)"
+
+  source_language: it
+  languages: [it, en]
+
+  identity:
+    human_key:
+      fields: [numero]
+      pattern: "Reperto {numero}"
+      # il numero del reperto (F032) è unico nello scavo, come sul cartellino
+    uid:
+      policy: minted_by_creator
+      opaque: true
+      display: on_request
+      derive_from_human_key: false
+    deduplication: by_human_key_in_context
+
+  provenance:
+    per_field: true
+    authors: [human, ai]
+    states: [asserted, ai_drafted, human_validated]
+    clock: s3dgraphy_crdt_field_clock
+
+  vocabularies:
+    - iccd-ra-materia
+    - em-record-status
+
+  record_status:
+    scheme: em-record-status
+    values: [from_field, revised]
+
+  paragraphs:
+    - id: identificazione
+      labels: {it: "Identificazione", en: "Identification"}
+      fields: [numero, natura, unita, dal_sacchetto]
+    - id: descrizione
+      labels: {it: "Descrizione", en: "Description"}
+      fields: [oggetto, materiale, misure, stato_conservazione]
+    - id: recupero
+      labels: {it: "Recupero", en: "Recovery"}
+      fields: [recupero]
+    - id: annotazioni
+      labels: {it: "Osservazioni e documentazione", en: "Observations and documentation"}
+      fields: [osservazioni, fotografie]
+
+  fields:
+    - id: numero
+      labels: {it: "NUMERO DEL REPERTO", en: "FIND NUMBER"}
+      type: identifier
+      recorded_in: trench
+      required: true
+      graph:
+        verdict: identity
+        note: "Il nome dello SF (F032)."
+
+    - id: natura
+      labels: {it: "REPERTO", en: "FIND"}
+      type: choice
+      recorded_in: trench
+      required: true
+      options:
+        - {value: mobile, labels: {it: "MOBILE (SF)", en: "MOVABLE (SF)"}}
+        - {value: ricollocato, labels: {it: "RICOLLOCATO (RSF)", en: "REPOSITIONED (RSF)"}}
+      graph:
+        verdict: node_type
+        node_types:
+          mobile: SF
+          ricollocato: RSF
+        note: "L'invariante del datamodel: lo SF è mobile, l'RSF è fissato di proposito in
+               un'unità stabile (uno spolium in un muro). Come giaceva (in situ,
+               ridepositato, crollato in posto) NON è questa casella: è un attributo."
+
+    - id: unita
+      labels: {it: "UNITÀ", en: "UNIT"}
+      type: unit_ref_list
+      recorded_in: trench
+      required: true
+      repeatable: true
+      graph:
+        verdict: edge
+        edge_type: is_part_of
+        direction: outgoing
+        note: "Il reperto è parte dell'unità che lo contiene (il contenimento è un arco, mai
+               un cambio di tipo): con una US il compilato porta anche AP21i."
+
+    - id: dal_sacchetto
+      labels: {it: "DAL SACCHETTO", en: "FROM BAG"}
+      type: text
+      recorded_in: lab
+      # un pezzo notevole si riconosce di solito al lavaggio del sacchetto, non in trincea
+      graph:
+        verdict: property
+        qualia: from_container
+        note: "Il sacchetto da cui è uscito il pezzo notevole (P031): una proprietà, non un
+               arco — il sacchetto non è un nodo (MICRO-DM1, decisione 2)."
+
+    - id: oggetto
+      labels: {it: "CLASSE O OGGETTO", en: "CLASS OR OBJECT"}
+      type: text
+      recorded_in: trench
+      graph:
+        verdict: property
+        property_name: definition
+        note: "Che cos'è: «chiodo», «recipiente», «moneta» (ICCD RA, OGTD). È la DEFINIZIONE
+               del nodo, la stessa PropertyNode `definition` della scheda US."
+
+    - id: materiale
+      labels: {it: "MATERIA", en: "MATERIAL"}
+      type: term
+      recorded_in: trench
+      vocabulary:
+        scheme: iccd-ra-materia
+      graph:
+        verdict: vocabulary
+        qualia: material_type
+        note: "Il vocabolario ICCD della materia dei reperti archeologici (VC_MTC_RA)."
+
+    - id: misure
+      labels: {it: "MISURE", en: "MEASUREMENTS"}
+      type: quantity_list
+      recorded_in: trench
+      repeatable: true
+      graph:
+        verdict: property
+        property_name: measurements
+        accepts: [length, width, height, thickness, diameter, weight]
+        note: "«Lungo 8,4 cm» (A32): ogni riga la sua qualia e la sua unità."
+
+    - id: stato_conservazione
+      labels: {it: "STATO DI CONSERVAZIONE", en: "STATE OF PRESERVATION"}
+      type: text
+      recorded_in: trench
+      graph:
+        verdict: property
+        qualia: conservation_state
+        note: "A parole («corroso; la testa è incompleta», A32) finché la scheda non adotta
+               un vocabolario per i reperti: quello della US (iccd-us-stato-conservazione)
+               descrive un deposito, non un oggetto."
+
+    - id: recupero
+      labels: {it: "IN SITU O PRELEVATO", en: "IN SITU OR LIFTED"}
+      type: choice
+      recorded_in: trench
+      options:
+        - {value: in_situ, labels: {it: "IN SITU", en: "IN SITU"}}
+        - {value: lifted, labels: {it: "PRELEVATO", en: "LIFTED"}}
+      graph:
+        verdict: property
+        qualia: recovery_state
+        note: "«Lascialo in situ in attesa del restauratore» (A34): lo stato del recupero,
+               che cambia quando il pezzo si preleva — non come giaceva."
+
+    - id: osservazioni
+      labels: {it: "OSSERVAZIONI", en: "OBSERVATIONS"}
+      type: longtext
+      recorded_in: trench
+      graph:
+        verdict: property
+        property_name: observations
+
+    - id: fotografie
+      labels: {it: "FOTOGRAFIE", en: "PHOTOGRAPHS"}
+      type: resource_ref_list
+      recorded_in: trench
+      repeatable: true
+      graph:
+        verdict: node
+        node_type: DocumentNode
+        edge_type: has_documentation
+        direction: outgoing
+        target: DocumentNode
+        find: [name, url]

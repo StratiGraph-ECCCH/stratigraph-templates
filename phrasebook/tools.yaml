@@ -283,14 +283,31 @@ tools:
     intents: [registra_reperto]
     status: unavailable
     reason:
-      en: "Finds wait for the datamodel: a find has a node type (SF) but no record sheet of its own yet, so a tool would have nowhere to write what is said. See the design note «StratiField — the sheets and nodes missing from the datamodel» (13 December 2026)."
-      it: "I reperti aspettano il datamodel: un reperto ha un tipo di nodo (SF) ma non ancora una scheda sua, e uno strumento non avrebbe dove scrivere quello che si dice. Vedi la nota «StratiField — le schede e i nodi che mancano nel datamodel» (13 dicembre 2026)."
+      en: "The datamodel is ready (DM1), the server tool is still to be built. A single find is an SF/RSF with the field sheet em-reperto-campo-2026; a bag is counts on its unit with the field sheet em-sacchetto-campo-2026 (MICRO-DM1, 15 December 2026)."
+      it: "Datamodel pronto (DM1), strumento del server da costruire. Un reperto singolo è un SF/RSF con la scheda di campo em-reperto-campo-2026; un sacchetto sono conteggi sulla sua unità con la scheda di campo em-sacchetto-campo-2026 (MICRO-DM1, 15 dicembre 2026)."
     risk: normal
     summary:
-      en: Not available yet — finds wait for the datamodel.
-      it: Non ancora disponibile — i reperti aspettano il datamodel.
-    fields: []
-    sheet_fields: []
+      en: Not available yet — the datamodel is ready (DM1), the server tool is still to be built.
+      it: Non ancora disponibile — datamodel pronto (DM1), strumento del server da costruire.
+    # the slots the tool will take, from the two field sheets: a single find
+    # (em-reperto-campo-2026) or a bag counted on its unit (em-sacchetto-campo-2026)
+    fields:
+      - {name: number, type: text, required: true}
+      - {name: kind, type: choice, values: [SF, RSF, bag], required: true}
+      - {name: unit, type: unit_ref, required: true}
+      - {name: area, type: text, required: false}
+      - {name: from_container, type: text, required: false}
+      - {name: object, type: text, required: false}
+      - {name: material, type: term, scheme: iccd-ra-materia, required: false}
+      - {name: measurements, type: text, required: false}
+      - {name: conservation_state, type: longtext, required: false}
+      - {name: recovery_state, type: choice, values: [in_situ, lifted], required: false}
+      - {name: container, type: text, required: false}
+      - {name: find_class, type: term, scheme: em-find-class, required: false}
+      - {name: find_part, type: term, scheme: em-find-part, required: false}
+      - {name: count, type: integer, required: false}
+      - {name: observations, type: longtext, required: false}
+    sheet_fields: [numero, natura, unita, dal_sacchetto, oggetto, materiale, misure, stato_conservazione, recupero, osservazioni]
     checks: []
     emits: []
     readback: {en: "", it: ""}
@@ -300,14 +317,31 @@ tools:
     intents: [registra_campione]
     status: unavailable
     reason:
-      en: "Samples wait for the datamodel: there is no node type for a sample yet, and no edge that ties it to the unit it was taken from. See the design note «StratiField — the sheets and nodes missing from the datamodel» (13 December 2026)."
-      it: "I campioni aspettano il datamodel: non c'è ancora un tipo di nodo per il campione, né un arco che lo leghi all'unità da cui è preso. Vedi la nota «StratiField — le schede e i nodi che mancano nel datamodel» (13 dicembre 2026)."
+      en: "The datamodel is ready (DM1), the server tool is still to be built. A sample is a SampleNode (CRMsci S13) tied to its unit by sampled_from, with the field sheet em-campione-2026 (MICRO-DM1, 15 December 2026)."
+      it: "Datamodel pronto (DM1), strumento del server da costruire. Un campione è un SampleNode (CRMsci S13) legato alla sua unità da sampled_from, con la scheda di campo em-campione-2026 (MICRO-DM1, 15 dicembre 2026)."
     risk: normal
     summary:
-      en: Not available yet — samples wait for the datamodel.
-      it: Non ancora disponibile — i campioni aspettano il datamodel.
-    fields: []
-    sheet_fields: []
+      en: Not available yet — the datamodel is ready (DM1), the server tool is still to be built.
+      it: Non ancora disponibile — datamodel pronto (DM1), strumento del server da costruire.
+    # the slots the tool will take, from the field sheet em-campione-2026; a
+    # quantity said «not measured» stays empty and is written in the observations
+    fields:
+      - {name: number, type: text, required: true}
+      - {name: unit, type: unit_ref, required: true}
+      - {name: area, type: text, required: false}
+      - {name: taken_on, type: text, required: false}
+      - {name: taken_by, type: text, required: false}
+      - {name: position, type: longtext, required: false}
+      - {name: elevation, type: number, required: false}
+      - {name: orientation, type: text, required: false}
+      - {name: weight, type: number, required: false}
+      - {name: volume, type: number, required: false}
+      - {name: material, type: text, required: false}
+      - {name: planned_analysis, type: term, scheme: em-sample-analysis, required: false}
+      - {name: sampling_group, type: text, required: false}
+      - {name: control_sample, type: choice, values: ["yes", "no"], required: false}
+      - {name: observations, type: longtext, required: false}
+    sheet_fields: [numero, unita, data_prelievo, responsabile_prelievo, posizione, quote, orientamento, quantita, materiale, analisi_prevista, gruppo_campionatura, campione_controllo, osservazioni]
     checks: []
     emits: []
     readback: {en: "", it: ""}

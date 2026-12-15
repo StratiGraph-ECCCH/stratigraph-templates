@@ -1,0 +1,261 @@
+# Extended Matrix — CAMPIONE: scheda da campo del campione, 2026.
+#
+# Decisione di E.D., 15 dic 2026, ore 15:25 (MICRO-DM1, decisione 1 del
+# razionale «campione, reperto, promemoria, bozza»): il campione è un tipo di
+# nodo di s3Dgraphy, SampleNode (crmsci:S13 Sample, node datamodel 1.6.75),
+# legato all'unità, al taglio o al reperto (SF, RSF) da cui è prelevato da
+# `sampled_from` (connections 1.6.72: il reperto è ammesso dal MICRO-DM2,
+# decisione di E.D. del 15 dic 2026, ore 16:55; mai un'unità virtuale). Il PRELIEVO resta dentro il nodo come sue proprietà —
+# data, chi l'ha fatto, posizione, orientamento, quantità con la sua unità di
+# misura — e la proiezione RDF lo scrive come crmsci:S2 Sample Taking a parte.
+# Il gruppo di campionatura è un identificativo sul campione più il segno
+# «campione di controllo»: nessun nodo gruppo. L'analisi prevista è un termine
+# del modulo em-sample-analysis.
+#
+# NESSUNA NORMA la pubblica: l'ICCD non ha un modello da campo per il campione
+# (la casella CAMPIONATURE della scheda US 2021 resta testo). I campi vengono
+# dalle frasi del kit del task T7.3 (phrasebook, A37–A42, SFD-3) e dalle
+# proprietà che il datamodel dichiara per il SampleNode.
+#
+# 1.0.0 (2026-12-15, MICRO-DM1) = la prima lettura. La compila la chat che
+# tiene stratigraph-templates, dopo lo snapshot di s3Dgraphy col SampleNode.
+
+template:
+  id: em-campione-2026
+  version: "1.0.0"
+  standard:
+    authority: "Extended Matrix"
+    code: "CAMPIONE"
+    version: "2026"
+    kind: field_model
+    title:
+      it: "Campione — scheda da campo"
+      en: "Sample — field record"
+    source: "s3Dgraphy node datamodel 1.6.75 (SampleNode) e frasario T7.3 (A37–A42, SFD-3); decisione di E.D. del 15 dic 2026 (MICRO-DM1)"
+    license: "CC BY 4.0"
+    attribution: "Extended Matrix — StratiGraph WP3, CNR-ISPC"
+
+  source_language: it
+  languages: [it, en]
+
+  identity:
+    human_key:
+      fields: [numero]
+      pattern: "Campione {numero}"
+      # il numero del campione (S041) è unico nello scavo: è quello scritto sul
+      # contenitore. L'unità di provenienza non fa parte del nome — un campione
+      # può venire da due unità (A40: il riempimento e il suo taglio).
+    uid:
+      policy: minted_by_creator
+      opaque: true
+      display: on_request
+      derive_from_human_key: false
+    deduplication: by_human_key_in_context
+
+  provenance:
+    per_field: true
+    authors: [human, ai]
+    states: [asserted, ai_drafted, human_validated]
+    clock: s3dgraphy_crdt_field_clock
+
+  vocabularies:
+    - em-sample-analysis
+    - em-record-status
+
+  record_status:
+    scheme: em-record-status
+    values: [from_field, revised]
+
+  paragraphs:
+    - id: identificazione
+      labels: {it: "Identificazione", en: "Identification"}
+      fields: [numero, tipo_record, unita]
+    - id: prelievo
+      labels: {it: "Prelievo", en: "Sampling"}
+      fields: [data_prelievo, responsabile_prelievo, posizione, quote, orientamento, quantita]
+    - id: materia_e_analisi
+      labels: {it: "Contenuto e analisi", en: "Content and analysis"}
+      fields: [materiale, analisi_prevista]
+    - id: gruppo
+      labels: {it: "Gruppo di campionatura", en: "Sampling group"}
+      fields: [gruppo_campionatura, campione_controllo]
+    - id: annotazioni
+      labels: {it: "Osservazioni e documentazione", en: "Observations and documentation"}
+      fields: [osservazioni, fotografie]
+
+  fields:
+    # --------------------------------------------------------------- identificazione
+    - id: numero
+      labels: {it: "NUMERO DEL CAMPIONE", en: "SAMPLE NUMBER"}
+      type: identifier
+      recorded_in: trench
+      required: true
+      graph:
+        verdict: identity
+        note: "Il nome del SampleNode (S041): quello scritto sul contenitore."
+
+    - id: tipo_record
+      labels: {it: "TIPO DI SCHEDA", en: "RECORD TYPE"}
+      type: choice
+      recorded_in: trench
+      required: true
+      options:
+        - {value: campione, labels: {it: "CAMPIONE", en: "SAMPLE"}}
+      graph:
+        verdict: node_type
+        node_types:
+          campione: SampleNode
+        note: "Una sola opzione: la scheda dice al compilatore di che tipo è il nodo che
+               descrive (SPEC §9.3, `unit.node_type`); senza, il nodo si leggerebbe come
+               un'unità stratigrafica e `sampled_from` non partirebbe da lì."
+
+    - id: unita
+      labels: {it: "UNITÀ, TAGLIO O REPERTO DI PROVENIENZA", en: "UNIT, CUT OR FIND OF ORIGIN"}
+      type: unit_ref_list
+      recorded_in: trench
+      required: true
+      repeatable: true
+      graph:
+        verdict: edge
+        edge_type: sampled_from
+        direction: outgoing
+        note: "Una o più provenienze: A40, «dal riempimento inferiore del taglio 2604, unità
+               2605», scrive due archi. Il datamodel (connections 1.6.72) ammette
+               StratigraphicUnit, NegativeStratigraphicUnit (il taglio), SpecialFindUnit
+               e ReusedSpecialFind (il reperto: i residui in un vaso, la malta su un
+               elemento reimpiegato); rifiuta le unità virtuali (USV, VSF): un campione
+               si toglie solo da materia reale."
+
+    # ---------------------------------------------------------------------- prelievo
+    - id: data_prelievo
+      labels: {it: "DATA DEL PRELIEVO", en: "DATE OF SAMPLING"}
+      type: date
+      recorded_in: trench
+      graph:
+        verdict: property
+        qualia: absolute_time_start
+        note: "La data del prelievo è una proprietà del campione (absolute_time_start), non
+               un atto separato: in RDF diventa il P4 dell'S2 Sample Taking."
+
+    - id: responsabile_prelievo
+      labels: {it: "RESPONSABILE DEL PRELIEVO", en: "SAMPLED BY"}
+      type: person_ref
+      recorded_in: trench
+      graph:
+        verdict: node
+        node_type: AuthorNode
+        edge_type: has_author
+        direction: outgoing
+        target: AuthorNode
+        note: "Chi ha prelevato il campione: in RDF il P14 dell'S2 Sample Taking."
+
+    - id: posizione
+      labels: {it: "POSIZIONE DEL PRELIEVO", en: "SAMPLING POSITION"}
+      type: text
+      recorded_in: trench
+      graph:
+        verdict: property
+        property_name: position
+        note: "A parole, come la POSIZIONE della scheda US: «accanto alla sezione meridionale»,
+               «lente basale». Le coordinate non stanno su questa scheda."
+
+    - id: quote
+      labels: {it: "QUOTA", en: "ELEVATION"}
+      type: quantity_list
+      recorded_in: trench
+      repeatable: true
+      graph:
+        verdict: property
+        qualia: elevation
+        accepts: [elevation, elevation_relative]
+
+    - id: orientamento
+      labels: {it: "ORIENTAMENTO", en: "ORIENTATION"}
+      type: text
+      recorded_in: trench
+      graph:
+        verdict: property
+        qualia: orientation
+        note: "Per un blocco orientato (A39): le direzioni marcate, l'alto e il nord."
+
+    - id: quantita
+      labels: {it: "QUANTITÀ", en: "QUANTITY"}
+      type: quantity_list
+      recorded_in: trench
+      repeatable: true
+      graph:
+        verdict: property
+        property_name: quantity
+        accepts: [weight, volume]
+        note: "Peso (kg, g) o volume (l, ml, cm3), con la sua unità di misura. Una casella
+               vuota è una quantità non misurata (A42: «il peso non è stato misurato,
+               lascia vuoto il campo»): nessun numero si indovina, e chi detta lo dice
+               nelle OSSERVAZIONI («peso non misurato»), come fa s3dgraphy.sampling."
+
+    # ---------------------------------------------------------------------- contenuto
+    - id: materiale
+      labels: {it: "MATERIALE", en: "MATERIAL"}
+      type: text
+      recorded_in: trench
+      graph:
+        verdict: property
+        qualia: material_type
+        note: "Sedimento, carbone, blocco di sedimento: a parole finché un vocabolario dei
+               materiali dei campioni non c'è."
+
+    - id: analisi_prevista
+      labels: {it: "ANALISI PREVISTA", en: "PLANNED ANALYSIS"}
+      type: term_list
+      recorded_in: trench
+      repeatable: true
+      vocabulary:
+        scheme: em-sample-analysis
+      graph:
+        verdict: vocabulary
+        qualia: planned_analysis
+        note: "Flottazione, radiocarbonio, micromorfologia, pollini: una PropertyNode
+               planned_analysis per analisi (ripetibile)."
+
+    # ------------------------------------------------------------------------ gruppo
+    - id: gruppo_campionatura
+      labels: {it: "GRUPPO DI CAMPIONATURA", en: "SAMPLING GROUP"}
+      type: text
+      recorded_in: trench
+      graph:
+        verdict: property
+        qualia: sampling_group
+        note: "Un identificativo che i campioni dello stesso gruppo condividono: nessun nodo
+               gruppo (decisione di E.D., 15 dic 2026). «Collegalo allo stesso gruppo di
+               S044» (A41) = scrivi qui il gruppo di S044."
+
+    - id: campione_controllo
+      labels: {it: "CAMPIONE DI CONTROLLO", en: "CONTROL SAMPLE"}
+      type: checkbox
+      recorded_in: trench
+      graph:
+        verdict: property
+        qualia: control_sample
+        note: "Il campione preso fuori dalla struttura per il confronto (A41)."
+
+    # -------------------------------------------------------------------------- note
+    - id: osservazioni
+      labels: {it: "OSSERVAZIONI", en: "OBSERVATIONS"}
+      type: longtext
+      recorded_in: trench
+      graph:
+        verdict: property
+        property_name: observations
+        note: "«Presenza di radici nelle vicinanze» (A38); «peso non misurato» (A42)."
+
+    - id: fotografie
+      labels: {it: "FOTOGRAFIE", en: "PHOTOGRAPHS"}
+      type: resource_ref_list
+      recorded_in: trench
+      repeatable: true
+      graph:
+        verdict: node
+        node_type: DocumentNode
+        edge_type: has_documentation
+        direction: outgoing
+        target: DocumentNode
+        find: [name, url]

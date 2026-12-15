@@ -1,0 +1,30 @@
+# Modulo ORIGINATO: l'analisi a cui un campione è destinato (E.D., 15 dic 2026,
+# ore 15:25, MICRO-DM1, decisione 1 del razionale «campione, reperto,
+# promemoria, bozza»). Il valore che il grafo porta è il CONCETTO: la qualia
+# `planned_analysis` di un SampleNode (s3Dgraphy em_qualia_types 1.6.27),
+# data.concept = {concept, label}, il valore l'etichetta. Ripetibile: un
+# campione destinato a due analisi ha due PropertyNode.
+scheme:
+  id: em-sample-analysis
+  authority: Extended Matrix
+  origin: originated
+  version: "0.1.0"
+  lifecycle: proposed
+  curators: ["@zalmoxes-laran"]
+  labels:
+    it: "Analisi prevista per un campione (flottazione, radiocarbonio, micromorfologia, pollini — Extended Matrix)"
+    en: "Planned analysis of a sample (flotation, radiocarbon, micromorphology, pollen — Extended Matrix)"
+  status: resolvable
+  uri: "https://w3id.org/extendedmatrix/vocab/sample-analysis/"
+  license: "CC BY 4.0"
+  attribution: "Extended Matrix — vocabolario originato in StratiGraph WP3 (CNR-ISPC), deciso da E. Demetrescu il 15 dic 2026; termini dal frasario del task T7.3 (stratigraph-templates phrasebook/phrases.csv, A37–A42, S5), definizioni scritte qui."
+  resolve:
+    kind: skos_file
+    path: "vocabularies/skos/sample-analysis.ttl"
+  note: >
+    Quattro concetti, quelli che le frasi del kit nominano: flotation (A37),
+    radiocarbon (A38, S5: «C14»), micromorphology (A39), pollen (A40). Stato
+    proposto: la lista si cura con la task force del frasario. Non aggiunti
+    (nessuna frase li chiede ancora): antracologia, fitoliti, isotopi, DNA
+    antico, OSL, archeomagnetismo, setacciatura. Nessun allineamento AAT: da
+    fare con la verifica degli identificativi (Linked Art, data.getty.edu).
