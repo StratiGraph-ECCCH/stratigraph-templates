@@ -283,6 +283,7 @@ tools:
     intents: [registra_reperto]
     status: available
     risk: normal
+    escalates: on_overwrite
     summary:
       en: Propose a single find (SF/RSF) of a unit, or the counts of a bag on the unit it documents. A notable piece taken out of a bag is a find that says which bag it came from.
       it: Propone un reperto singolo (SF/RSF) di un'unità, oppure i conteggi di un sacchetto sull'unità che documenta. Un pezzo notevole uscito da un sacchetto è un reperto che dichiara da quale sacchetto viene.
@@ -311,14 +312,15 @@ tools:
     checks: [unit_exists, number_is_free_in_area, container_is_said]
     emits: [add_node, add_edge, update_field]
     readback:
-      en: '[Find {number} of {unit}[, {object}][, {material}][, {recovery_state}][, out of bag {from_container}].][Bag {container} of {unit}: {counts}.]'
-      it: '[Reperto {number} di {unit}[, {object}][, {material}][, {recovery_state}][, dal sacchetto {from_container}].][Sacchetto {container} di {unit}: {counts}.]'
+      en: '[Find {number}][Bag {container}] of {unit}[, {object}][, {material}][, {recovery_state}][, out of bag {from_container}][: {counts}].'
+      it: '[Reperto {number}][Sacchetto {container}] di {unit}[, {object}][, {material}][, {recovery_state}][, dal sacchetto {from_container}][: {counts}].'
 
   - name: record_sample
     family: F06
     intents: [registra_campione]
     status: available
     risk: normal
+    escalates: on_overwrite
     summary:
       en: Propose a sample (CRMsci S13) taken from a unit, a cut or a find, with what was measured of the taking. A quantity said not measured stays empty and is written in the observations.
       it: Propone un campione (CRMsci S13) prelevato da un'unità, un taglio o un reperto, con quello che del prelievo è stato misurato. Una quantità detta non misurata resta vuota e si scrive nelle osservazioni.

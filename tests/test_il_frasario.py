@@ -55,11 +55,15 @@ def test_la_base_sono_le_276_frasi_lette_dai_colleghi(book):
 def test_le_dodici_famiglie_e_chi_non_e_disponibile_dice_perche(book):
     fam = {f["family_id"]: f for f in book["families"]}
     assert sorted(fam) == [f"F{i:02d}" for i in range(1, 13)]
-    assert fam["F05"]["status"] == fam["F06"]["status"] == "unavailable"
-    assert "datamodel" in fam["F05"]["reason_en"]
+    # F05 e F06 erano dichiarate e non disponibili finché il datamodel non le
+    # ha avute (DM1) e il server non ha avuto gli strumenti (NIGHT MCP4, E.D.,
+    # 15 dic 2026): da allora sono disponibili come le altre.
     assert fam["F09"]["status"] == fam["F12"]["status"] == "not_a_tool"
-    for fid in ("F01", "F02", "F03", "F04", "F07", "F08", "F10", "F11"):
+    for fid in ("F01", "F02", "F03", "F04", "F05", "F06", "F07", "F08", "F10", "F11"):
         assert fam[fid]["status"] == "available", fid
+    for uno in fam.values():
+        if uno["status"] in ("unavailable", "not_a_tool"):
+            assert uno["reason_en"] and uno["reason_it"], uno["family_id"]
 
 
 def test_ogni_strumento_dice_rischio_e_rilettura_in_due_lingue(book):

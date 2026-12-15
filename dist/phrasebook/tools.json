@@ -1,7 +1,7 @@
 {
  "format": "stratigraph-templates/phrasebook",
  "format_version": "1",
- "digest": "sha256:7d3725f21641fc35ef9d887ac86a32c64d573348dcf1a91c90ea4088f1c9734a",
+ "digest": "sha256:cd60b8ba53dafa71333d7d0ba062223928c941d8c08520caa41e09f799099141",
  "phrasebook_version": "0.1.0",
  "reference_sheet": "iccd-us-2021",
  "unit_kinds": {
@@ -16156,10 +16156,10 @@
    "tools": [
     "record_find"
    ],
-   "status": "unavailable",
+   "status": "available",
    "reason": {
-    "en": "The datamodel is ready (DM1), the server tool is still to be built: a single find is an SF/RSF with the field sheet em-reperto-campo-2026, a bag is counts on its unit with the field sheet em-sacchetto-campo-2026 (MICRO-DM1, 15 December 2026).",
-    "it": "Datamodel pronto (DM1), strumento del server da costruire: un reperto singolo è un SF/RSF con la scheda di campo em-reperto-campo-2026, un sacchetto sono conteggi sulla sua unità con la scheda di campo em-sacchetto-campo-2026 (MICRO-DM1, 15 dicembre 2026)."
+    "en": "",
+    "it": ""
    },
    "languages": [
     "el-CY",
@@ -16181,10 +16181,10 @@
    "tools": [
     "record_sample"
    ],
-   "status": "unavailable",
+   "status": "available",
    "reason": {
-    "en": "The datamodel is ready (DM1), the server tool is still to be built: a sample is a SampleNode (CRMsci S13) tied to its unit by sampled_from, with the field sheet em-campione-2026 (MICRO-DM1, 15 December 2026).",
-    "it": "Datamodel pronto (DM1), strumento del server da costruire: un campione è un SampleNode (CRMsci S13) legato alla sua unità da sampled_from, con la scheda di campo em-campione-2026 (MICRO-DM1, 15 dicembre 2026)."
+    "en": "",
+    "it": ""
    },
    "languages": [
     "el-CY",
@@ -16872,6 +16872,7 @@
    ],
    "status": "available",
    "risk": "normal",
+   "escalates": "on_overwrite",
    "summary": {
     "en": "Propose a single find (SF/RSF) of a unit, or the counts of a bag on the unit it documents. A notable piece taken out of a bag is a find that says which bag it came from.",
     "it": "Propone un reperto singolo (SF/RSF) di un'unità, oppure i conteggi di un sacchetto sull'unità che documenta. Un pezzo notevole uscito da un sacchetto è un reperto che dichiara da quale sacchetto viene."
@@ -16992,8 +16993,8 @@
     "update_field"
    ],
    "readback": {
-    "en": "[Find {number} of {unit}[, {object}][, {material}][, {recovery_state}][, out of bag {from_container}].][Bag {container} of {unit}: {counts}.]",
-    "it": "[Reperto {number} di {unit}[, {object}][, {material}][, {recovery_state}][, dal sacchetto {from_container}].][Sacchetto {container} di {unit}: {counts}.]"
+    "en": "[Find {number}][Bag {container}] of {unit}[, {object}][, {material}][, {recovery_state}][, out of bag {from_container}][: {counts}].",
+    "it": "[Reperto {number}][Sacchetto {container}] di {unit}[, {object}][, {material}][, {recovery_state}][, dal sacchetto {from_container}][: {counts}]."
    },
    "sheets": [
     "em-reperto-campo-2026"
@@ -17007,6 +17008,7 @@
    ],
    "status": "available",
    "risk": "normal",
+   "escalates": "on_overwrite",
    "summary": {
     "en": "Propose a sample (CRMsci S13) taken from a unit, a cut or a find, with what was measured of the taking. A quantity said not measured stays empty and is written in the observations.",
     "it": "Propone un campione (CRMsci S13) prelevato da un'unità, un taglio o un reperto, con quello che del prelievo è stato misurato. Una quantità detta non misurata resta vuota e si scrive nelle osservazioni."
