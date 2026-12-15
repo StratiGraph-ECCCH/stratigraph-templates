@@ -48,11 +48,11 @@
             "invented": false
           },
           "datamodel": {
-            "nodes": "1.6.76",
+            "nodes": "1.6.77",
             "connections": "1.6.72",
             "qualia": "1.6.27",
             "em_ttl": "1.6.40",
-            "digest": "sha256:32b96fdc227865dd487768d18736698d9a1f57b04ceb470ded35e3e48135fa7c"
+            "digest": "sha256:2167b05aefdbed08f5b84347ebfb1b7eb8b28b62a2956e4a85e39e071587a6d8"
           }
         }
       },
@@ -87,11 +87,11 @@
             "invented": false
           },
           "datamodel": {
-            "nodes": "1.6.76",
+            "nodes": "1.6.77",
             "connections": "1.6.72",
             "qualia": "1.6.27",
             "em_ttl": "1.6.40",
-            "digest": "sha256:32b96fdc227865dd487768d18736698d9a1f57b04ceb470ded35e3e48135fa7c"
+            "digest": "sha256:2167b05aefdbed08f5b84347ebfb1b7eb8b28b62a2956e4a85e39e071587a6d8"
           }
         }
       },
@@ -109,11 +109,11 @@
             "invented": false
           },
           "datamodel": {
-            "nodes": "1.6.76",
+            "nodes": "1.6.77",
             "connections": "1.6.72",
             "qualia": "1.6.27",
             "em_ttl": "1.6.40",
-            "digest": "sha256:32b96fdc227865dd487768d18736698d9a1f57b04ceb470ded35e3e48135fa7c"
+            "digest": "sha256:2167b05aefdbed08f5b84347ebfb1b7eb8b28b62a2956e4a85e39e071587a6d8"
           }
         }
       },
@@ -148,11 +148,11 @@
             "invented": false
           },
           "datamodel": {
-            "nodes": "1.6.76",
+            "nodes": "1.6.77",
             "connections": "1.6.72",
             "qualia": "1.6.27",
             "em_ttl": "1.6.40",
-            "digest": "sha256:32b96fdc227865dd487768d18736698d9a1f57b04ceb470ded35e3e48135fa7c"
+            "digest": "sha256:2167b05aefdbed08f5b84347ebfb1b7eb8b28b62a2956e4a85e39e071587a6d8"
           }
         }
       },
@@ -221,11 +221,11 @@
             "invented": true
           },
           "datamodel": {
-            "nodes": "1.6.76",
+            "nodes": "1.6.77",
             "connections": "1.6.72",
             "qualia": "1.6.27",
             "em_ttl": "1.6.40",
-            "digest": "sha256:32b96fdc227865dd487768d18736698d9a1f57b04ceb470ded35e3e48135fa7c"
+            "digest": "sha256:2167b05aefdbed08f5b84347ebfb1b7eb8b28b62a2956e4a85e39e071587a6d8"
           }
         }
       },
@@ -243,11 +243,11 @@
             "invented": true
           },
           "datamodel": {
-            "nodes": "1.6.76",
+            "nodes": "1.6.77",
             "connections": "1.6.72",
             "qualia": "1.6.27",
             "em_ttl": "1.6.40",
-            "digest": "sha256:32b96fdc227865dd487768d18736698d9a1f57b04ceb470ded35e3e48135fa7c"
+            "digest": "sha256:2167b05aefdbed08f5b84347ebfb1b7eb8b28b62a2956e4a85e39e071587a6d8"
           }
         }
       },
@@ -418,11 +418,11 @@
             "invented": false
           },
           "datamodel": {
-            "nodes": "1.6.76",
+            "nodes": "1.6.77",
             "connections": "1.6.72",
             "qualia": "1.6.27",
             "em_ttl": "1.6.40",
-            "digest": "sha256:32b96fdc227865dd487768d18736698d9a1f57b04ceb470ded35e3e48135fa7c"
+            "digest": "sha256:2167b05aefdbed08f5b84347ebfb1b7eb8b28b62a2956e4a85e39e071587a6d8"
           }
         }
       },

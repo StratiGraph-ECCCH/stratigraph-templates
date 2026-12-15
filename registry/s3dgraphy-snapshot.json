@@ -3,15 +3,15 @@
   "source": "s3dgraphy working tree at ../s3Dgraphy/src/s3dgraphy/JSON_config",
   "taken_from": {
     "config_dir": "../s3Dgraphy/src/s3dgraphy/JSON_config",
-    "git_commit": "7730d1ff307e572bda1fbeb3e4aa7bfa50032606",
+    "git_commit": "11eff1f1fe134078a8dfd089e8cbea8cc66117c1",
     "git_dirty": false
   },
   "taken_on": "2026-12-15",
-  "node_datamodel_version": "1.6.76",
+  "node_datamodel_version": "1.6.77",
   "connections_version": "1.6.72",
   "qualia_version": "1.6.27",
   "em_ttl_version": "1.6.40",
-  "s3dgraphy_version": "1.6.0.dev196",
+  "s3dgraphy_version": "1.6.0.dev197",
   "operations": [
     "add_node",
     "update_field",
@@ -2649,33 +2649,33 @@
     }
   },
   "datamodel": {
-    "digest": "sha256:32b96fdc227865dd487768d18736698d9a1f57b04ceb470ded35e3e48135fa7c",
+    "digest": "sha256:2167b05aefdbed08f5b84347ebfb1b7eb8b28b62a2956e4a85e39e071587a6d8",
     "versions": {
-      "nodes": "1.6.76",
-      "node_registry": "1.6.76",
+      "nodes": "1.6.77",
+      "node_registry": "1.6.77",
       "connections": "1.6.72",
-      "visual_rules": "1.6.68",
+      "visual_rules": "1.6.69",
       "qualia": "1.6.27",
       "translations": "1.35"
     },
     "digests": {
-      "nodes": "sha256:3a24ac71b1035f7563ad20775dd7d36fa4c58c2852fc0348aaef175c54adfe88",
-      "node_registry": "sha256:5fc83c3ef3fc3ac50d0b3daf417e9a53c35193d76c05b5ea1d86fe91fc551ae8",
+      "nodes": "sha256:05121d67c62bef33ea5914860786170532f17d59c6f4bbf65424a72eea78db9a",
+      "node_registry": "sha256:2f2a3f70ebfe8e86c434a5d11b5c9d0ff8f3bc9d88ed65a8071bbe136e597a30",
       "connections": "sha256:2be19adb5b6220afdcfc01f94fa8ed1eb82c1a42bdadf82b2d6d7f00390fa608",
-      "visual_rules": "sha256:0c3bb9236d637d6e032df89718553668eea96fa8c6109d6c08ffef84a33b7606",
+      "visual_rules": "sha256:45656a123283c3e4c2ce9a2d1ec52df097254f8d6cbffe55903d8735b237e16e",
       "qualia": "sha256:f257d1ea609bb4a85613e305be9429698ed47f23a87acca52688fab630e6314f",
       "translations": "sha256:a0c30e155eccb70c1fd62624ee6406dbff9590ca7105710b98cbabb3b7f4a6cd"
     },
     "files": {
       "nodes": {
         "file": "s3Dgraphy_node_datamodel.json",
-        "digest": "sha256:3a24ac71b1035f7563ad20775dd7d36fa4c58c2852fc0348aaef175c54adfe88",
-        "version": "1.6.76"
+        "digest": "sha256:05121d67c62bef33ea5914860786170532f17d59c6f4bbf65424a72eea78db9a",
+        "version": "1.6.77"
       },
       "node_registry": {
         "file": "node_registry.generated.json",
-        "digest": "sha256:5fc83c3ef3fc3ac50d0b3daf417e9a53c35193d76c05b5ea1d86fe91fc551ae8",
-        "version": "1.6.76"
+        "digest": "sha256:2f2a3f70ebfe8e86c434a5d11b5c9d0ff8f3bc9d88ed65a8071bbe136e597a30",
+        "version": "1.6.77"
       },
       "connections": {
         "file": "s3Dgraphy_connections_datamodel.json",
@@ -2684,8 +2684,8 @@
       },
       "visual_rules": {
         "file": "em_visual_rules.json",
-        "digest": "sha256:0c3bb9236d637d6e032df89718553668eea96fa8c6109d6c08ffef84a33b7606",
-        "version": "1.6.68"
+        "digest": "sha256:45656a123283c3e4c2ce9a2d1ec52df097254f8d6cbffe55903d8735b237e16e",
+        "version": "1.6.69"
       },
       "qualia": {
         "file": "em_qualia_types.json",
