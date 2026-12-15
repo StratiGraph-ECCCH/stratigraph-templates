@@ -4,6 +4,39 @@ The version of the DEFINITION (SPEC §1.1), not of the standard (`standard.versi
 stays «2021»). Old versions stay in `dist/schede/iccd-us-2021/`: a record
 compiled with one of them is read back with that one (SPEC §9.4).
 
+## 6.0.0 — 15 December 2026 · the samples enter the graph
+
+Decided by E.D. on 15 December 2026 (MICRO-DM3, point 2). CAMPIONATURE was
+`none` with `blocked_on` «CRMsci S13_Sample — un campione di terreno non è un
+Special Find» (EM_design_setaccio-US §1): s3Dgraphy now declares the
+`SampleNode` (crmsci:S13, node datamodel 1.6.75) and the edge `sampled_from`
+(connections 1.6.71–1.6.72, MICRO-DM1 and DM2). MAJOR: the value of
+CAMPIONATURE goes from a text to a list, so a record 5.0.0 would read back
+differently.
+
+- **CAMPIONATURE is the list of the sample NUMBERS** taken from the unit
+  (`type: record_ref_list`, `recorded_in: trench`: the number is written on the
+  container when the sample is taken).
+- **One SampleNode per row**, found by name or created (`verdict: node`,
+  `node_type: SampleNode`), and the edge `sampled_from` from the sample to the
+  unit (`direction: incoming`: the canonical edge leaves the sample). The same
+  edge and the same name as the sheet `em-campione-2026`, which writes the rest
+  of the sample (planned analysis, quantity, the taking): a US that says
+  «FN26/M/14» and the sample sheet FN26/M/14 meet on one node.
+- The datamodel admits `sampled_from` from a sample to a US and to a USN, the
+  two node types this sheet's POSITIVA/NEGATIVA decides; in RDF the edge is
+  em:sampledFrom, and the projection writes the taking as a crmsci:S2 (O3
+  towards the unit).
+- What the 5.0.0 text said beside the numbers (the analysis, the weight) has
+  no box here any more: it goes on the sample sheet. The example
+  `examples/us-3014-demo.yaml` moves its two samples to numbers and says so.
+- The blocked fields are two: `ente_responsabile`, `ufficio_mic` (SPEC §2.2
+  says so, in English and in Italian).
+
+**For StratiField** (and EMStudio): CAMPIONATURE is a LIST of sample numbers;
+reading back, a SampleNode with `sampled_from` towards the unit goes to a row
+with its name. A record 5.0.0 is read with 5.0.0 (SPEC §9.4).
+
 ## 5.0.0 — 4 December 2026 · the colour read moist or dry
 
 Decided by E.D. on 4 December 2026 (MICRO il colore letto umido o asciutto):

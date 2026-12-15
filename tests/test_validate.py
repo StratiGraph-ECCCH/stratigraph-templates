@@ -70,7 +70,7 @@ def test_undecided_binding_is_refused(fixture_template, reg, vocab, tmp_path):
 def test_blocked_fields_are_declared_not_hidden(reg, vocab):
     t = find_template("iccd-us-2021")
     blocked = blocked_fields(t)
-    assert set(blocked) == {"ente_responsabile", "ufficio_mic", "campionature"}
+    assert set(blocked) == {"ente_responsabile", "ufficio_mic"}  # campionature: 6.0.0 (MICRO-DM3)
     for fid in blocked:
         assert t.field(fid).graph.blocked_on.needs  # says what it would need
         assert t.field(fid).graph.verdict == "none"  # and lands nowhere meanwhile

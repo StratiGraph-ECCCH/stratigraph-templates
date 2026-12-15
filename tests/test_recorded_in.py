@@ -153,6 +153,8 @@ def test_the_iccd_sheet_carries_the_three_counts():
 
     2026-09-22:  8 trincea · 3 lab · 48 senza marcatore
     2026-09-24: 25 trincea · 3 lab · 31 senza marcatore
+    2026-12-15: 26 trincea · 3 lab · 30 senza marcatore (CAMPIONATURE, 6.0.0:
+                «Strutturale», il campione nasce in trincea — MICRO-DM3)
 
     I diciassette in più non sono un ripensamento: sono **parole nuove**. Il
     field assistant ha imparato a sentirsi dire `definizione`, le quote, le
@@ -160,8 +162,8 @@ def test_the_iccd_sheet_carries_the_three_counts():
     coperte da `relate_su` dal 21 settembre e nessuno era tornato a marcarle. Il
     criterio non è cambiato: si è allargato ciò che si può dire."""
     t = find_template("iccd-us-2021")
-    assert t.recorded_in_counts() == {RECORDED_IN_UNKNOWN: 31,
-                                      RECORDED_IN_TRENCH: 25,
+    assert t.recorded_in_counts() == {RECORDED_IN_UNKNOWN: 30,
+                                      RECORDED_IN_TRENCH: 26,
                                       RECORDED_IN_LAB: 3}
     assert len(t.fields) == 59
 
@@ -179,7 +181,7 @@ def test_every_marked_iccd_field_carries_its_justification():
     text = pathlib.Path(find_template("iccd-us-2021").path).read_text(encoding="utf-8")
     lines = text.split("\n")
     marked = [i for i, line in enumerate(lines) if "recorded_in:" in line]
-    assert len(marked) == 28, f"marcati {len(marked)}, attesi 28"
+    assert len(marked) == 29, f"marcati {len(marked)}, attesi 29"
 
     for i in marked:
         following = lines[i + 1].strip()

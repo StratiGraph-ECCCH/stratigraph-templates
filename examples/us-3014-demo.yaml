@@ -17,7 +17,7 @@
 
 record:
   template: iccd-us-2021
-  template_version: "5.0.0"   # quale versione della definizione ha seguito (SPEC §5)
+  template_version: "6.0.0"   # quale versione della definizione ha seguito (SPEC §5)
   status: revised              # lo stato del record (SPEC §5, em-record-status): già rielaborato
   uid: "01J9Z7QK4T8V2M6XW3B5Y0HRND"   # opaco, coniato da chi ha creato l'unità
 
@@ -119,7 +119,10 @@ record:
       - {label: "laterizi (peso)", value: "38,4", unit: "kg"}
       - {label: "ossa animali (frammenti)", value: "62", unit: "fr."}
       - {label: "metalli (frammenti)", value: "9", unit: "fr."}
-    campionature: "FN26/M/14 (micromorfologia, 1 kg); FN26/C/22 (carboni per 14C, 12 g)."
+    # dalla 6.0.0 i NUMERI dei campioni (un SampleNode ciascuno, sampled_from verso
+    # l'unità); il resto — FN26/M/14 micromorfologia, 1 kg; FN26/C/22 carboni per
+    # 14C, 12 g — si scrive sulla scheda em-campione-2026 di ciascuno
+    campionature: ["FN26/M/14", "FN26/C/22"]
     flottazione: "Eseguita su 40 litri di sedimento; recuperati semi carbonizzati (Triticum sp.)."
     setacciatura: "Setaccio a maglia 2 mm su 120 litri; recuperati 62 frammenti ossei."
 

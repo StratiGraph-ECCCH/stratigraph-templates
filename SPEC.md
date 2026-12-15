@@ -406,8 +406,9 @@ A field whose honest binding would require a type that s3Dgraphy lacks **is not
 silently downgraded to presentation**: it carries in writing what would be
 needed and to whom it was reported. The verdict must be `none` (until the
 decision exists, the field lands nowhere) and `validate` counts them
-and prints them. In the US 2021 there are three: `ente_responsabile`, `ufficio_mic`
-(the institutional actor) and `campionature` (`CRMsci S13_Sample`).
+and prints them. In the US 2021 there are two: `ente_responsabile` and `ufficio_mic`
+(the institutional actor). A third, `campionature` (`CRMsci S13_Sample`),
+was unblocked in 6.0.0 when s3Dgraphy declared the `SampleNode`.
 
 **The missing decision may belong to whoever owns the standard**, not to the
 datamodel: the meaning of a box that only the authority that owns the

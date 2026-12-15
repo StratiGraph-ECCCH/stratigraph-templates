@@ -183,7 +183,7 @@ def test_the_us_3014_record_expands_to_the_fifteen_edges_the_audit_expected(iccd
 def test_a_none_box_produces_no_operation(iccd):
     fields = iccd["recipe"]["fields"]
     nones = [fid for fid, e in fields.items() if e["verdict"] == "none"]
-    assert sorted(nones) == ["campionature", "ente_responsabile", "ufficio_mic"]
+    assert sorted(nones) == ["ente_responsabile", "ufficio_mic"]  # campionature: 6.0.0 (MICRO-DM3)
     for fid in nones:
         assert fields[fid]["steps"] == []
         assert fields[fid]["blocked_on"]["needs"]
@@ -329,12 +329,13 @@ def test_what_the_definition_leaves_open_is_declared_not_decided(iccd):
 def test_the_numbers(iccd):
     assert summary(iccd) == {
         "fields": 59,
-        "verdicts": {"edge": 13, "identity": 1, "node": 18, "node_type": 1, "none": 3,
+        "verdicts": {"edge": 13, "identity": 1, "node": 19, "node_type": 1, "none": 2,
                      "property": 19, "vocabulary": 4},
         # 3.0.0: the three anchors are DEFINED (their steps are in recipe.anchors),
         # ANNO and the two dates are act_start of the act (update_field), FASE
-        # adds its has_sub_epoch — nothing open any more
-        "steps": {"add_edge": 50, "add_node": 36, "update_field": 5},
+        # adds its has_sub_epoch — nothing open any more. 6.0.0: CAMPIONATURE
+        # goes from none to node (a SampleNode + sampled_from)
+        "steps": {"add_edge": 51, "add_node": 37, "update_field": 5},
         "open": 0,
     }
 

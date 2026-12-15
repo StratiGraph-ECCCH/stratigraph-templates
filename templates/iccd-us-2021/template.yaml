@@ -65,7 +65,15 @@ template:
   # `color` per riga con data.reading_condition (s3Dgraphy nodes 1.6.58,
   # qualia 1.6.22). MAJOR: il valore di COLORE passa da un termine a una lista,
   # un record 4.1.0 si rileggerebbe diversamente.
-  version: "5.0.0"
+  # 6.0.0 (2026-12-15, decisione di E.D., MICRO-DM3 punto 2) = CAMPIONATURE
+  # entra nel grafo: era `none` con `blocked_on` «CRMsci S13_Sample», e il
+  # SampleNode (crmsci:S13) ora esiste (s3Dgraphy nodes 1.6.75, MICRO-DM1).
+  # La casella è l'elenco dei NUMERI dei campioni presi dall'unità; ognuno è un
+  # SampleNode, trovato per nome o creato, con l'arco `sampled_from` che va dal
+  # campione all'unità — come la scheda em-campione-2026, che dello stesso
+  # campione (stesso numero) scrive il resto. MAJOR: il valore passa da un
+  # testo a una lista, un record 5.0.0 si rileggerebbe diversamente.
+  version: "6.0.0"
   standard:
     authority: ICCD
     code: US
@@ -826,12 +834,24 @@ template:
 
     - id: campionature
       labels: {it: "CAMPIONATURE", en: "SAMPLING"}
-      type: longtext
+      type: record_ref_list
+      recorded_in: trench
+      # Strutturale, lo specchio di RIFERIMENTI TABELLE MATERIALI: il rimando va a un nodo che nasce in trincea (il campione ha numero e contenitore dal prelievo, e la sua scheda em-campione-2026 è tutta `trench`), quindi si scrive lì; analisi, quantità e posizione stanno sulla scheda del campione.
+      repeatable: true
       graph:
-        verdict: none
-        blocked_on:
-          needs: "CRMsci S13_Sample — un campione di terreno non è un Special Find"
-          reported: "EM_design_setaccio-US §1, voce 'da decidere'"
+        verdict: node
+        node_type: SampleNode
+        edge_type: sampled_from
+        direction: incoming
+        target: SampleNode
+        note: "Era bloccata su «CRMsci S13_Sample — un campione di terreno non è un Special Find»
+               (EM_design_setaccio-US §1): il SampleNode (crmsci:S13, s3Dgraphy nodes 1.6.75)
+               lo risolve (MICRO-DM3, E.D. 15 dic 2026). Una riga per campione, il suo NUMERO
+               (FN26/M/14): il SampleNode si trova per nome o si crea, e l'arco canonico
+               `sampled_from` va dal campione all'unità, quindi da questa casella è ENTRANTE —
+               lo stesso arco e lo stesso nome della scheda em-campione-2026, che del campione
+               scrive analisi, quantità e prelievo. In RDF il prelievo è un crmsci:S2 (O3
+               verso l'unità)."
 
     - id: flottazione
       labels: {it: "FLOTTAZIONE", en: "FLOTATION"}

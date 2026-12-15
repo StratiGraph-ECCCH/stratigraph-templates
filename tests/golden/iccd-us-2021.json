@@ -3,7 +3,7 @@
   "format_version": "1",
   "header": {
     "id": "iccd-us-2021",
-    "version": "5.0.0",
+    "version": "6.0.0",
     "standard": {
       "authority": "ICCD",
       "code": "US",
@@ -196,7 +196,7 @@
         "license": "CC BY 4.0"
       }
     ],
-    "digest": "sha256:7741b9ac190b00cf41328e0439f05d11a044e3ad33546fb8bd52a3b8afdb3b2e"
+    "digest": "sha256:85d7300b060095d7a4719d5c6568a2e883480ab4a7763baf00421b8f50ac7aad"
   },
   "visual": {
     "identity": {
@@ -1044,10 +1044,10 @@
       {
         "id": "campionature",
         "paragraph": "quantificazione",
-        "type": "longtext",
+        "type": "record_ref_list",
         "required": false,
-        "repeatable": false,
-        "recorded_in": "unknown",
+        "repeatable": true,
+        "recorded_in": "trench",
         "labels": {
           "it": "CAMPIONATURE",
           "en": "SAMPLING"
@@ -4110,11 +4110,50 @@
         }
       },
       "campionature": {
-        "verdict": "none",
-        "steps": [],
-        "blocked_on": {
-          "needs": "CRMsci S13_Sample — un campione di terreno non è un Special Find",
-          "reported": "EM_design_setaccio-US §1, voce 'da decidere'"
+        "verdict": "node",
+        "each": true,
+        "resolve": {
+          "$node": {
+            "find": {
+              "node_type": "sample",
+              "name": "$item"
+            },
+            "create": true
+          }
+        },
+        "steps": [
+          {
+            "emit": {
+              "op": "add_node",
+              "node": {
+                "id": "$node",
+                "node_type": "sample",
+                "name": "$item"
+              }
+            },
+            "when": "created"
+          },
+          {
+            "emit": {
+              "op": "add_edge",
+              "edge_type": "sampled_from",
+              "source": "$node",
+              "target": "$unit"
+            }
+          }
+        ],
+        "node": {
+          "class": "SampleNode",
+          "node_type": "sample"
+        },
+        "edge": {
+          "canonical": true,
+          "symmetric": false,
+          "reverse": "was_sampled_by",
+          "rdf": {
+            "extension": "https://w3id.org/em/ontology#sampledFrom",
+            "subject": "source"
+          }
         }
       },
       "flottazione": {

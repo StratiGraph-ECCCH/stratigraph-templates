@@ -19,10 +19,14 @@
 #
 # 1.0.0 (2026-12-15, MICRO-DM1) = la prima lettura. La compila la chat che
 # tiene stratigraph-templates, dopo lo snapshot di s3Dgraphy col SampleNode.
+# 1.0.1 (2026-12-15, MICRO-DM3) = il nome del SampleNode è il numero nudo
+# (`pattern: "{numero}"`, era «Campione {numero}»), come lo scrive
+# s3dgraphy.sampling.add_sample e come lo cita CAMPIONATURE della US ICCD
+# 6.0.0. PATCH: campi, tipi e verdetti uguali, un record 1.0.0 si rilegge uguale.
 
 template:
   id: em-campione-2026
-  version: "1.0.0"
+  version: "1.0.1"
   standard:
     authority: "Extended Matrix"
     code: "CAMPIONE"
@@ -41,7 +45,11 @@ template:
   identity:
     human_key:
       fields: [numero]
-      pattern: "Campione {numero}"
+      pattern: "{numero}"
+      # il nome del SampleNode è il NUMERO nudo, come lo scrive il datamodel
+      # (s3dgraphy.sampling.add_sample: name = number) e come lo cita la casella
+      # CAMPIONATURE della US ICCD 6.0.0: così la US e questa scheda trovano lo
+      # stesso nodo (MICRO-DM3, 1.0.1; era «Campione {numero}»)
       # il numero del campione (S041) è unico nello scavo: è quello scritto sul
       # contenitore. L'unità di provenienza non fa parte del nome — un campione
       # può venire da due unità (A40: il riempimento e il suo taglio).

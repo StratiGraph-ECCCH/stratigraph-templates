@@ -76,9 +76,26 @@
             "em_ttl": "1.6.40",
             "digest": "sha256:32b96fdc227865dd487768d18736698d9a1f57b04ceb470ded35e3e48135fa7c"
           }
+        },
+        "1.0.1": {
+          "path": "em-campione-2026/1.0.1.json",
+          "digest": "sha256:4fcfd00681e444c58b625fb33748cd9f9c8d1f36fa9899f52bfc4c43adf31b42",
+          "standard": {
+            "authority": "Extended Matrix",
+            "code": "CAMPIONE",
+            "version": "2026",
+            "invented": false
+          },
+          "datamodel": {
+            "nodes": "1.6.76",
+            "connections": "1.6.72",
+            "qualia": "1.6.27",
+            "em_ttl": "1.6.40",
+            "digest": "sha256:32b96fdc227865dd487768d18736698d9a1f57b04ceb470ded35e3e48135fa7c"
+          }
         }
       },
-      "latest": "1.0.0"
+      "latest": "1.0.1"
     },
     "em-reperto-campo-2026": {
       "versions": {
@@ -373,9 +390,26 @@
             "em_ttl": "1.6.40",
             "digest": "sha256:32b96fdc227865dd487768d18736698d9a1f57b04ceb470ded35e3e48135fa7c"
           }
+        },
+        "6.0.0": {
+          "path": "iccd-us-2021/6.0.0.json",
+          "digest": "sha256:85d7300b060095d7a4719d5c6568a2e883480ab4a7763baf00421b8f50ac7aad",
+          "standard": {
+            "authority": "ICCD",
+            "code": "US",
+            "version": "2021",
+            "invented": false
+          },
+          "datamodel": {
+            "nodes": "1.6.76",
+            "connections": "1.6.72",
+            "qualia": "1.6.27",
+            "em_ttl": "1.6.40",
+            "digest": "sha256:32b96fdc227865dd487768d18736698d9a1f57b04ceb470ded35e3e48135fa7c"
+          }
         }
       },
-      "latest": "5.0.0"
+      "latest": "6.0.0"
     }
   }
 }
