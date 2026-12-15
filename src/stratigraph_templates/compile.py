@@ -471,6 +471,12 @@ def _property_steps(ctx: _Ctx, f: Field, property_type: str, anchor: str,
         # SPEC §2.4: each row carries its discriminant, a node element of the
         # PropertyNode (COLORE: data.reading_condition = moist | dry)
         data[element] = f"$item.{element}"
+    from_fields = (dict(f.graph.row_element_from)
+                   if f.graph and f.graph.row_element_from and each else {})
+    for element, fid in from_fields.items():
+        # SPEC §2.4: an element every row takes from ANOTHER box of the record
+        # (the bag's CONTAINER, said once, on every count: data.container)
+        data[element] = f"$values.{fid}"
     described_by = _described(ctx, property_type) if f.type not in LIST_TYPES else None
     term_of = _term_element(ctx, property_type) if f.type == "term" else None
     if term_of:
@@ -509,9 +515,12 @@ def _property_steps(ctx: _Ctx, f: Field, property_type: str, anchor: str,
                         {"scheme": f.vocabulary.scheme if f.vocabulary else None,
                          "em_json": term_of["em_json"], "node": "$prop", "from": "$value"}
                         if term_of else None),
-            "row_element": ({element: {"scheme": scheme, "em_json": f"data.{element}",
-                                       "from": f"$item.{element}"}
-                             for element, scheme in rows.items()} or None),
+            "row_element": ({**{element: {"scheme": scheme, "em_json": f"data.{element}",
+                                          "from": f"$item.{element}"}
+                                for element, scheme in rows.items()},
+                             **{element: {"from_field": fid, "em_json": f"data.{element}",
+                                          "from": f"$values.{fid}"}
+                                for element, fid in from_fields.items()}} or None),
         }),
     }
     if defaults:
@@ -599,6 +608,18 @@ def _node_key(f: Field) -> Dict[str, Any]:
     return {"name": "$value"}
 
 
+def _rows_of(ctx: _Ctx, f: Field) -> Optional[Tuple[str, str]]:
+    """(list field, element) when another box of the definition takes this
+    box's value as a row element (`row_element: {<element>: {from_field:
+    <this box>}}`, SPEC §2.4), else None."""
+    for other in ctx.t.fields:
+        g = other.graph
+        for element, fid in ((g.row_element_from or {}).items() if g else ()):
+            if fid == f.id and other.id != f.id:
+                return other.id, element
+    return None
+
+
 def _entry(ctx: _Ctx, f: Field) -> Dict[str, Any]:
     g = f.graph
     v = g.verdict
@@ -622,6 +643,19 @@ def _entry(ctx: _Ctx, f: Field) -> Dict[str, Any]:
                 "table": {term: ctx.node(nt, where) for term, nt in g.node_types.items()}}
 
     anchor, after = ctx.anchor(f)
+
+    rows_of = _rows_of(ctx, f)
+    if v == "property" and rows_of:
+        # SPEC §2.4 `row_element: {<element>: {from_field: <this box>}}`: the
+        # box writes nothing of its own — its value is carried by every row of
+        # the list box that names it (the bag's CONTAINER on each count)
+        list_field, element = rows_of
+        rule = ctx.reg.node_elements.get(element) or {}
+        return {**base, "each": False, "steps": [],
+                "into_rows_of": _drop_empty({"field": list_field, "element": element,
+                                             "em_json": rule.get("em_json"),
+                                             "declared_on": rule.get("declared_on"),
+                                             "from": f"$values.{f.id}"})}
 
     if v == "property":
         name = g.property_name or g.qualia

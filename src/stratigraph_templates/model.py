@@ -150,6 +150,12 @@ class GraphBinding:
     #: the moist and the dry colour, two PropertyNodes `color` told apart by
     #: data.reading_condition (SPEC §2.4, E.D. 4 Dec 2026)
     row_element: Dict[str, str] = dc_field(default_factory=dict)
+    #: the same, for an element each row takes from ANOTHER box of the record
+    #: (element → field id), not from a scheme: the bag's CONTAINER, written
+    #: once on the sheet and carried by every count as data.container
+    #: (`row_element: {<element>: {from_field: <field id>}}`, SPEC §2.4,
+    #: MICRO-DM3, E.D. 15 Dec 2026)
+    row_element_from: Dict[str, str] = dc_field(default_factory=dict)
 
 
 @dataclass

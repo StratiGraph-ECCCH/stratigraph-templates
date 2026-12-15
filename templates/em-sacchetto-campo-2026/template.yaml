@@ -10,19 +10,20 @@
 # (node datamodel 1.6.75). Un pezzo notevole che esce dal sacchetto si
 # registra con em-reperto-campo-2026 (DAL SACCHETTO).
 #
-# LA CASELLA CONTENITORE non arriva ancora sulle righe: il compilatore di
-# questo repository scrive un row_element solo da un termine di uno schema
-# (SPEC §2.4), e il numero del sacchetto è un testo del record, non un
-# concetto. Finché il compilatore non sa copiare un campo del record su ogni
-# riga, la casella è `none` con `blocked_on` (SPEC §2.2); chi crea il record
-# fuori dal compilato (lo strumento record_find del server, s3dgraphy.sampling.
-# add_count) scrive data.container su ogni conteggio.
+# LA CASELLA CONTENITORE si scrive una volta e arriva su OGNI RIGA dei
+# conteggi: `row_element: {container: {from_field: contenitore}}` (SPEC §2.4,
+# MICRO-DM3), cioè data.container su ogni PropertyNode `finds_count`, come fa
+# s3dgraphy.sampling.add_count (chiave finds_count@container|class|part).
 #
 # 1.0.0 (2026-12-15, MICRO-DM1) = la prima lettura.
+# 1.1.0 (2026-12-15, MICRO-DM3 punto 3) = CONTENITORE da `none` con
+# `blocked_on` a verdetto pieno: il compilatore copia un campo del record come
+# row_element sulle righe di una tabella ripetuta. MINOR: un record 1.0.0 si
+# rilegge uguale, e il contenitore che la 1.0.0 lasciava fuori ora atterra.
 
 template:
   id: em-sacchetto-campo-2026
-  version: "1.0.0"
+  version: "1.1.0"
   standard:
     authority: "Extended Matrix"
     code: "TMA-CAMPO"
@@ -116,14 +117,13 @@ template:
       recorded_in: trench
       required: true
       graph:
-        verdict: none
-        blocked_on:
-          needs: "un row_element preso da un campo del record (non da uno schema): data.container
-                  su ogni riga di CONTEGGI — SPEC §2.4 lo ammette oggi solo da un termine"
-          reported: "s3Dgraphy MICRO-DM1, referto del 15 dic 2026 — lavoro per la chat che tiene
-                     stratigraph-templates"
-        note: "Il numero scritto sul sacchetto (P031). Il datamodel ha già l'elemento
-               (PropertyNode data.container, node datamodel 1.6.75)."
+        verdict: property
+        property_name: container
+        note: "Il numero scritto sul sacchetto (P031). Non fa un nodo suo: è l'elemento
+               data.container (PropertyNode, node datamodel 1.6.75) di OGNI riga di CONTEGGI,
+               che lo nomina in `row_element: {container: {from_field: contenitore}}` (SPEC
+               §2.4). Era `none` con `blocked_on` fino alla 1.0.0 (MICRO-DM1); sbloccata dal
+               MICRO-DM3 (E.D., 15 dic 2026)."
 
     - id: conteggi
       labels: {it: "CONTEGGI", en: "COUNTS"}
@@ -137,9 +137,13 @@ template:
         row_element:
           find_class: em-find-class
           find_part: em-find-part
+          container: {from_field: contenitore}
         note: "Una riga per classe e parte: «12 frammenti di ceramica: 2 orli, 1 fondo, 9
                pareti» = (pottery, —, 12), (pottery, rim, 2), (pottery, base, 1),
-               (pottery, body, 9). Una riga senza parte è il totale della classe."
+               (pottery, body, 9). Una riga senza parte è il totale della classe. Ogni riga
+               porta anche il CONTENITORE della scheda (data.container): due sacchetti della
+               stessa unità sono righe che il lettore distingue, come la chiave
+               finds_count@container|class|part del grafo."
 
     - id: osservazioni
       labels: {it: "OSSERVAZIONI", en: "OBSERVATIONS"}

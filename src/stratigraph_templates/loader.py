@@ -9,7 +9,7 @@ knows about s3Dgraphy and about the sheet.
 from __future__ import annotations
 
 from pathlib import Path
-from typing import Any, Dict, List, Optional
+from typing import Any, Dict, List, Optional, Tuple
 
 import yaml
 
@@ -73,6 +73,7 @@ def _graph(doc: Any, where: str) -> GraphBinding:
         raise TemplateSyntaxError(f"{where}: 'graph' must be a mapping, got {type(doc).__name__}")
     _unknown(doc, _GRAPH_KEYS, f"{where}.graph")
     blocked = doc.get("blocked_on")
+    rows = _row_element(doc.get("row_element"), f"{where}.graph.row_element")
     if blocked is not None and (not isinstance(blocked, dict) or "needs" not in blocked):
         raise TemplateSyntaxError(
             f"{where}.graph.blocked_on: must be a mapping with 'needs' saying what the graph would "
@@ -98,23 +99,35 @@ def _graph(doc: Any, where: str) -> GraphBinding:
         find=[str(x) for x in (doc.get("find") or [])],
         concept_scheme=doc.get("concept_scheme"),
         fallback_property=doc.get("fallback_property"),
-        row_element=_row_element(doc.get("row_element"), f"{where}.graph.row_element"),
+        row_element=rows[0],
+        row_element_from=rows[1],
     )
 
 
-def _row_element(doc: Any, where: str) -> Dict[str, str]:
-    """`row_element: {<element>: {scheme: <id>}}` — or `{<element>: <id>}`."""
+def _row_element(doc: Any, where: str) -> Tuple[Dict[str, str], Dict[str, str]]:
+    """`row_element: {<element>: {scheme: <id>}}` — or `{<element>: <id>}` —
+    and `{<element>: {from_field: <field id>}}` (SPEC §2.4): the elements a
+    row takes from a scheme, and those it takes from another box."""
     if doc is None:
-        return {}
+        return {}, {}
     if not isinstance(doc, dict):
-        raise TemplateSyntaxError(f"{where}: must be a mapping element → {{scheme: <id>}}")
-    out: Dict[str, str] = {}
+        raise TemplateSyntaxError(f"{where}: must be a mapping element → {{scheme: <id>}} "
+                                  f"or {{from_field: <field id>}}")
+    schemes: Dict[str, str] = {}
+    fields: Dict[str, str] = {}
     for k, v in doc.items():
+        if isinstance(v, dict) and "from_field" in v:
+            if "scheme" in v:
+                raise TemplateSyntaxError(f"{where}.{k}: says both a scheme and from_field")
+            if not v.get("from_field"):
+                raise TemplateSyntaxError(f"{where}.{k}: from_field names no field")
+            fields[str(k)] = str(v["from_field"])
+            continue
         scheme = v.get("scheme") if isinstance(v, dict) else v
         if not scheme:
             raise TemplateSyntaxError(f"{where}.{k}: says no scheme")
-        out[str(k)] = str(scheme)
-    return out
+        schemes[str(k)] = str(scheme)
+    return schemes, fields
 
 
 def _anchors(doc: Any) -> Dict[str, Anchor]:

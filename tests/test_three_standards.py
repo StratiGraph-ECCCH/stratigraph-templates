@@ -57,8 +57,9 @@ SHIPPED = {
                         "casella node_type a un'opzione, legato all'unità da sampled_from",
     "em-reperto-campo-2026": "il reperto singolo (SF/RSF) dai campi minimi ICCD RA: la materia da un "
                              "vocabolario ICCD vero, il contenimento come arco is_part_of",
-    "em-sacchetto-campo-2026": "una scheda ATTACCATA all'unità (logica ICCD TMA): righe con due "
-                               "row_element e una casella bloccata dal compilatore, non dal datamodel",
+    "em-sacchetto-campo-2026": "una scheda ATTACCATA all'unità (logica ICCD TMA): righe con tre "
+                               "row_element, due da uno schema e il contenitore da un campo del "
+                               "record (from_field, MICRO-DM3)",
 }
 
 

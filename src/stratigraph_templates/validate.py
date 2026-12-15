@@ -360,7 +360,7 @@ def _check_graph(t: Template, reg: Registry, problems: List[Problem], draft: boo
             if g.concept_scheme not in t.vocabularies:
                 problems.append(Problem(where, f"graph.concept_scheme '{g.concept_scheme}' is not "
                                                f"in template.vocabularies {t.vocabularies}"))
-        if g.row_element:
+        if g.row_element or g.row_element_from:
             # SPEC §2.4 — what tells one ROW's PropertyNode from its siblings':
             # a node element of the PropertyNode the datamodel already has
             if f.type not in ("term_list", "quantity_list") or g.verdict not in ("property",
@@ -380,6 +380,34 @@ def _check_graph(t: Template, reg: Registry, problems: List[Problem], draft: boo
                     problems.append(Problem(where, f"graph.row_element '{element}': scheme "
                                                    f"'{scheme}' is not in template.vocabularies "
                                                    f"{t.vocabularies}"))
+            for element, fid in g.row_element_from.items():
+                # SPEC §2.4 — an element every row takes from ANOTHER box of
+                # the record (the bag's CONTAINER on each count, MICRO-DM3)
+                rule = reg.node_elements.get(element) or {}
+                if rule.get("em_json") != f"data.{element}" or \
+                        "PropertyNode" not in (rule.get("applies_to") or []):
+                    problems.append(Problem(where, f"graph.row_element '{element}' is not a node "
+                                                   f"element of PropertyNode in s3Dgraphy (node "
+                                                   f"datamodel {reg.node_datamodel_version}). "
+                                                   "Growing the datamodel is a decision."))
+                if element in g.row_element:
+                    problems.append(Problem(where, f"graph.row_element '{element}' is said twice, "
+                                                   "from a scheme and from a field"))
+                src = next((x for x in t.fields if x.id == fid), None)
+                if src is None or src.id == f.id:
+                    problems.append(Problem(where, f"graph.row_element '{element}': from_field "
+                                                   f"'{fid}' is not another field of this "
+                                                   "definition"))
+                    continue
+                if src.repeatable or src.type in _ROW_LIST_TYPES:
+                    problems.append(Problem(where, f"graph.row_element '{element}': from_field "
+                                                   f"'{fid}' is a list; a row takes ONE value "
+                                                   "the record says once"))
+                sg = src.graph
+                if sg is None or sg.verdict != "property" or sg.property_name != element:
+                    problems.append(Problem(where, f"graph.row_element '{element}': field '{fid}' "
+                                                   f"must say where its value lands — verdict "
+                                                   f"'property' with property_name '{element}'"))
         if g.find:
             if f.type not in ("resource_ref_list", "record_ref_list"):
                 problems.append(Problem(where, "graph.find is for a reference list "
@@ -637,6 +665,11 @@ def validate_template(
     if problems and strict:
         raise ValidationError(problems, t.id)
     return problems
+
+
+#: list types: a box of one of these cannot be the source of a row element
+_ROW_LIST_TYPES = ("term_list", "unit_ref_list", "record_ref_list", "resource_ref_list",
+                   "quantity_list")
 
 
 def blocked_fields(t: Template) -> List[str]:

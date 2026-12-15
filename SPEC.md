@@ -455,6 +455,7 @@ is always something the datamodel already has, never a convention of a reader.
 | `where: {<key>: <value>}` | a `node` verdict | what the node carries in em.json `data` to be THIS box's: it is found only among the nodes that carry it, and created carrying it. For a place, the pair `kind` + `level` of the LocationNodeGroup (s3Dgraphy nodes 1.6.39/1.6.43, the values named in the module **em-place-level**: `sito`, `area`, `saggio`, `settore`, `quadrato`, `ambiente`) |
 | `sub_epoch_of: <field>` | a `node` verdict on an EpochNode | the epoch is a SUB-EPOCH (`has_sub_epoch`) of the epoch of that other box. When this box has a value the unit's `has_first_epoch` goes to it, and the other box is reached through `has_sub_epoch`; when it is empty the other box keeps the unit's edge (§9.3, `yields_to`). With the other box empty, the sub-epoch is found by name among the sub-epochs of any epoch, and created only under one |
 | `row_element: {<element>: {scheme: <id>}}` | a `term_list` or `quantity_list` writing one PropertyNode per row (verdict `property` or `vocabulary`) | what tells one ROW's PropertyNode from the other rows' of the same quale: a node element of PropertyNode (`data.<element>`), its value a concept KEY of the scheme. The row carries it beside its value (`$item.<element>`), the node is created carrying it. The element must be declared by the snapshot for PropertyNode, the scheme must be in `template.vocabularies`. A row without it is a value whose discriminant is not said |
+| `row_element: {<element>: {from_field: <id>}}` | the same list boxes | an element every row takes from ANOTHER box of the record, said once on the sheet, not from a scheme: the bag's CONTAINER on each count (`data.container`, em-sacchetto-campo-2026 1.1.0, MICRO-DM3). The element must be declared by the snapshot for PropertyNode; the other box must be a single value (not a list) and say where its value lands — verdict `property` with `property_name: <element>`. That box writes nothing of its own (`steps: []`, `into_rows_of`). An empty box writes no such key |
 | `find: [name, url]` | `resource_ref_list`, `record_ref_list` | how a cited node is found, in order. In EM a document is cited by its NAME (D.nn); a name is never created by a sheet — the door numbers documents — while a url still creates the document as before |
 
 The ICCD US 2021 (3.0.0) uses all four: PERIODO reads the parent epoch and FASE
@@ -472,6 +473,13 @@ nodes 1.6.58, the module **em-reading-condition**: `moist`, `dry`), so the moist
 the dry colour are two nodes a reader tells apart, never «undecided». Two qualia
 (`color_moist`, `color_dry`, as QUOTE's rows are told apart) was the other form; it
 was not chosen.
+
+**em-sacchetto-campo-2026 1.1.0** (MICRO-DM3, E.D. 15 December 2026) adds the
+second form, `from_field`: the bag's number is written once (CONTENITORE) and
+every count of CONTEGGI carries it as `data.container`, beside its
+`find_class` and `find_part` — the shape of `s3dgraphy.sampling.add_count`,
+whose key is `finds_count@container|class|part`. Two bags of one unit are rows
+a reader tells apart.
 
 ### 2.5 · `anchors` — the acts a box hangs on
 
@@ -1164,7 +1172,11 @@ demos, the unit type is still open (no `node_type` field).
 created) in the steps and `yields_to: <id>` on the other entry; `accepts` is
 `property.accepts`; `row_element` puts `<element>: $item.<element>` in the
 `add_node`'s `data` and `property.row_element.<element>: {scheme, em_json, from}`
-in the entry (a row whose `$item.<element>` is missing writes no such key);
+in the entry (a row whose `$item.<element>` is missing writes no such key); a
+`from_field` element puts `<element>: $values.<id>` there instead, and
+`property.row_element.<element>: {from_field, em_json, from}`, while the entry
+of the box it comes from has no steps and says `into_rows_of: {field, element,
+em_json, declared_on, from}`;
 `find` becomes `resolve.$node.find.any` (or `$item`'s for an
 edge box). The
 compiler instead **refuses** what is inconsistent: an `attaches_to: property:<x>`

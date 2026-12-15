@@ -137,9 +137,26 @@
             "em_ttl": "1.6.40",
             "digest": "sha256:32b96fdc227865dd487768d18736698d9a1f57b04ceb470ded35e3e48135fa7c"
           }
+        },
+        "1.1.0": {
+          "path": "em-sacchetto-campo-2026/1.1.0.json",
+          "digest": "sha256:357f838469c98193e984b63d6b98a9f44638abb17457befaf96aeaefd415e04f",
+          "standard": {
+            "authority": "Extended Matrix",
+            "code": "TMA-CAMPO",
+            "version": "2026",
+            "invented": false
+          },
+          "datamodel": {
+            "nodes": "1.6.76",
+            "connections": "1.6.72",
+            "qualia": "1.6.27",
+            "em_ttl": "1.6.40",
+            "digest": "sha256:32b96fdc227865dd487768d18736698d9a1f57b04ceb470ded35e3e48135fa7c"
+          }
         }
       },
-      "latest": "1.0.0"
+      "latest": "1.1.0"
     },
     "es-ue-demo-2026": {
       "versions": {
