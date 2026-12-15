@@ -235,11 +235,26 @@ def check(book: Dict[str, Any], *, snapshot: Optional[Dict[str, Any]] = None,
             if field.get("correctable") and field["correctable"] not in correctable:
                 problems.append(f"{where}.{fname}: correctable {field['correctable']!r} "
                                 f"is not in the list")
-        if ref_fields is not None and tool.get("status") == "available":
-            missing = [f for f in tool.get("sheet_fields") or [] if f not in ref_fields]
-            if missing:
-                problems.append(f"{where}: the reference sheet {ref_sheet} has no box "
-                                f"{', '.join(missing)}")
+        # ON WHICH SHEET ITS BOXES LIVE. The reference sheet by default — most
+        # tools write into the record of a unit — and `sheet:` when a tool
+        # writes into another one, or into more than one: a tool for a find, or
+        # for the counts of a bag, names boxes that a unit's record does not
+        # have (E.D., 15 Dec 2026). Which sheets those are is said in the
+        # definitions, never here.
+        if sheets is not None and tool.get("status") == "available":
+            declared = tool.get("sheet") or ref_sheet
+            wanted_sheets = [declared] if isinstance(declared, str) else list(declared)
+            allowed: set = set()
+            for sid in wanted_sheets:
+                if sid not in sheets:
+                    problems.append(f"{where}: sheet {sid!r} is not compiled in dist/schede")
+                else:
+                    allowed |= _sheet_fields(sheets[sid][1])
+            if allowed:
+                missing = [f for f in tool.get("sheet_fields") or [] if f not in allowed]
+                if missing:
+                    problems.append(f"{where}: {' and '.join(wanted_sheets)} has no box "
+                                    f"{', '.join(missing)}")
 
     for fam in families.values():
         for tname in (fam.get("tools") or "").split():

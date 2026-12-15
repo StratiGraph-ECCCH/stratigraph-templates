@@ -281,18 +281,17 @@ tools:
   - name: record_find
     family: F05
     intents: [registra_reperto]
-    status: unavailable
-    reason:
-      en: "The datamodel is ready (DM1), the server tool is still to be built. A single find is an SF/RSF with the field sheet em-reperto-campo-2026; a bag is counts on its unit with the field sheet em-sacchetto-campo-2026 (MICRO-DM1, 15 December 2026)."
-      it: "Datamodel pronto (DM1), strumento del server da costruire. Un reperto singolo è un SF/RSF con la scheda di campo em-reperto-campo-2026; un sacchetto sono conteggi sulla sua unità con la scheda di campo em-sacchetto-campo-2026 (MICRO-DM1, 15 dicembre 2026)."
+    status: available
     risk: normal
     summary:
-      en: Not available yet — the datamodel is ready (DM1), the server tool is still to be built.
-      it: Non ancora disponibile — datamodel pronto (DM1), strumento del server da costruire.
-    # the slots the tool will take, from the two field sheets: a single find
-    # (em-reperto-campo-2026) or a bag counted on its unit (em-sacchetto-campo-2026)
+      en: Propose a single find (SF/RSF) of a unit, or the counts of a bag on the unit it documents. A notable piece taken out of a bag is a find that says which bag it came from.
+      it: Propone un reperto singolo (SF/RSF) di un'unità, oppure i conteggi di un sacchetto sull'unità che documenta. Un pezzo notevole uscito da un sacchetto è un reperto che dichiara da quale sacchetto viene.
+    # One tool, two shapes, because that is how the field says it: a find has a
+    # number and a tag, a bag has a container and counts. `kind` chooses, and
+    # the readback has a sentence for each — the one whose slots are empty
+    # collapses (SF/RSF → the first, bag → the second).
     fields:
-      - {name: number, type: text, required: true}
+      - {name: number, type: text, required: false}
       - {name: kind, type: choice, values: [SF, RSF, bag], required: true}
       - {name: unit, type: unit_ref, required: true}
       - {name: area, type: text, required: false}
@@ -307,24 +306,24 @@ tools:
       - {name: find_part, type: term, scheme: em-find-part, required: false}
       - {name: count, type: integer, required: false}
       - {name: observations, type: longtext, required: false}
+    sheet: [em-reperto-campo-2026, em-sacchetto-campo-2026]
     sheet_fields: [numero, natura, unita, dal_sacchetto, oggetto, materiale, misure, stato_conservazione, recupero, osservazioni]
-    checks: []
-    emits: []
-    readback: {en: "", it: ""}
+    checks: [unit_exists, number_is_free_in_area, container_is_said]
+    emits: [add_node, add_edge, update_field]
+    readback:
+      en: '[Find {number} of {unit}[, {object}][, {material}][, {recovery_state}][, out of bag {from_container}].][Bag {container} of {unit}: {counts}.]'
+      it: '[Reperto {number} di {unit}[, {object}][, {material}][, {recovery_state}][, dal sacchetto {from_container}].][Sacchetto {container} di {unit}: {counts}.]'
 
   - name: record_sample
     family: F06
     intents: [registra_campione]
-    status: unavailable
-    reason:
-      en: "The datamodel is ready (DM1), the server tool is still to be built. A sample is a SampleNode (CRMsci S13) tied to its unit by sampled_from, with the field sheet em-campione-2026 (MICRO-DM1, 15 December 2026)."
-      it: "Datamodel pronto (DM1), strumento del server da costruire. Un campione è un SampleNode (CRMsci S13) legato alla sua unità da sampled_from, con la scheda di campo em-campione-2026 (MICRO-DM1, 15 dicembre 2026)."
+    status: available
     risk: normal
     summary:
-      en: Not available yet — the datamodel is ready (DM1), the server tool is still to be built.
-      it: Non ancora disponibile — datamodel pronto (DM1), strumento del server da costruire.
-    # the slots the tool will take, from the field sheet em-campione-2026; a
-    # quantity said «not measured» stays empty and is written in the observations
+      en: Propose a sample (CRMsci S13) taken from a unit, a cut or a find, with what was measured of the taking. A quantity said not measured stays empty and is written in the observations.
+      it: Propone un campione (CRMsci S13) prelevato da un'unità, un taglio o un reperto, con quello che del prelievo è stato misurato. Una quantità detta non misurata resta vuota e si scrive nelle osservazioni.
+    # the slots the tool takes, from the field sheet em-campione-2026; the unit
+    # of a quantity is said beside it, with the units s3dgraphy.sampling admits
     fields:
       - {name: number, type: text, required: true}
       - {name: unit, type: unit_ref, required: true}
@@ -335,16 +334,22 @@ tools:
       - {name: elevation, type: number, required: false}
       - {name: orientation, type: text, required: false}
       - {name: weight, type: number, required: false}
+      - {name: weight_units, type: choice, values: [kg, g, lb], required: false}
       - {name: volume, type: number, required: false}
+      - {name: volume_units, type: choice, values: [m3, cm3, l, ml], required: false}
+      - {name: not_measured, type: choice, values: [weight, volume], required: false}
       - {name: material, type: text, required: false}
       - {name: planned_analysis, type: term, scheme: em-sample-analysis, required: false}
       - {name: sampling_group, type: text, required: false}
       - {name: control_sample, type: choice, values: ["yes", "no"], required: false}
       - {name: observations, type: longtext, required: false}
+    sheet: em-campione-2026
     sheet_fields: [numero, unita, data_prelievo, responsabile_prelievo, posizione, quote, orientamento, quantita, materiale, analisi_prevista, gruppo_campionatura, campione_controllo, osservazioni]
-    checks: []
-    emits: []
-    readback: {en: "", it: ""}
+    checks: [unit_exists, number_is_free_in_area, source_can_be_sampled]
+    emits: [add_node, add_edge]
+    readback:
+      en: 'Sample {number} from {unit}[, {weight}][, {volume}][, for {planned_analysis}][, group {sampling_group}][, {control}][: {observations}].'
+      it: 'Campione {number} da {unit}[, {weight}][, {volume}][, per {planned_analysis}][, gruppo {sampling_group}][, {control}][: {observations}].'
 
   # ── F07 · photos, drawings and 3D (attaching only) ────────────────────────
   - name: attach_file

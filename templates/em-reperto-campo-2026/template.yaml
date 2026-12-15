@@ -16,10 +16,15 @@
 # non l'ICCD. La MATERIA usa il vocabolario dell'ICCD (iccd-ra-materia).
 #
 # 1.0.0 (2026-12-15, MICRO-DM1) = la prima lettura.
+# 1.0.1 (2026-12-15, NIGHT MCP4) = il nome dell'SF è il numero nudo
+# (`pattern: "{numero}"`, era «Reperto {numero}»). Decisione di E.D. delle
+# 17:55: il reperto è uno special find e nel grafo si chiama come ogni SF,
+# col suo numero (F036), come il campione (S041). PATCH: campi, tipi e
+# verdetti uguali, un record 1.0.0 si rilegge uguale.
 
 template:
   id: em-reperto-campo-2026
-  version: "1.0.0"
+  version: "1.0.1"
   standard:
     authority: "Extended Matrix"
     code: "RA-CAMPO"
@@ -38,8 +43,11 @@ template:
   identity:
     human_key:
       fields: [numero]
-      pattern: "Reperto {numero}"
-      # il numero del reperto (F032) è unico nello scavo, come sul cartellino
+      pattern: "{numero}"
+      # il numero del reperto (F032) è unico nello scavo, come sul cartellino, e
+      # nel grafo il nodo si chiama con quel numero nudo: un reperto è uno
+      # special find come gli altri (E.D., 15 dic 2026, ore 17:55), e la stessa
+      # regola vale per il campione (em-campione-2026 1.0.1)
     uid:
       policy: minted_by_creator
       opaque: true
