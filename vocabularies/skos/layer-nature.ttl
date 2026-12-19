@@ -1,0 +1,90 @@
+# Layer nature — modulo SKOS originato in Extended Matrix (em-layer-nature, 0.1.0).
+#
+# PERCHE' ESISTE. Una vista, una regola, un'esportazione deve sapere che una US
+# è pittorica (il pennello delle regole visive), o un deposito, o un supporto,
+# senza leggere il vocabolario di ciascuna comunità. E.D., 19 dic 2026
+# (MICRO-PT81): la natura dello strato è una qualia EM generale, `layer_nature`
+# di s3Dgraphy (em_qualia_types), una lista chiusa; i termini di una comunità
+# (le posizioni STARC degli strati di un'icona) restano nel suo mapping,
+# allineati a questi. MICRO-PT82 (E.D., «concordo»): il settimo termine,
+# support, e questo modulo, con gli stessi IRI della qualia.
+#
+# LA CHIAVE. skos:notation è la chiave che il grafo scrive come valore
+# (natural_deposit); il nome locale dell'IRI ha il trattino (natural-deposit).
+#
+# DA DOVE VENGONO I TERMINI. Ogni concetto porta le sue fonti (dct:source). Le
+# definizioni sono scritte qui. Le etichette it ed en vengono con la qualia; le
+# altre lingue sono le bozze di datamodel_translations (unverified_languages).
+# In minuscolo come negli altri moduli (il tedesco tiene la maiuscola dei
+# nomi); datamodel_translations le porta con la maiuscola, come etichette.
+
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix em:   <https://w3id.org/extendedmatrix/vocab/layer-nature/> .
+
+em: a skos:ConceptScheme ;
+    dct:title "Layer nature"@en ;
+    dct:title "Natura dello strato"@it ;
+    dct:description "The nature of the layer of a stratigraphic unit, whatever the record it comes from. The key of a concept (skos:notation) is the value of a PropertyNode layer_nature of the unit (s3Dgraphy em_qualia_types 1.6.32), data.concept its IRI."@en ;
+    dct:creator "Extended Matrix — StratiGraph WP3, CNR-ISPC" ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionInfo "0.1.0" ;
+    dct:issued "2026-12-19"^^<http://www.w3.org/2001/XMLSchema#date> ;
+    skos:editorialNote "Labels in el, he, es, pl, ro, fr, de are drafts, not yet verified by a person who answers for them."@en ;
+    skos:hasTopConcept em:natural-deposit, em:anthropic-deposit, em:construction, em:coating, em:pictorial, em:protective, em:support .
+
+em:natural-deposit a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:notation "natural_deposit" ;
+    skos:prefLabel "deposito naturale"@it ; skos:prefLabel "natural deposit"@en ; skos:prefLabel "φυσική απόθεση"@el ; skos:prefLabel "מרבד טבעי"@he ; skos:prefLabel "depósito natural"@es ; skos:prefLabel "depozyt naturalny"@pl ; skos:prefLabel "depunere naturală"@ro ; skos:prefLabel "dépôt naturel"@fr ; skos:prefLabel "natürliche Ablagerung"@de ;
+    skos:definition "Uno strato formato da processi naturali (sedimentazione, erosione, colluvio, alluvione, il geologico): gli strati naturali di Harris."@it ;
+    skos:definition "A layer formed by natural processes (sedimentation, erosion, colluvium, alluvium, the geological): Harris's natural strata."@en ;
+    dct:source "E. C. Harris, Principles of Archaeological Stratigraphy, London 1979 (2nd ed. 1989): natural strata" ;
+    dct:source "A. Carandini, Storie dalla terra, Torino 1991: strati naturali" .
+
+em:anthropic-deposit a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:notation "anthropic_deposit" ;
+    skos:prefLabel "deposito antropico"@it ; skos:prefLabel "anthropic deposit"@en ; skos:prefLabel "ανθρωπογενής απόθεση"@el ; skos:prefLabel "מרבד אנתרופוגני"@he ; skos:prefLabel "depósito antrópico"@es ; skos:prefLabel "depozyt antropogeniczny"@pl ; skos:prefLabel "depunere antropică"@ro ; skos:prefLabel "dépôt anthropique"@fr ; skos:prefLabel "anthropogene Ablagerung"@de ;
+    skos:definition "Uno strato accumulato dall'azione umana senza essere costruito: un riempimento, uno scarico, un livellamento, un piano in terra battuta, uno strato di distruzione."@it ;
+    skos:definition "A layer accumulated by human action without being built: a fill, a dump, a levelling, a beaten-earth floor, a destruction layer."@en ;
+    dct:source "E. C. Harris, Principles of Archaeological Stratigraphy, 1989: man-made strata" ;
+    dct:source "A. Carandini, Storie dalla terra, Torino 1991: strati artificiali, accumuli" .
+
+em:construction a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:notation "construction" ;
+    skos:prefLabel "costruzione"@it ; skos:prefLabel "construction"@en ; skos:prefLabel "κατασκευή"@el ; skos:prefLabel "מבנה"@he ; skos:prefLabel "construcción"@es ; skos:prefLabel "konstrukcja"@pl ; skos:prefLabel "construcție"@ro ; skos:prefLabel "construction"@fr ; skos:prefLabel "Konstruktion"@de ;
+    skos:definition "Uno strato costruito: una muratura, una fondazione, un piano pavimentato o legato con malta — gli strati in elevato di Harris, le unità costruttive dell'archeologia dell'architettura."@it ;
+    skos:definition "A built layer: masonry, a foundation, a paved or mortared floor — the upstanding strata of Harris, the constructive units of the archaeology of architecture."@en ;
+    dct:source "E. C. Harris, Principles of Archaeological Stratigraphy, 1989: upstanding strata" ;
+    dct:source "G. P. Brogiolo, Archeologia dell'edilizia storica, Como 1988: unità costruttive" .
+
+em:coating a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:notation "coating" ;
+    skos:prefLabel "rivestimento"@it ; skos:prefLabel "coating"@en ; skos:prefLabel "επένδυση"@el ; skos:prefLabel "ציפוי"@he ; skos:prefLabel "revestimiento"@es ; skos:prefLabel "okładzina"@pl ; skos:prefLabel "îmbrăcăminte"@ro ; skos:prefLabel "revêtement"@fr ; skos:prefLabel "Verkleidung"@de ;
+    skos:definition "Un rivestimento steso su una costruzione che non porta pittura: un intonaco, uno stucco, una malta di allettamento (le unità di rivestimento dell'archeologia dell'architettura)."@it ;
+    skos:definition "A covering laid on a construction that carries no painting: a render, a plaster, a stucco, a bedding mortar (the unità di rivestimento of the archaeology of architecture)."@en ;
+    dct:source "G. P. Brogiolo, Archeologia dell'edilizia storica, Como 1988; R. Parenti, «Le tecniche di documentazione per una lettura stratigrafica dell'elevato», 1988: unità di rivestimento" .
+
+em:pictorial a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:notation "pictorial" ;
+    skos:prefLabel "pittorico"@it ; skos:prefLabel "pictorial"@en ; skos:prefLabel "ζωγραφικό"@el ; skos:prefLabel "ציורי"@he ; skos:prefLabel "pictórico"@es ; skos:prefLabel "malarska"@pl ; skos:prefLabel "pictural"@ro ; skos:prefLabel "pictural"@fr ; skos:prefLabel "Malschicht"@de ;
+    skos:definition "Uno strato di una pittura, dalla preparazione alla superficie: la preparazione (gesso, l'intonaco di una pittura murale), il bolo, la doratura, gli strati di colore, i ritocchi e le integrazioni."@it ;
+    skos:definition "A layer of a painting, from its preparation to its surface: the ground or preparation (gesso, the plaster of a wall painting), the bole, the gilding, the paint layers, the retouches and inpaintings. Drawn with the brush in the corner of the US (visual rules, US:pictorial)."@en ;
+    dct:source "C. Cennini, Il libro dell'arte (c. 1400), chs. 115–140: gesso, bolo e doratura a guazzo su tavola" ;
+    dct:source "J. H. Stoner, R. Rushfield (eds.), Conservation of Easel Paintings, London 2012: ground, paint layers" .
+
+em:protective a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:notation "protective" ;
+    skos:prefLabel "strato protettivo"@it ; skos:prefLabel "protective layer"@en ; skos:prefLabel "προστατευτικό στρώμα"@el ; skos:prefLabel "שכבת הגנה"@he ; skos:prefLabel "capa protectora"@es ; skos:prefLabel "warstwa ochronna"@pl ; skos:prefLabel "strat de protecție"@ro ; skos:prefLabel "couche de protection"@fr ; skos:prefLabel "Schutzschicht"@de ;
+    skos:definition "Uno strato steso per proteggere o consolidare una superficie: una vernice, un consolidante, una pellicola protettiva di un restauro."@it ;
+    skos:definition "A layer laid to protect or consolidate a surface: a varnish, a consolidant, a protective film of a restoration."@en ;
+    dct:source "J. H. Stoner, R. Rushfield (eds.), Conservation of Easel Paintings, London 2012: varnish and protective coatings" .
+
+em:support a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:notation "support" ;
+    skos:prefLabel "supporto"@it ; skos:prefLabel "support"@en ; skos:prefLabel "φορέας"@el ; skos:prefLabel "מצע"@he ; skos:prefLabel "soporte"@es ; skos:prefLabel "podłoże"@pl ; skos:prefLabel "suport"@ro ; skos:prefLabel "support"@fr ; skos:prefLabel "Bildträger"@de ;
+    skos:definition "Il corpo che porta una pittura o un rivestimento e non ne è uno strato: la tavola, la tela, il muro portante di una pittura murale quando la scheda lo tratta come supporto. La pittura comincia sopra, con la sua preparazione (pittorico)."@it ;
+    skos:definition "The body that carries a painting or a coating and is not a layer of it: the wooden panel, the canvas, the bearing wall of a wall painting when the record treats it as the support. The painting begins above it, with its preparation (pictorial)."@en ;
+    dct:source "J. H. Stoner, R. Rushfield (eds.), Conservation of Easel Paintings, London 2012: the support (panel, canvas)" ;
+    dct:source "C. Cennini, Il libro dell'arte (c. 1400): la tavola e la tela incollata sulla tavola" ;
+    dct:source "E. Demetrescu, decisione del 19 dic 2026 (MICRO-PT82): «tavola, tela, muro portante di una pittura»" .

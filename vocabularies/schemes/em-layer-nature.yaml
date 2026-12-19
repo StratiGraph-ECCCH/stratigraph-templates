@@ -1,0 +1,36 @@
+# Modulo ORIGINATO: la NATURA DELLO STRATO di un'unità stratigrafica (E.D.,
+# 19 dic 2026, MICRO-PT81 e MICRO-PT82: «la natura dello strato, una qualia EM
+# generale»; «concordo» sul settimo termine, supporto, e sul modulo SKOS). Il
+# valore che il grafo porta è la CHIAVE del concetto (skos:notation): il valore
+# di una PropertyNode `layer_nature` dell'unità (s3Dgraphy em_qualia_types
+# 1.6.32, `values` e `terms`), data.concept l'IRI del concetto. Le chiavi hanno
+# il trattino basso, i nomi locali degli IRI il trattino (natural_deposit →
+# natural-deposit), come la qualia li dichiara dal 1.6.31.
+scheme:
+  id: em-layer-nature
+  authority: Extended Matrix
+  origin: originated
+  version: "0.1.0"
+  lifecycle: proposed
+  curators: ["@zalmoxes-laran"]
+  labels:
+    it: "Natura dello strato (deposito, costruzione, rivestimento, pittorico, supporto — Extended Matrix)"
+    en: "Layer nature (deposit, construction, coating, pictorial, support — Extended Matrix)"
+  status: resolvable
+  uri: "https://w3id.org/extendedmatrix/vocab/layer-nature/"
+  license: "CC BY 4.0"
+  attribution: "Extended Matrix — vocabolario originato in StratiGraph WP3 (CNR-ISPC), deciso da E. Demetrescu il 19 dic 2026; termini dalla letteratura della stratigrafia (Harris, Carandini), dell'archeologia dell'architettura (Brogiolo, Parenti) e della stratigrafia della pittura (Cennini; Stoner e Rushfield), definizioni scritte qui."
+  resolve:
+    kind: skos_file
+    path: "vocabularies/skos/layer-nature.ttl"
+  # SPEC §3.3: etichette operative subito, corrette dopo la verifica. it ed en
+  # sono state scritte con la qualia (MICRO-PT81); le altre sono le bozze di
+  # datamodel_translations 1.37 (qualia_value_label), nessuno le ha verificate.
+  unverified_languages: [el, he, es, pl, ro, fr, de]
+  note: >
+    Sette concetti: natural-deposit, anthropic-deposit, construction, coating,
+    pictorial, protective (MICRO-PT81) e support (MICRO-PT82: la tavola, la
+    tela, il muro portante di una pittura). Stessi IRI della qualia
+    layer_nature di s3Dgraphy, che ne è la fonte di verità per il linguaggio;
+    questo modulo li pubblica in SKOS perché un client li risolva come gli
+    altri vocabolari EM.
