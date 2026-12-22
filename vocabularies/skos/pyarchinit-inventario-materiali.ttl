@@ -1,0 +1,682 @@
+# pyArchInit — Scheda Inventario Materiali: le liste di base del thesaurus in SKOS.
+# GENERATO da tools/pyarchinit_thesaurus_to_skos.py (pyArchInit 5.21.0-alpha); non modificare a mano:
+# si rigenera dal database di pyArchInit.
+# Termini: pyArchInit, di Enzo Cocca e dei contributori, licenza GPL-2.0-or-later (vedi LICENSING.md).
+# Origin: external. I termini sono come pyArchInit li scrive; nessuna traduzione aggiunta.
+
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix p3_1: <https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.1/> .
+@prefix p3_10: <https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.10/> .
+@prefix p3_2: <https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.2/> .
+@prefix p3_3: <https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.3/> .
+@prefix p3_4: <https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.4/> .
+@prefix p3_5: <https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.5/> .
+@prefix p3_6: <https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.6/> .
+@prefix p3_7: <https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.7/> .
+@prefix p3_8: <https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.8/> .
+@prefix p3_9: <https://w3id.org/extendedmatrix/vocab/pyarchinit/inventario-materiali/3.9/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+p3_1:lap a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.1 «Tipo reperto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p3_1: ;
+    skos:notation "LAP" ;
+    skos:prefLabel "Reperto Lapideo"@it ;
+    skos:topConceptOf p3_1: .
+
+p3_1:med a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.1 «Tipo reperto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p3_1: ;
+    skos:notation "Med" ;
+    skos:prefLabel "Medioadriatica"@it ;
+    skos:topConceptOf p3_1: .
+
+p3_1:rc a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.1 «Tipo reperto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p3_1: ;
+    skos:notation "RC" ;
+    skos:prefLabel "Reperto Ceramico"@it ;
+    skos:topConceptOf p3_1: .
+
+p3_1:rm a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.1 «Tipo reperto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p3_1: ;
+    skos:notation "RM" ;
+    skos:prefLabel "Reperto Metallico"@it ;
+    skos:topConceptOf p3_1: .
+
+p3_1:rve a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.1 «Tipo reperto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p3_1: ;
+    skos:notation "RVE" ;
+    skos:prefLabel "Reperto Vitreo"@it ;
+    skos:topConceptOf p3_1: .
+
+p3_1:sia a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.1 «Tipo reperto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p3_1: ;
+    skos:notation "Sia" ;
+    skos:prefLabel "Sigillata africana"@it ;
+    skos:topConceptOf p3_1: .
+
+p3_10:cm a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.10 «Tecnologie - Unità di misura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Unità di misura — Centimetri"@it ;
+    skos:inScheme p3_10: ;
+    skos:notation "cm" ;
+    skos:prefLabel "Centimetri"@it ;
+    skos:topConceptOf p3_10: .
+
+p3_10:g a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.10 «Tecnologie - Unità di misura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Unità di misura — Grammi"@it ;
+    skos:inScheme p3_10: ;
+    skos:notation "g" ;
+    skos:prefLabel "Grammi"@it ;
+    skos:topConceptOf p3_10: .
+
+p3_10:kg a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.10 «Tecnologie - Unità di misura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Unità di misura — Chilogrammi"@it ;
+    skos:inScheme p3_10: ;
+    skos:notation "kg" ;
+    skos:prefLabel "Chilogrammi"@it ;
+    skos:topConceptOf p3_10: .
+
+p3_10:mm a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.10 «Tecnologie - Unità di misura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Unità di misura — Millimetri"@it ;
+    skos:inScheme p3_10: ;
+    skos:notation "mm" ;
+    skos:prefLabel "Millimetri"@it ;
+    skos:topConceptOf p3_10: .
+
+p3_10:nr a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.10 «Tecnologie - Unità di misura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Unità di misura — Numero"@it ;
+    skos:inScheme p3_10: ;
+    skos:notation "nr" ;
+    skos:prefLabel "Numero"@it ;
+    skos:topConceptOf p3_10: .
+
+p3_10:percentuale a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.10 «Tecnologie - Unità di misura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Unità di misura — Percentuale"@it ;
+    skos:inScheme p3_10: ;
+    skos:notation "%" ;
+    skos:prefLabel "Percentuale"@it ;
+    skos:topConceptOf p3_10: .
+
+p3_2:anf a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.2 «Classe materiale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p3_2: ;
+    skos:notation "ANF" ;
+    skos:prefLabel "Anforacei"@it ;
+    skos:topConceptOf p3_2: .
+
+p3_2:cc a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.2 «Classe materiale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p3_2: ;
+    skos:notation "CC" ;
+    skos:prefLabel "Ceramica comune"@it ;
+    skos:topConceptOf p3_2: .
+
+p3_2:cdf a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.2 «Classe materiale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p3_2: ;
+    skos:notation "CDF" ;
+    skos:prefLabel "Ceramica da fuoco"@it ;
+    skos:topConceptOf p3_2: .
+
+p3_2:cig a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.2 «Classe materiale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p3_2: ;
+    skos:notation "CIG" ;
+    skos:prefLabel "Ceramica ad impasto grezzo"@it ;
+    skos:topConceptOf p3_2: .
+
+p3_2:mar a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.2 «Classe materiale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p3_2: ;
+    skos:notation "MAR" ;
+    skos:prefLabel "Marmo"@it ;
+    skos:topConceptOf p3_2: .
+
+p3_2:ps a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.2 «Classe materiale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p3_2: ;
+    skos:notation "PS" ;
+    skos:prefLabel "Pareti sottili"@it ;
+    skos:topConceptOf p3_2: .
+
+p3_2:tsa a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.2 «Classe materiale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "TSA"@it ;
+    skos:inScheme p3_2: ;
+    skos:notation "TSA" ;
+    skos:prefLabel "Terra Siggillata Africana"@it ;
+    skos:topConceptOf p3_2: .
+
+p3_2:tsi a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.2 «Classe materiale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "TSI"@it ;
+    skos:inScheme p3_2: ;
+    skos:notation "TSI" ;
+    skos:prefLabel "Terra Siggillata Italica"@it ;
+    skos:topConceptOf p3_2: .
+
+p3_2:vet a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.2 «Classe materiale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p3_2: ;
+    skos:notation "VET" ;
+    skos:prefLabel "Vetro"@it ;
+    skos:topConceptOf p3_2: .
+
+p3_2:vn a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.2 «Classe materiale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p3_2: ;
+    skos:notation "VN" ;
+    skos:prefLabel "Vernice Nera"@it ;
+    skos:topConceptOf p3_2: .
+
+p3_3:an a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.3 «Definizione reperto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p3_3: ;
+    skos:notation "AN" ;
+    skos:prefLabel "Anfora"@it ;
+    skos:topConceptOf p3_3: .
+
+p3_3:bic a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.3 «Definizione reperto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p3_3: ;
+    skos:notation "BIC" ;
+    skos:prefLabel "Bicchiere"@it ;
+    skos:topConceptOf p3_3: .
+
+p3_3:br a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.3 «Definizione reperto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p3_3: ;
+    skos:notation "BR" ;
+    skos:prefLabel "Brocca"@it ;
+    skos:topConceptOf p3_3: .
+
+p3_3:co a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.3 «Definizione reperto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p3_3: ;
+    skos:notation "CO" ;
+    skos:prefLabel "Coppa"@it ;
+    skos:topConceptOf p3_3: .
+
+p3_3:ol a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.3 «Definizione reperto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p3_3: ;
+    skos:notation "OL" ;
+    skos:prefLabel "Olla"@it ;
+    skos:topConceptOf p3_3: .
+
+p3_3:pia a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.3 «Definizione reperto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p3_3: ;
+    skos:notation "PIA" ;
+    skos:prefLabel "Piatto"@it ;
+    skos:topConceptOf p3_3: .
+
+p3_4:ans a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.4 «Elemento rinvenuto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Elemento rinvenuto — Ansa"@it ;
+    skos:inScheme p3_4: ;
+    skos:notation "ANS" ;
+    skos:prefLabel "Ansa"@it ;
+    skos:topConceptOf p3_4: .
+
+p3_4:bec a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.4 «Elemento rinvenuto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Elemento rinvenuto — Beccuccio"@it ;
+    skos:inScheme p3_4: ;
+    skos:notation "BEC" ;
+    skos:prefLabel "Beccuccio"@it ;
+    skos:topConceptOf p3_4: .
+
+p3_4:car a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.4 «Elemento rinvenuto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Elemento rinvenuto — Carena"@it ;
+    skos:inScheme p3_4: ;
+    skos:notation "CAR" ;
+    skos:prefLabel "Carena"@it ;
+    skos:topConceptOf p3_4: .
+
+p3_4:col a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.4 «Elemento rinvenuto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Elemento rinvenuto — Collo"@it ;
+    skos:inScheme p3_4: ;
+    skos:notation "COL" ;
+    skos:prefLabel "Collo"@it ;
+    skos:topConceptOf p3_4: .
+
+p3_4:cop a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.4 «Elemento rinvenuto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Elemento rinvenuto — Coperchio"@it ;
+    skos:inScheme p3_4: ;
+    skos:notation "COP" ;
+    skos:prefLabel "Coperchio"@it ;
+    skos:topConceptOf p3_4: .
+
+p3_4:fon a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.4 «Elemento rinvenuto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Elemento rinvenuto — Fondo"@it ;
+    skos:inScheme p3_4: ;
+    skos:notation "FON" ;
+    skos:prefLabel "Fondo"@it ;
+    skos:topConceptOf p3_4: .
+
+p3_4:orl a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.4 «Elemento rinvenuto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Elemento rinvenuto — Orlo"@it ;
+    skos:inScheme p3_4: ;
+    skos:notation "ORL" ;
+    skos:prefLabel "Orlo"@it ;
+    skos:topConceptOf p3_4: .
+
+p3_4:par a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.4 «Elemento rinvenuto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Elemento rinvenuto — Parete"@it ;
+    skos:inScheme p3_4: ;
+    skos:notation "PAR" ;
+    skos:prefLabel "Parete"@it ;
+    skos:topConceptOf p3_4: .
+
+p3_4:pie a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.4 «Elemento rinvenuto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Elemento rinvenuto — Piede"@it ;
+    skos:inScheme p3_4: ;
+    skos:notation "PIE" ;
+    skos:prefLabel "Piede"@it ;
+    skos:topConceptOf p3_4: .
+
+p3_4:pre a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.4 «Elemento rinvenuto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Elemento rinvenuto — Presa"@it ;
+    skos:inScheme p3_4: ;
+    skos:notation "PRE" ;
+    skos:prefLabel "Presa"@it ;
+    skos:topConceptOf p3_4: .
+
+p3_4:pun a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.4 «Elemento rinvenuto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Elemento rinvenuto — Puntale"@it ;
+    skos:inScheme p3_4: ;
+    skos:notation "PUN" ;
+    skos:prefLabel "Puntale"@it ;
+    skos:topConceptOf p3_4: .
+
+p3_4:spa a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.4 «Elemento rinvenuto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Elemento rinvenuto — Spalla"@it ;
+    skos:inScheme p3_4: ;
+    skos:notation "SPA" ;
+    skos:prefLabel "Spalla"@it ;
+    skos:topConceptOf p3_4: .
+
+p3_5:lun a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.5 «Tipo di misura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p3_5: ;
+    skos:notation "LUN" ;
+    skos:prefLabel "Lunghezza"@it ;
+    skos:topConceptOf p3_5: .
+
+p3_6:mm a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.6 «Misurazioni - Unità di misura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "millimetri"@it ;
+    skos:inScheme p3_6: ;
+    skos:notation "MM" ;
+    skos:prefLabel "mm"@it ;
+    skos:topConceptOf p3_6: .
+
+p3_7:dip a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.7 «Tipo tecnologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di tecnologia — Dipintura"@it ;
+    skos:inScheme p3_7: ;
+    skos:notation "DIP" ;
+    skos:prefLabel "Dipintura"@it ;
+    skos:topConceptOf p3_7: .
+
+p3_7:gra a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.7 «Tipo tecnologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di tecnologia — Graffito"@it ;
+    skos:inScheme p3_7: ;
+    skos:notation "GRA" ;
+    skos:prefLabel "Graffito"@it ;
+    skos:topConceptOf p3_7: .
+
+p3_7:imp a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.7 «Tipo tecnologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di tecnologia — Impressione"@it ;
+    skos:inScheme p3_7: ;
+    skos:notation "IMP" ;
+    skos:prefLabel "Impressione"@it ;
+    skos:topConceptOf p3_7: .
+
+p3_7:ing a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.7 «Tipo tecnologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di tecnologia — Ingobbio"@it ;
+    skos:inScheme p3_7: ;
+    skos:notation "ING" ;
+    skos:prefLabel "Ingobbio"@it ;
+    skos:topConceptOf p3_7: .
+
+p3_7:inv a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.7 «Tipo tecnologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di tecnologia — Invetriatura"@it ;
+    skos:inScheme p3_7: ;
+    skos:notation "INV" ;
+    skos:prefLabel "Invetriatura"@it ;
+    skos:topConceptOf p3_7: .
+
+p3_7:lis a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.7 «Tipo tecnologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di tecnologia — Lisciatura"@it ;
+    skos:inScheme p3_7: ;
+    skos:notation "LIS" ;
+    skos:prefLabel "Lisciatura"@it ;
+    skos:topConceptOf p3_7: .
+
+p3_7:sig a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.7 «Tipo tecnologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di tecnologia — Sigillata"@it ;
+    skos:inScheme p3_7: ;
+    skos:notation "SIG" ;
+    skos:prefLabel "Sigillata"@it ;
+    skos:topConceptOf p3_7: .
+
+p3_7:sma a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.7 «Tipo tecnologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di tecnologia — Smalto"@it ;
+    skos:inScheme p3_7: ;
+    skos:notation "SMA" ;
+    skos:prefLabel "Smalto"@it ;
+    skos:topConceptOf p3_7: .
+
+p3_7:ste a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.7 «Tipo tecnologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di tecnologia — Steccatura"@it ;
+    skos:inScheme p3_7: ;
+    skos:notation "STE" ;
+    skos:prefLabel "Steccatura"@it ;
+    skos:topConceptOf p3_7: .
+
+p3_7:str a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.7 «Tipo tecnologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di tecnologia — Stralucido"@it ;
+    skos:inScheme p3_7: ;
+    skos:notation "STR" ;
+    skos:prefLabel "Stralucido"@it ;
+    skos:topConceptOf p3_7: .
+
+p3_7:ver-vernice-nera a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.7 «Tipo tecnologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di tecnologia — Vernice nera"@it ;
+    skos:inScheme p3_7: ;
+    skos:notation "VER" ;
+    skos:prefLabel "Vernice nera"@it ;
+    skos:topConceptOf p3_7: .
+
+p3_7:ver-vernice-rossa a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.7 «Tipo tecnologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di tecnologia — Vernice rossa"@it ;
+    skos:inScheme p3_7: ;
+    skos:notation "VER" ;
+    skos:prefLabel "Vernice rossa"@it ;
+    skos:topConceptOf p3_7: .
+
+p3_8:ans a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.8 «Posizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Posizione della tecnologia — Ansa"@it ;
+    skos:inScheme p3_8: ;
+    skos:notation "ANS" ;
+    skos:prefLabel "Ansa"@it ;
+    skos:topConceptOf p3_8: .
+
+p3_8:fon a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.8 «Posizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Posizione della tecnologia — Fondo"@it ;
+    skos:inScheme p3_8: ;
+    skos:notation "FON" ;
+    skos:prefLabel "Fondo"@it ;
+    skos:topConceptOf p3_8: .
+
+p3_8:non a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.8 «Posizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Posizione della tecnologia — Non determinabile"@it ;
+    skos:inScheme p3_8: ;
+    skos:notation "NON" ;
+    skos:prefLabel "Non determinabile"@it ;
+    skos:topConceptOf p3_8: .
+
+p3_8:orl a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.8 «Posizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Posizione della tecnologia — Orlo"@it ;
+    skos:inScheme p3_8: ;
+    skos:notation "ORL" ;
+    skos:prefLabel "Orlo"@it ;
+    skos:topConceptOf p3_8: .
+
+p3_8:par-parete-esterna a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.8 «Posizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Posizione della tecnologia — Parete esterna"@it ;
+    skos:inScheme p3_8: ;
+    skos:notation "PAR" ;
+    skos:prefLabel "Parete esterna"@it ;
+    skos:topConceptOf p3_8: .
+
+p3_8:par-parete-interna a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.8 «Posizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Posizione della tecnologia — Parete interna"@it ;
+    skos:inScheme p3_8: ;
+    skos:notation "PAR" ;
+    skos:prefLabel "Parete interna"@it ;
+    skos:topConceptOf p3_8: .
+
+p3_8:su a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.8 «Posizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Posizione della tecnologia — Su tutta la superficie"@it ;
+    skos:inScheme p3_8: ;
+    skos:notation "SU" ;
+    skos:prefLabel "Su tutta la superficie"@it ;
+    skos:topConceptOf p3_8: .
+
+p3_8:sup-superficie-esterna a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.8 «Posizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Posizione della tecnologia — Superficie esterna"@it ;
+    skos:inScheme p3_8: ;
+    skos:notation "SUP" ;
+    skos:prefLabel "Superficie esterna"@it ;
+    skos:topConceptOf p3_8: .
+
+p3_8:sup-superficie-interna a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.8 «Posizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Posizione della tecnologia — Superficie interna"@it ;
+    skos:inScheme p3_8: ;
+    skos:notation "SUP" ;
+    skos:prefLabel "Superficie interna"@it ;
+    skos:topConceptOf p3_8: .
+
+p3_9:num-numero-di-esemplari a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.9 «Tipo quantità», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di quantità — Numero di esemplari"@it ;
+    skos:inScheme p3_9: ;
+    skos:notation "NUM" ;
+    skos:prefLabel "Numero di esemplari"@it ;
+    skos:topConceptOf p3_9: .
+
+p3_9:num-numero-di-frammenti a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.9 «Tipo quantità», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di quantità — Numero di frammenti"@it ;
+    skos:inScheme p3_9: ;
+    skos:notation "NUM" ;
+    skos:prefLabel "Numero di frammenti"@it ;
+    skos:topConceptOf p3_9: .
+
+p3_9:num-numero-minimo-di-individui a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.9 «Tipo quantità», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di quantità — Numero minimo di individui"@it ;
+    skos:inScheme p3_9: ;
+    skos:notation "NUM" ;
+    skos:prefLabel "Numero minimo di individui"@it ;
+    skos:topConceptOf p3_9: .
+
+p3_9:per a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.9 «Tipo quantità», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di quantità — Percentuale di superficie"@it ;
+    skos:inScheme p3_9: ;
+    skos:notation "PER" ;
+    skos:prefLabel "Percentuale di superficie"@it ;
+    skos:topConceptOf p3_9: .
+
+p3_9:pes a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.9 «Tipo quantità», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di quantità — Peso"@it ;
+    skos:inScheme p3_9: ;
+    skos:notation "PES" ;
+    skos:prefLabel "Peso"@it ;
+    skos:topConceptOf p3_9: .
+
+p3_5: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.5 «Tipo di misura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p3_5:lun ;
+    skos:prefLabel "pyArchInit — Scheda Inventario Materiali, 3.5 Tipo di misura"@it .
+
+p3_6: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.6 «Misurazioni - Unità di misura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p3_6:mm ;
+    skos:prefLabel "pyArchInit — Scheda Inventario Materiali, 3.6 Misurazioni - Unità di misura"@it .
+
+p3_9: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.9 «Tipo quantità», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p3_9:num-numero-di-esemplari,
+        p3_9:num-numero-di-frammenti,
+        p3_9:num-numero-minimo-di-individui,
+        p3_9:per,
+        p3_9:pes ;
+    skos:prefLabel "pyArchInit — Scheda Inventario Materiali, 3.9 Tipo quantità"@it .
+
+p3_1: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.1 «Tipo reperto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p3_1:lap,
+        p3_1:med,
+        p3_1:rc,
+        p3_1:rm,
+        p3_1:rve,
+        p3_1:sia ;
+    skos:prefLabel "pyArchInit — Scheda Inventario Materiali, 3.1 Tipo reperto"@it ;
+    skos:scopeNote "Tipologia di reperto"@it .
+
+p3_10: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.10 «Tecnologie - Unità di misura», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p3_10:cm,
+        p3_10:g,
+        p3_10:kg,
+        p3_10:mm,
+        p3_10:nr,
+        p3_10:percentuale ;
+    skos:prefLabel "pyArchInit — Scheda Inventario Materiali, 3.10 Tecnologie - Unità di misura"@it .
+
+p3_3: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.3 «Definizione reperto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p3_3:an,
+        p3_3:bic,
+        p3_3:br,
+        p3_3:co,
+        p3_3:ol,
+        p3_3:pia ;
+    skos:prefLabel "pyArchInit — Scheda Inventario Materiali, 3.3 Definizione reperto"@it .
+
+p3_8: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.8 «Posizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p3_8:ans,
+        p3_8:fon,
+        p3_8:non,
+        p3_8:orl,
+        p3_8:par-parete-esterna,
+        p3_8:par-parete-interna,
+        p3_8:su,
+        p3_8:sup-superficie-esterna,
+        p3_8:sup-superficie-interna ;
+    skos:prefLabel "pyArchInit — Scheda Inventario Materiali, 3.8 Posizione"@it .
+
+p3_2: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.2 «Classe materiale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p3_2:anf,
+        p3_2:cc,
+        p3_2:cdf,
+        p3_2:cig,
+        p3_2:mar,
+        p3_2:ps,
+        p3_2:tsa,
+        p3_2:tsi,
+        p3_2:vet,
+        p3_2:vn ;
+    skos:prefLabel "pyArchInit — Scheda Inventario Materiali, 3.2 Classe materiale"@it .
+
+p3_4: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.4 «Elemento rinvenuto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p3_4:ans,
+        p3_4:bec,
+        p3_4:car,
+        p3_4:col,
+        p3_4:cop,
+        p3_4:fon,
+        p3_4:orl,
+        p3_4:par,
+        p3_4:pie,
+        p3_4:pre,
+        p3_4:pun,
+        p3_4:spa ;
+    skos:prefLabel "pyArchInit — Scheda Inventario Materiali, 3.4 Elemento rinvenuto"@it .
+
+p3_7: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_materiali_table 3.7 «Tipo tecnologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p3_7:dip,
+        p3_7:gra,
+        p3_7:imp,
+        p3_7:ing,
+        p3_7:inv,
+        p3_7:lis,
+        p3_7:sig,
+        p3_7:sma,
+        p3_7:ste,
+        p3_7:str,
+        p3_7:ver-vernice-nera,
+        p3_7:ver-vernice-rossa ;
+    skos:prefLabel "pyArchInit — Scheda Inventario Materiali, 3.7 Tipo tecnologia"@it .
+

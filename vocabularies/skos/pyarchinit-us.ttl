@@ -1,0 +1,1821 @@
+# pyArchInit — Scheda US/USM: le liste di base del thesaurus in SKOS.
+# GENERATO da tools/pyarchinit_thesaurus_to_skos.py (pyArchInit 5.21.0-alpha); non modificare a mano:
+# si rigenera dal database di pyArchInit.
+# Termini: pyArchInit, di Enzo Cocca e dei contributori, licenza GPL-2.0-or-later (vedi LICENSING.md).
+# Origin: external. I termini sono come pyArchInit li scrive; nessuna traduzione aggiunta.
+
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix p201_201: <https://w3id.org/extendedmatrix/vocab/pyarchinit/us/201.201/> .
+@prefix p202_202: <https://w3id.org/extendedmatrix/vocab/pyarchinit/us/202.202/> .
+@prefix p2_10: <https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.10/> .
+@prefix p2_11: <https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.11/> .
+@prefix p2_12: <https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.12/> .
+@prefix p2_13: <https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.13/> .
+@prefix p2_14: <https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.14/> .
+@prefix p2_15: <https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.15/> .
+@prefix p2_19: <https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.19/> .
+@prefix p2_3: <https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.3/> .
+@prefix p2_4: <https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.4/> .
+@prefix p2_6: <https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.6/> .
+@prefix p2_7: <https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.7/> .
+@prefix p2_8: <https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.8/> .
+@prefix p2_9: <https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.9/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+p2_10:acc a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.10 «Modo formazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_10: ;
+    skos:notation "ACC" ;
+    skos:prefLabel "Accumulo"@it ;
+    skos:topConceptOf p2_10: .
+
+p2_10:asp a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.10 «Modo formazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_10: ;
+    skos:notation "ASP" ;
+    skos:prefLabel "Asportazione"@it ;
+    skos:topConceptOf p2_10: .
+
+p2_10:mes a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.10 «Modo formazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_10: ;
+    skos:notation "MES" ;
+    skos:prefLabel "Messa in opera"@it ;
+    skos:topConceptOf p2_10: .
+
+p2_11:com a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.11 «Consistenza», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_11: ;
+    skos:notation "COM" ;
+    skos:prefLabel "Compatta"@it ;
+    skos:topConceptOf p2_11: .
+
+p2_11:fri a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.11 «Consistenza», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_11: ;
+    skos:notation "FRI" ;
+    skos:prefLabel "Friabile"@it ;
+    skos:topConceptOf p2_11: .
+
+p2_11:pla a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.11 «Consistenza», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_11: ;
+    skos:notation "Pla" ;
+    skos:prefLabel "Plastica"@it ;
+    skos:topConceptOf p2_11: .
+
+p2_11:sab a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.11 «Consistenza», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_11: ;
+    skos:notation "sab" ;
+    skos:prefLabel "Sabbiosa"@it ;
+    skos:topConceptOf p2_11: .
+
+p2_11:sci a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.11 «Consistenza», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_11: ;
+    skos:notation "Sci" ;
+    skos:prefLabel "Sciolta"@it ;
+    skos:topConceptOf p2_11: .
+
+p2_12:buo a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.12 «Stato di conservazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_12: ;
+    skos:notation "Buo" ;
+    skos:prefLabel "Buono"@it ;
+    skos:topConceptOf p2_12: .
+
+p2_12:cb a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.12 «Stato di conservazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_12: ;
+    skos:notation "CB" ;
+    skos:prefLabel "Buono"@it ;
+    skos:topConceptOf p2_12: .
+
+p2_12:co a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.12 «Stato di conservazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_12: ;
+    skos:notation "CO" ;
+    skos:prefLabel "Ottimo"@it ;
+    skos:topConceptOf p2_12: .
+
+p2_12:cp a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.12 «Stato di conservazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_12: ;
+    skos:notation "CP" ;
+    skos:prefLabel "Pessimo"@it ;
+    skos:topConceptOf p2_12: .
+
+p2_12:cs a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.12 «Stato di conservazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_12: ;
+    skos:notation "CS" ;
+    skos:prefLabel "Scarso"@it ;
+    skos:topConceptOf p2_12: .
+
+p2_12:dis a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.12 «Stato di conservazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Descrizione dello stato di conservazione di un'US."@it ;
+    skos:inScheme p2_12: ;
+    skos:notation "Dis" ;
+    skos:prefLabel "Discreto"@it ;
+    skos:topConceptOf p2_12: .
+
+p2_12:ins a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.12 «Stato di conservazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_12: ;
+    skos:notation "Ins" ;
+    skos:prefLabel "Insufficiente"@it ;
+    skos:topConceptOf p2_12: .
+
+p2_12:ott a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.12 «Stato di conservazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_12: ;
+    skos:notation "Ott" ;
+    skos:prefLabel "Ottimo"@it ;
+    skos:topConceptOf p2_12: .
+
+p2_12:sca a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.12 «Stato di conservazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_12: ;
+    skos:notation "Sca" ;
+    skos:prefLabel "Scarso"@it ;
+    skos:topConceptOf p2_12: .
+
+p2_13:cca a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.13 «Campioni», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_13: ;
+    skos:notation "Cca" ;
+    skos:prefLabel "Carbone"@it ;
+    skos:topConceptOf p2_13: .
+
+p2_13:cce a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.13 «Campioni», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_13: ;
+    skos:notation "Cce" ;
+    skos:prefLabel "Cenere"@it ;
+    skos:topConceptOf p2_13: .
+
+p2_13:cla a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.13 «Campioni», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_13: ;
+    skos:notation "Cla" ;
+    skos:prefLabel "Laterizio"@it ;
+    skos:topConceptOf p2_13: .
+
+p2_13:cle a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.13 «Campioni», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_13: ;
+    skos:notation "Cle" ;
+    skos:prefLabel "Legno"@it ;
+    skos:topConceptOf p2_13: .
+
+p2_13:cma-malacofauna a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.13 «Campioni», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_13: ;
+    skos:notation "CMa" ;
+    skos:prefLabel "Malacofauna"@it ;
+    skos:topConceptOf p2_13: .
+
+p2_13:cma-malta a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.13 «Campioni», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_13: ;
+    skos:notation "Cma" ;
+    skos:prefLabel "Malta"@it ;
+    skos:topConceptOf p2_13: .
+
+p2_13:cme a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.13 «Campioni», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_13: ;
+    skos:notation "Cme" ;
+    skos:prefLabel "Metallo"@it ;
+    skos:topConceptOf p2_13: .
+
+p2_13:cos a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.13 «Campioni», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_13: ;
+    skos:notation "Cos" ;
+    skos:prefLabel "Osso"@it ;
+    skos:topConceptOf p2_13: .
+
+p2_13:cpi a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.13 «Campioni», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_13: ;
+    skos:notation "Cpi" ;
+    skos:prefLabel "Pietra"@it ;
+    skos:topConceptOf p2_13: .
+
+p2_13:cse a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.13 «Campioni», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_13: ;
+    skos:notation "Cse" ;
+    skos:prefLabel "Semi"@it ;
+    skos:topConceptOf p2_13: .
+
+p2_13:cte a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.13 «Campioni», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_13: ;
+    skos:notation "Cte" ;
+    skos:prefLabel "Terreno"@it ;
+    skos:topConceptOf p2_13: .
+
+p2_13:cve a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.13 «Campioni», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_13: ;
+    skos:notation "Cve" ;
+    skos:prefLabel "Vetro"@it ;
+    skos:topConceptOf p2_13: .
+
+p2_13:sco a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.13 «Campioni», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipologia di campione raccolto."@it ;
+    skos:inScheme p2_13: ;
+    skos:notation "Sco" ;
+    skos:prefLabel "Scorie"@it ;
+    skos:topConceptOf p2_13: .
+
+p2_14:car-carboni a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.14 «Componenti organici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_14: ;
+    skos:notation "Car" ;
+    skos:prefLabel "Carboni"@it ;
+    skos:topConceptOf p2_14: .
+
+p2_14:car-grumi-di-carbone a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.14 «Componenti organici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_14: ;
+    skos:notation "CAR" ;
+    skos:prefLabel "Grumi di carbone"@it ;
+    skos:topConceptOf p2_14: .
+
+p2_14:cen a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.14 «Componenti organici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_14: ;
+    skos:notation "Cen" ;
+    skos:prefLabel "Cenere"@it ;
+    skos:topConceptOf p2_14: .
+
+p2_14:con a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.14 «Componenti organici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_14: ;
+    skos:notation "Con" ;
+    skos:prefLabel "Conchiglie"@it ;
+    skos:topConceptOf p2_14: .
+
+p2_14:leg-frammenti-di-legno a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.14 «Componenti organici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_14: ;
+    skos:notation "LEG" ;
+    skos:prefLabel "Frammenti di legno"@it ;
+    skos:topConceptOf p2_14: .
+
+p2_14:leg-legno a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.14 «Componenti organici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_14: ;
+    skos:notation "Leg" ;
+    skos:prefLabel "Legno"@it ;
+    skos:topConceptOf p2_14: .
+
+p2_14:mal a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.14 «Componenti organici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_14: ;
+    skos:notation "Mal" ;
+    skos:prefLabel "Malacofauna"@it ;
+    skos:topConceptOf p2_14: .
+
+p2_14:man a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.14 «Componenti organici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_14: ;
+    skos:notation "MAN" ;
+    skos:prefLabel "Grumi di manganese"@it ;
+    skos:topConceptOf p2_14: .
+
+p2_14:osa a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.14 «Componenti organici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipologia di incluso presente all'interno della matrice della US."@it ;
+    skos:inScheme p2_14: ;
+    skos:notation "Osa" ;
+    skos:prefLabel "Ossa animali"@it ;
+    skos:topConceptOf p2_14: .
+
+p2_14:osg a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.14 «Componenti organici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_14: ;
+    skos:notation "Osg" ;
+    skos:prefLabel "Ossa (generiche)"@it ;
+    skos:topConceptOf p2_14: .
+
+p2_14:oss a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.14 «Componenti organici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_14: ;
+    skos:notation "OSS" ;
+    skos:prefLabel "Frammenti scheletrici"@it ;
+    skos:topConceptOf p2_14: .
+
+p2_14:osu a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.14 «Componenti organici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipologia di incluso presente all'interno della matrice dell'US."@it ;
+    skos:inScheme p2_14: ;
+    skos:notation "Osu" ;
+    skos:prefLabel "Ossa umane"@it ;
+    skos:topConceptOf p2_14: .
+
+p2_14:sem a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.14 «Componenti organici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_14: ;
+    skos:notation "SEM" ;
+    skos:prefLabel "Semi"@it ;
+    skos:topConceptOf p2_14: .
+
+p2_14:veg a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.14 «Componenti organici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipologia di componente organico di un'US."@it ;
+    skos:inScheme p2_14: ;
+    skos:notation "Veg" ;
+    skos:prefLabel "Elementi vegetali"@it ;
+    skos:topConceptOf p2_14: .
+
+p2_15:anf a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_15: ;
+    skos:notation "Anf" ;
+    skos:prefLabel "Anfore"@it ;
+    skos:topConceptOf p2_15: .
+
+p2_15:arg a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_15: ;
+    skos:notation "Arg" ;
+    skos:prefLabel "Argilla"@it ;
+    skos:topConceptOf p2_15: .
+
+p2_15:asf a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_15: ;
+    skos:notation "Asf" ;
+    skos:prefLabel "Asfalto"@it ;
+    skos:topConceptOf p2_15: .
+
+p2_15:bas a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_15: ;
+    skos:notation "Bas" ;
+    skos:prefLabel "Basolo"@it ;
+    skos:topConceptOf p2_15: .
+
+p2_15:bc a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_15: ;
+    skos:notation "BC" ;
+    skos:prefLabel "Bozze di calcare"@it ;
+    skos:topConceptOf p2_15: .
+
+p2_15:cal a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_15: ;
+    skos:notation "Cal" ;
+    skos:prefLabel "Calce"@it ;
+    skos:topConceptOf p2_15: .
+
+p2_15:cem a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipologia di componente artificiale."@it ;
+    skos:inScheme p2_15: ;
+    skos:notation "Cem" ;
+    skos:prefLabel "Cemento"@it ;
+    skos:topConceptOf p2_15: .
+
+p2_15:cer-ceramica a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_15: ;
+    skos:notation "Cer" ;
+    skos:prefLabel "Ceramica"@it ;
+    skos:topConceptOf p2_15: .
+
+p2_15:cer-frammenti-ceramici a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_15: ;
+    skos:notation "Cer" ;
+    skos:prefLabel "Frammenti ceramici"@it ;
+    skos:topConceptOf p2_15: .
+
+p2_15:cio a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_15: ;
+    skos:notation "Cio" ;
+    skos:prefLabel "Ciottoli"@it ;
+    skos:topConceptOf p2_15: .
+
+p2_15:con a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Incluso contenuto all'interno di una US."@it ;
+    skos:inScheme p2_15: ;
+    skos:notation "Con" ;
+    skos:prefLabel "Concrezioni calcaree"@it ;
+    skos:topConceptOf p2_15: .
+
+p2_15:cop a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_15: ;
+    skos:notation "Cop" ;
+    skos:prefLabel "Coppi"@it ;
+    skos:topConceptOf p2_15: .
+
+p2_15:dol a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_15: ;
+    skos:notation "Dol" ;
+    skos:prefLabel "Dolio"@it ;
+    skos:topConceptOf p2_15: .
+
+p2_15:ghf a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Incluso di una US (non è artificiale ma altrimenti non rientrerebbe nel menù a tendina degli inclusi del legante)."@it ;
+    skos:inScheme p2_15: ;
+    skos:notation "Ghf" ;
+    skos:prefLabel "Ghiaino fine"@it ;
+    skos:topConceptOf p2_15: .
+
+p2_15:ghi a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_15: ;
+    skos:notation "GHI" ;
+    skos:prefLabel "Ghiaia"@it ;
+    skos:topConceptOf p2_15: .
+
+p2_15:ind a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_15: ;
+    skos:notation "Ind" ;
+    skos:prefLabel "Intonaco dipinto"@it ;
+    skos:topConceptOf p2_15: .
+
+p2_15:int-frammenti-di-intonaco a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_15: ;
+    skos:notation "INT" ;
+    skos:prefLabel "Frammenti di intonaco"@it ;
+    skos:topConceptOf p2_15: .
+
+p2_15:int-intonaco a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_15: ;
+    skos:notation "Int" ;
+    skos:prefLabel "Intonaco"@it ;
+    skos:topConceptOf p2_15: .
+
+p2_15:lat-frammenti-laterizi a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_15: ;
+    skos:notation "Lat" ;
+    skos:prefLabel "Frammenti laterizi"@it ;
+    skos:topConceptOf p2_15: .
+
+p2_15:lat-laterizi a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_15: ;
+    skos:notation "Lat" ;
+    skos:prefLabel "Laterizi"@it ;
+    skos:topConceptOf p2_15: .
+
+p2_15:lim a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_15: ;
+    skos:notation "Lim" ;
+    skos:prefLabel "Limo"@it ;
+    skos:topConceptOf p2_15: .
+
+p2_15:ma a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_15: ;
+    skos:notation "Ma" ;
+    skos:prefLabel "Malta"@it ;
+    skos:topConceptOf p2_15: .
+
+p2_15:mal-grumi-di-malta a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_15: ;
+    skos:notation "mal" ;
+    skos:prefLabel "Grumi di malta"@it ;
+    skos:topConceptOf p2_15: .
+
+p2_15:mal-malta a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_15: ;
+    skos:notation "Mal" ;
+    skos:prefLabel "Malta"@it ;
+    skos:topConceptOf p2_15: .
+
+p2_15:met a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_15: ;
+    skos:notation "Met" ;
+    skos:prefLabel "Metallo"@it ;
+    skos:topConceptOf p2_15: .
+
+p2_15:mon a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_15: ;
+    skos:notation "Mon" ;
+    skos:prefLabel "Monete"@it ;
+    skos:topConceptOf p2_15: .
+
+p2_15:pie a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_15: ;
+    skos:notation "Pie" ;
+    skos:prefLabel "Pietre"@it ;
+    skos:topConceptOf p2_15: .
+
+p2_15:pol a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_15: ;
+    skos:notation "Pol" ;
+    skos:prefLabel "Pietra ollare"@it ;
+    skos:topConceptOf p2_15: .
+
+p2_15:rif a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_15: ;
+    skos:notation "Rif" ;
+    skos:prefLabel "Rifiuti contemporanei"@it ;
+    skos:topConceptOf p2_15: .
+
+p2_15:sab a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipologia di incluso presente all'interno della matrice dell'US."@it ;
+    skos:inScheme p2_15: ;
+    skos:notation "SAB" ;
+    skos:prefLabel "Sabbia"@it ;
+    skos:topConceptOf p2_15: .
+
+p2_15:sco a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipologia di incluso artificiale."@it ;
+    skos:inScheme p2_15: ;
+    skos:notation "SCO" ;
+    skos:prefLabel "Scorie"@it ;
+    skos:topConceptOf p2_15: .
+
+p2_15:teg a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipologia di incluso artificiale all'interno di un'US."@it ;
+    skos:inScheme p2_15: ;
+    skos:notation "Teg" ;
+    skos:prefLabel "Tegole"@it ;
+    skos:topConceptOf p2_15: .
+
+p2_15:tes a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_15: ;
+    skos:notation "Tes" ;
+    skos:prefLabel "Tessere di mosaico"@it ;
+    skos:topConceptOf p2_15: .
+
+p2_15:vet a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipologia di incluso artificiale presente all'interno di un'US."@it ;
+    skos:inScheme p2_15: ;
+    skos:notation "Vet" ;
+    skos:prefLabel "Vetro"@it ;
+    skos:topConceptOf p2_15: .
+
+p2_19:fot a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.19 «Tipo documentazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_19: ;
+    skos:notation "Fot" ;
+    skos:prefLabel "Fotografia"@it ;
+    skos:topConceptOf p2_19: .
+
+p2_19:pia a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.19 «Tipo documentazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_19: ;
+    skos:notation "PIA" ;
+    skos:prefLabel "Pianta"@it ;
+    skos:topConceptOf p2_19: .
+
+p2_19:pro a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.19 «Tipo documentazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_19: ;
+    skos:notation "PRO" ;
+    skos:prefLabel "Prospetto"@it ;
+    skos:topConceptOf p2_19: .
+
+p2_19:sez a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.19 «Tipo documentazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_19: ;
+    skos:notation "SEZ" ;
+    skos:prefLabel "Sezione"@it ;
+    skos:topConceptOf p2_19: .
+
+p2_3:acf-riempimento-argilloso-di-colore-scuro-con-carboni-frammenti-ceramici-e-frammenti-laterizi a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "ACF" ;
+    skos:prefLabel "Riempimento argilloso di colore scuro con carboni, frammenti ceramici e frammenti laterizi"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:acf-strato-argilloso-di-colore-scuro-con-carboni-frammenti-ceramici-e-frammenti-laterizi a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "acf" ;
+    skos:prefLabel "Strato argilloso di colore scuro con carboni, frammenti ceramici e frammenti laterizi"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:ass a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Ass" ;
+    skos:prefLabel "Assito di legno"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:blo a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Blo" ;
+    skos:prefLabel "Blocco di malta"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:cav a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Cav" ;
+    skos:prefLabel "Cavi"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:cco a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Cco" ;
+    skos:prefLabel "Strato di cenere, carbone e ossa umane combuste"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:ce a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Strato di cenere vulcanica"@it ;
+    skos:inScheme p2_3: ;
+    skos:notation "CE" ;
+    skos:prefLabel "Cenere vulcanica"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:clc a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Clc" ;
+    skos:prefLabel "Strato di ciottoli, laterizi e ceramica"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:clp a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Clp" ;
+    skos:prefLabel "Strato di ciottoli, laterizi e pietrisco"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:con a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Con" ;
+    skos:prefLabel "Conglomerato cementizio"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:cou a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Cou" ;
+    skos:prefLabel "Strato di carbone e ossa umane combuste"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:crv a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Crv" ;
+    skos:prefLabel "Strato di carbone e reperti vegetali"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:dal a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "DAL" ;
+    skos:prefLabel "Deposito argillo-limoso"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:de a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "DE" ;
+    skos:prefLabel "Deposito"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:dla a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "DLA" ;
+    skos:prefLabel "Deposito limo-argilloso"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:elc a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Elc" ;
+    skos:prefLabel "Elemento in cemento"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:mat a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Mat" ;
+    skos:prefLabel "Materiali eterogenei"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:rcc a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Rcc" ;
+    skos:prefLabel "Riempimento di carboni e cenere"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:rcs a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Rcs" ;
+    skos:prefLabel "Riempimento di ceramica sbriciolata"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:reb a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Reb" ;
+    skos:prefLabel "Reperto in bronzo"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:rec a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Rec" ;
+    skos:prefLabel "Reperto ceramico"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:rel a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Rel" ;
+    skos:prefLabel "Reperto litico"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:reo-reperto-in-osso a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "reo" ;
+    skos:prefLabel "Reperto in osso"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:reo-reperto-osteologico a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Reo" ;
+    skos:prefLabel "Reperto osteologico"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:rep a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Rep" ;
+    skos:prefLabel "Reperto generico"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:reu a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Reu" ;
+    skos:prefLabel "Reperto osteologico umano"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:ri a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "RI" ;
+    skos:prefLabel "Riempimento"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:ria a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "RIA" ;
+    skos:prefLabel "Riempimento di argilla"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:rie a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Rie" ;
+    skos:prefLabel "Riempimento"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:sa a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "SA" ;
+    skos:prefLabel "Strato di argilla"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:sac a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Sac" ;
+    skos:prefLabel "Strato di argilla concotta"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:sc a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "SC" ;
+    skos:prefLabel "Strato di ciottoli"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:scc a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "SCC" ;
+    skos:prefLabel "Strato di carbone e cenere"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:scl a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "SCL" ;
+    skos:prefLabel "Strato di ciottoli e laterizi"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:scu a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Scu" ;
+    skos:prefLabel "Strato di cenere e ossa umane combuste"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:sfm a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "SFM" ;
+    skos:prefLabel "Strato argilloso misto a frammenti ceramici, frammenti laterizi, frammenti di intonaco e grumi di malta"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:sgc a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Sgc" ;
+    skos:prefLabel "Strato di ghiaia e catrame"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:slc a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Slc" ;
+    skos:prefLabel "Strato di legno carbonizzato"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:sll a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Sll" ;
+    skos:prefLabel "Strato di laterizi e legno"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:slm a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Slm" ;
+    skos:prefLabel "Strato di laterizi e malta"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:slp a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Slp" ;
+    skos:prefLabel "Strato di laterizi e pietre"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:sm a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "SM" ;
+    skos:prefLabel "Struttura in muratura"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:smc a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Smc" ;
+    skos:prefLabel "Strato di malta e ciottoli"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:so a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "SO" ;
+    skos:prefLabel "Strato di resti scheletrici"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:soc a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "SOC" ;
+    skos:prefLabel "Strato di argilla, frammenti ceramici e frammenti scheletrici"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:spc-strato-di-pietre-e-ciottoli a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Spc" ;
+    skos:prefLabel "Strato di pietre e ciottoli"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:spc-strato-di-pietre-e-frammenti-ceramici a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Spc" ;
+    skos:prefLabel "Strato di pietre e frammenti ceramici"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:spl a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Spl" ;
+    skos:prefLabel "Strato di pietre e laterizi"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:ss a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "SS" ;
+    skos:prefLabel "Strato di sabbia"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:ssa a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Ssa" ;
+    skos:prefLabel "Strato di sabbia e argilla"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:ssc-strato-di-sabbia-concotta a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "SSC" ;
+    skos:prefLabel "Strato di sabbia concotta"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:ssc-strato-di-sabbia-e-calce a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Ssc" ;
+    skos:prefLabel "Strato di sabbia e calce"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:ssc-strato-di-sabbia-e-carbone a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Ssc" ;
+    skos:prefLabel "Strato di sabbia e carbone"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:sst a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Sst" ;
+    skos:prefLabel "Strato di sabbia e terra"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:st a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "ST" ;
+    skos:prefLabel "Strato di terra"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:sta-strato-di-argilla a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Sta" ;
+    skos:prefLabel "Strato di argilla"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:sta-strato-di-asfalto a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Sta" ;
+    skos:prefLabel "Strato di asfalto"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:stc-strato-di-carbone a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "STc" ;
+    skos:prefLabel "Strato di carbone"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:stc-strato-di-cenere a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Stc" ;
+    skos:prefLabel "Strato di cenere"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:stc-strato-di-ciottoli a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Stc" ;
+    skos:prefLabel "Strato di ciottoli"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:stc-strato-di-terra-e-carbone a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Stc" ;
+    skos:prefLabel "Strato di terra e carbone"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:stc-strato-di-terreno-concottato a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Stc" ;
+    skos:prefLabel "Strato di terreno concottato"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:stg a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Stg" ;
+    skos:prefLabel "Strato di ghiaia"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:sti a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Sti" ;
+    skos:prefLabel "Strato di intonaco"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:stl-strato-di-laterizi a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Stl" ;
+    skos:prefLabel "Strato di laterizi"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:stl-strato-di-terra-e-laterizi a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Stl" ;
+    skos:prefLabel "Strato di terra e laterizi"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:stm-strato-di-macerie a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Stm" ;
+    skos:prefLabel "Strato di macerie"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:stm-strato-di-malta a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Stm" ;
+    skos:prefLabel "Strato di malta"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:stm-strato-di-terra-e-malta a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Stm" ;
+    skos:prefLabel "Strato di terra e malta"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:stp-strato-di-pietra a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Stp" ;
+    skos:prefLabel "Strato di pietra"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:stp-strato-di-pietrisco a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Stp" ;
+    skos:prefLabel "Strato di pietrisco"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:stp-strato-di-porfido a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Stp" ;
+    skos:prefLabel "Strato di porfido"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:stp-strato-di-terra-e-pietre a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Stp" ;
+    skos:prefLabel "Strato di terra e pietre"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:str a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Str" ;
+    skos:prefLabel "Struttura in muratura"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:sts a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Sts" ;
+    skos:prefLabel "Strato di sabbia"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:stt a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Stt" ;
+    skos:prefLabel "Strato di terra"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:ta a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "TA" ;
+    skos:prefLabel "Taglio"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_3:tag a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_3: ;
+    skos:notation "Tag" ;
+    skos:prefLabel "Taglio"@it ;
+    skos:topConceptOf p2_3: .
+
+p2_4:cr a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.4 «Definizione interpretata», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_4: ;
+    skos:notation "CR" ;
+    skos:prefLabel "Strato di crollo"@it ;
+    skos:topConceptOf p2_4: .
+
+p2_4:fml a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.4 «Definizione interpretata», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_4: ;
+    skos:notation "FML" ;
+    skos:prefLabel "Messa in opera in corsi di laterizi"@it ;
+    skos:topConceptOf p2_4: .
+
+p2_4:fon a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.4 «Definizione interpretata», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_4: ;
+    skos:notation "FON" ;
+    skos:prefLabel "Fondazione in muratura"@it ;
+    skos:topConceptOf p2_4: .
+
+p2_4:nat a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.4 «Definizione interpretata», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_4: ;
+    skos:notation "Nat" ;
+    skos:prefLabel "Strato geologico naturale"@it ;
+    skos:topConceptOf p2_4: .
+
+p2_4:ras a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.4 «Definizione interpretata», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_4: ;
+    skos:notation "RAS" ;
+    skos:prefLabel "Rasatura"@it ;
+    skos:topConceptOf p2_4: .
+
+p2_4:rb a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.4 «Definizione interpretata», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_4: ;
+    skos:notation "RB" ;
+    skos:prefLabel "Riempimento taglio di buca"@it ;
+    skos:topConceptOf p2_4: .
+
+p2_4:sca a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.4 «Definizione interpretata», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_4: ;
+    skos:notation "SCA" ;
+    skos:prefLabel "Strato di calpestio"@it ;
+    skos:topConceptOf p2_4: .
+
+p2_4:sli a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.4 «Definizione interpretata», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_4: ;
+    skos:notation "SLI" ;
+    skos:prefLabel "Strato di livellamento"@it ;
+    skos:topConceptOf p2_4: .
+
+p2_4:sp a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.4 «Definizione interpretata», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_4: ;
+    skos:notation "SP" ;
+    skos:prefLabel "Spoliazione"@it ;
+    skos:topConceptOf p2_4: .
+
+p2_4:tfo a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.4 «Definizione interpretata», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_4: ;
+    skos:notation "TFO" ;
+    skos:prefLabel "Taglio di fondazione"@it ;
+    skos:topConceptOf p2_4: .
+
+p2_6:abt a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.6 «Consistenza legante USM», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_6: ;
+    skos:notation "Abt" ;
+    skos:prefLabel "Abbastanza tenace"@it ;
+    skos:topConceptOf p2_6: .
+
+p2_6:fri a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.6 «Consistenza legante USM», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_6: ;
+    skos:notation "Fri" ;
+    skos:prefLabel "Friabile"@it ;
+    skos:topConceptOf p2_6: .
+
+p2_6:mot a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.6 «Consistenza legante USM», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_6: ;
+    skos:notation "Mot" ;
+    skos:prefLabel "Molto tenace"@it ;
+    skos:topConceptOf p2_6: .
+
+p2_6:pla a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.6 «Consistenza legante USM», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_6: ;
+    skos:notation "PLa" ;
+    skos:prefLabel "Plastica"@it ;
+    skos:topConceptOf p2_6: .
+
+p2_6:pot a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.6 «Consistenza legante USM», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_6: ;
+    skos:notation "Pot" ;
+    skos:prefLabel "Poco tenace"@it ;
+    skos:topConceptOf p2_6: .
+
+p2_6:sab a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.6 «Consistenza legante USM», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_6: ;
+    skos:notation "SAb" ;
+    skos:prefLabel "Sabbiosa"@it ;
+    skos:topConceptOf p2_6: .
+
+p2_6:ten a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.6 «Consistenza legante USM», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Grado di consistenza del legante di un'USM."@it ;
+    skos:inScheme p2_6: ;
+    skos:notation "Ten" ;
+    skos:prefLabel "Tenace"@it ;
+    skos:topConceptOf p2_6: .
+
+p2_7:ten a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.7 «Consistenza/texture», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Grado di consistenza e texture di un'USM."@it ;
+    skos:inScheme p2_7: ;
+    skos:notation "TeN" ;
+    skos:prefLabel "Tenace"@it ;
+    skos:topConceptOf p2_7: .
+
+p2_8:man a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.8 «Metodo di scavo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_8: ;
+    skos:notation "MAN" ;
+    skos:prefLabel "Manuale"@it ;
+    skos:topConceptOf p2_8: .
+
+p2_8:mec a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.8 «Metodo di scavo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_8: ;
+    skos:notation "MEC" ;
+    skos:prefLabel "Meccanico"@it ;
+    skos:topConceptOf p2_8: .
+
+p2_8:str a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.8 «Metodo di scavo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Metodo di scavo dell'US (stratigrafico/meccanico)."@it ;
+    skos:inScheme p2_8: ;
+    skos:notation "Str" ;
+    skos:prefLabel "Stratigrafico"@it ;
+    skos:topConceptOf p2_8: .
+
+p2_9:ant a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.9 «Formazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p2_9: ;
+    skos:notation "ANT" ;
+    skos:prefLabel "Antropica"@it ;
+    skos:topConceptOf p2_9: .
+
+p2_9:art a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.9 «Formazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Modo di formazione della US (naturale/artificiale)."@it ;
+    skos:inScheme p2_9: ;
+    skos:notation "Art" ;
+    skos:prefLabel "Artificiale"@it ;
+    skos:topConceptOf p2_9: .
+
+p2_9:nat a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.9 «Formazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Modo di formazione della US (naturale/antropico)."@it ;
+    skos:inScheme p2_9: ;
+    skos:notation "Nat" ;
+    skos:prefLabel "Naturale"@it ;
+    skos:topConceptOf p2_9: .
+
+p201_201:ara a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 201.201 «Colore», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p201_201: ;
+    skos:notation "Ara" ;
+    skos:prefLabel "Arancione"@it ;
+    skos:topConceptOf p201_201: .
+
+p201_201:azz a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 201.201 «Colore», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p201_201: ;
+    skos:notation "Azz" ;
+    skos:prefLabel "Azzurro"@it ;
+    skos:topConceptOf p201_201: .
+
+p201_201:bia a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 201.201 «Colore», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p201_201: ;
+    skos:notation "Bia" ;
+    skos:prefLabel "Bianco"@it ;
+    skos:topConceptOf p201_201: .
+
+p201_201:blu a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 201.201 «Colore», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p201_201: ;
+    skos:notation "Blu" ;
+    skos:prefLabel "Blu'"@it ;
+    skos:topConceptOf p201_201: .
+
+p201_201:gav a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 201.201 «Colore», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p201_201: ;
+    skos:notation "Gav" ;
+    skos:prefLabel "Grigio-verde"@it ;
+    skos:topConceptOf p201_201: .
+
+p201_201:gaz a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 201.201 «Colore», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p201_201: ;
+    skos:notation "Gaz" ;
+    skos:prefLabel "Grigio-azzurro"@it ;
+    skos:topConceptOf p201_201: .
+
+p201_201:gia a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 201.201 «Colore», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p201_201: ;
+    skos:notation "Gia" ;
+    skos:prefLabel "Giallo"@it ;
+    skos:topConceptOf p201_201: .
+
+p201_201:gic a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 201.201 «Colore», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p201_201: ;
+    skos:notation "Gic" ;
+    skos:prefLabel "Giallo chiaro"@it ;
+    skos:topConceptOf p201_201: .
+
+p201_201:gis a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 201.201 «Colore», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p201_201: ;
+    skos:notation "Gis" ;
+    skos:prefLabel "Giallo scuro"@it ;
+    skos:topConceptOf p201_201: .
+
+p201_201:grc a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 201.201 «Colore», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p201_201: ;
+    skos:notation "Grc" ;
+    skos:prefLabel "Grigio chiaro"@it ;
+    skos:topConceptOf p201_201: .
+
+p201_201:gri a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 201.201 «Colore», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p201_201: ;
+    skos:notation "Gri" ;
+    skos:prefLabel "Grigio"@it ;
+    skos:topConceptOf p201_201: .
+
+p201_201:gro a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 201.201 «Colore», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p201_201: ;
+    skos:notation "GRO" ;
+    skos:prefLabel "Giallorosso"@it ;
+    skos:topConceptOf p201_201: .
+
+p201_201:grs a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 201.201 «Colore», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p201_201: ;
+    skos:notation "Grs" ;
+    skos:prefLabel "Grigio scuro"@it ;
+    skos:topConceptOf p201_201: .
+
+p201_201:mac a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 201.201 «Colore», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p201_201: ;
+    skos:notation "Mac" ;
+    skos:prefLabel "Marrone chiaro"@it ;
+    skos:topConceptOf p201_201: .
+
+p201_201:mar a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 201.201 «Colore», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p201_201: ;
+    skos:notation "Mar" ;
+    skos:prefLabel "Marrone"@it ;
+    skos:topConceptOf p201_201: .
+
+p201_201:mas a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 201.201 «Colore», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p201_201: ;
+    skos:notation "Mas" ;
+    skos:prefLabel "Marrone scuro"@it ;
+    skos:topConceptOf p201_201: .
+
+p201_201:ner a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 201.201 «Colore», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p201_201: ;
+    skos:notation "Ner" ;
+    skos:prefLabel "Nero"@it ;
+    skos:topConceptOf p201_201: .
+
+p201_201:ros-rosato a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 201.201 «Colore», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p201_201: ;
+    skos:notation "RoS" ;
+    skos:prefLabel "Rosato"@it ;
+    skos:topConceptOf p201_201: .
+
+p201_201:ros-rosso a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 201.201 «Colore», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p201_201: ;
+    skos:notation "Ros" ;
+    skos:prefLabel "Rosso"@it ;
+    skos:topConceptOf p201_201: .
+
+p201_201:ver a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 201.201 «Colore», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p201_201: ;
+    skos:notation "Ver" ;
+    skos:prefLabel "Verde"@it ;
+    skos:topConceptOf p201_201: .
+
+p202_202:cle a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 202.202 «Inclusi», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p202_202: ;
+    skos:notation "Cle" ;
+    skos:prefLabel "Calce"@it ;
+    skos:topConceptOf p202_202: .
+
+p202_202:fla a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 202.202 «Inclusi», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p202_202: ;
+    skos:notation "Fla" ;
+    skos:prefLabel "Frammenti di laterizi"@it ;
+    skos:topConceptOf p202_202: .
+
+p202_202:sle a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 202.202 «Inclusi», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p202_202: ;
+    skos:notation "Sle" ;
+    skos:prefLabel "Sabbia"@it ;
+    skos:topConceptOf p202_202: .
+
+p2_7: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.7 «Consistenza/texture», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p2_7:ten ;
+    skos:prefLabel "pyArchInit — Scheda US/USM, 2.7 Consistenza/texture"@it .
+
+p2_10: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.10 «Modo formazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p2_10:acc,
+        p2_10:asp,
+        p2_10:mes ;
+    skos:prefLabel "pyArchInit — Scheda US/USM, 2.10 Modo formazione"@it .
+
+p2_8: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.8 «Metodo di scavo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p2_8:man,
+        p2_8:mec,
+        p2_8:str ;
+    skos:prefLabel "pyArchInit — Scheda US/USM, 2.8 Metodo di scavo"@it ;
+    skos:scopeNote "Metodo di scavo della US (stratigrafico/meccanico)."@it .
+
+p2_9: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.9 «Formazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p2_9:ant,
+        p2_9:art,
+        p2_9:nat ;
+    skos:prefLabel "pyArchInit — Scheda US/USM, 2.9 Formazione"@it .
+
+p202_202: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 202.202 «Inclusi», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:definition "Tipologia di incluso del legante."@it ;
+    skos:hasTopConcept p202_202:cle,
+        p202_202:fla,
+        p202_202:sle ;
+    skos:prefLabel "pyArchInit — Scheda US/USM, 202.202 Inclusi"@it .
+
+p2_19: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.19 «Tipo documentazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p2_19:fot,
+        p2_19:pia,
+        p2_19:pro,
+        p2_19:sez ;
+    skos:prefLabel "pyArchInit — Scheda US/USM, 2.19 Tipo documentazione"@it ;
+    skos:scopeNote "Tipologia di documentazione relativa ad una US."@it .
+
+p2_11: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.11 «Consistenza», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p2_11:com,
+        p2_11:fri,
+        p2_11:pla,
+        p2_11:sab,
+        p2_11:sci ;
+    skos:prefLabel "pyArchInit — Scheda US/USM, 2.11 Consistenza"@it ;
+    skos:scopeNote "Consistenza di una US."@it .
+
+p2_6: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.6 «Consistenza legante USM», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p2_6:abt,
+        p2_6:fri,
+        p2_6:mot,
+        p2_6:pla,
+        p2_6:pot,
+        p2_6:sab,
+        p2_6:ten ;
+    skos:prefLabel "pyArchInit — Scheda US/USM, 2.6 Consistenza legante USM"@it ;
+    skos:scopeNote "Grado di consistenza del legante di una USM."@it .
+
+p2_12: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.12 «Stato di conservazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p2_12:buo,
+        p2_12:cb,
+        p2_12:co,
+        p2_12:cp,
+        p2_12:cs,
+        p2_12:dis,
+        p2_12:ins,
+        p2_12:ott,
+        p2_12:sca ;
+    skos:prefLabel "pyArchInit — Scheda US/USM, 2.12 Stato di conservazione"@it ;
+    skos:scopeNote "Descrizione dello stato di conservazione di una US."@it .
+
+p2_4: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.4 «Definizione interpretata», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p2_4:cr,
+        p2_4:fml,
+        p2_4:fon,
+        p2_4:nat,
+        p2_4:ras,
+        p2_4:rb,
+        p2_4:sca,
+        p2_4:sli,
+        p2_4:sp,
+        p2_4:tfo ;
+    skos:prefLabel "pyArchInit — Scheda US/USM, 2.4 Definizione interpretata"@it .
+
+p2_13: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.13 «Campioni», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p2_13:cca,
+        p2_13:cce,
+        p2_13:cla,
+        p2_13:cle,
+        p2_13:cma-malacofauna,
+        p2_13:cma-malta,
+        p2_13:cme,
+        p2_13:cos,
+        p2_13:cpi,
+        p2_13:cse,
+        p2_13:cte,
+        p2_13:cve,
+        p2_13:sco ;
+    skos:prefLabel "pyArchInit — Scheda US/USM, 2.13 Campioni"@it ;
+    skos:scopeNote "Tipologia di campione."@it .
+
+p2_14: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.14 «Componenti organici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p2_14:car-carboni,
+        p2_14:car-grumi-di-carbone,
+        p2_14:cen,
+        p2_14:con,
+        p2_14:leg-frammenti-di-legno,
+        p2_14:leg-legno,
+        p2_14:mal,
+        p2_14:man,
+        p2_14:osa,
+        p2_14:osg,
+        p2_14:oss,
+        p2_14:osu,
+        p2_14:sem,
+        p2_14:veg ;
+    skos:prefLabel "pyArchInit — Scheda US/USM, 2.14 Componenti organici"@it ;
+    skos:scopeNote "Tipologia di incluso organico all'interno di una US."@it .
+
+p201_201: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 201.201 «Colore», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p201_201:ara,
+        p201_201:azz,
+        p201_201:bia,
+        p201_201:blu,
+        p201_201:gav,
+        p201_201:gaz,
+        p201_201:gia,
+        p201_201:gic,
+        p201_201:gis,
+        p201_201:grc,
+        p201_201:gri,
+        p201_201:gro,
+        p201_201:grs,
+        p201_201:mac,
+        p201_201:mar,
+        p201_201:mas,
+        p201_201:ner,
+        p201_201:ros-rosato,
+        p201_201:ros-rosso,
+        p201_201:ver ;
+    skos:prefLabel "pyArchInit — Scheda US/USM, 201.201 Colore"@it ;
+    skos:scopeNote "Colore di un'US."@it,
+        "Colore di una US"@it .
+
+p2_15: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.15 «Componenti inorganici», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p2_15:anf,
+        p2_15:arg,
+        p2_15:asf,
+        p2_15:bas,
+        p2_15:bc,
+        p2_15:cal,
+        p2_15:cem,
+        p2_15:cer-ceramica,
+        p2_15:cer-frammenti-ceramici,
+        p2_15:cio,
+        p2_15:con,
+        p2_15:cop,
+        p2_15:dol,
+        p2_15:ghf,
+        p2_15:ghi,
+        p2_15:ind,
+        p2_15:int-frammenti-di-intonaco,
+        p2_15:int-intonaco,
+        p2_15:lat-frammenti-laterizi,
+        p2_15:lat-laterizi,
+        p2_15:lim,
+        p2_15:ma,
+        p2_15:mal-grumi-di-malta,
+        p2_15:mal-malta,
+        p2_15:met,
+        p2_15:mon,
+        p2_15:pie,
+        p2_15:pol,
+        p2_15:rif,
+        p2_15:sab,
+        p2_15:sco,
+        p2_15:teg,
+        p2_15:tes,
+        p2_15:vet ;
+    skos:prefLabel "pyArchInit — Scheda US/USM, 2.15 Componenti inorganici"@it ;
+    skos:scopeNote "Componente inorganico di US."@it,
+        "Tipologia di componente inorganico di una US."@it,
+        "Tipologia di incluso artificiale all'interno di una US."@it,
+        "Tipologia di incluso artificiale presente all'interno di una US."@it,
+        "Tipologia di incluso inorganico all'interno di un'US."@it,
+        "Tipologia di incluso presente all'interno della matrice della US."@it .
+
+p2_3: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), us_table 2.3 «Definizione stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p2_3:acf-riempimento-argilloso-di-colore-scuro-con-carboni-frammenti-ceramici-e-frammenti-laterizi,
+        p2_3:acf-strato-argilloso-di-colore-scuro-con-carboni-frammenti-ceramici-e-frammenti-laterizi,
+        p2_3:ass,
+        p2_3:blo,
+        p2_3:cav,
+        p2_3:cco,
+        p2_3:ce,
+        p2_3:clc,
+        p2_3:clp,
+        p2_3:con,
+        p2_3:cou,
+        p2_3:crv,
+        p2_3:dal,
+        p2_3:de,
+        p2_3:dla,
+        p2_3:elc,
+        p2_3:mat,
+        p2_3:rcc,
+        p2_3:rcs,
+        p2_3:reb,
+        p2_3:rec,
+        p2_3:rel,
+        p2_3:reo-reperto-in-osso,
+        p2_3:reo-reperto-osteologico,
+        p2_3:rep,
+        p2_3:reu,
+        p2_3:ri,
+        p2_3:ria,
+        p2_3:rie,
+        p2_3:sa,
+        p2_3:sac,
+        p2_3:sc,
+        p2_3:scc,
+        p2_3:scl,
+        p2_3:scu,
+        p2_3:sfm,
+        p2_3:sgc,
+        p2_3:slc,
+        p2_3:sll,
+        p2_3:slm,
+        p2_3:slp,
+        p2_3:sm,
+        p2_3:smc,
+        p2_3:so,
+        p2_3:soc,
+        p2_3:spc-strato-di-pietre-e-ciottoli,
+        p2_3:spc-strato-di-pietre-e-frammenti-ceramici,
+        p2_3:spl,
+        p2_3:ss,
+        p2_3:ssa,
+        p2_3:ssc-strato-di-sabbia-concotta,
+        p2_3:ssc-strato-di-sabbia-e-calce,
+        p2_3:ssc-strato-di-sabbia-e-carbone,
+        p2_3:sst,
+        p2_3:st,
+        p2_3:sta-strato-di-argilla,
+        p2_3:sta-strato-di-asfalto,
+        p2_3:stc-strato-di-carbone,
+        p2_3:stc-strato-di-cenere,
+        p2_3:stc-strato-di-ciottoli,
+        p2_3:stc-strato-di-terra-e-carbone,
+        p2_3:stc-strato-di-terreno-concottato,
+        p2_3:stg,
+        p2_3:sti,
+        p2_3:stl-strato-di-laterizi,
+        p2_3:stl-strato-di-terra-e-laterizi,
+        p2_3:stm-strato-di-macerie,
+        p2_3:stm-strato-di-malta,
+        p2_3:stm-strato-di-terra-e-malta,
+        p2_3:stp-strato-di-pietra,
+        p2_3:stp-strato-di-pietrisco,
+        p2_3:stp-strato-di-porfido,
+        p2_3:stp-strato-di-terra-e-pietre,
+        p2_3:str,
+        p2_3:sts,
+        p2_3:stt,
+        p2_3:ta,
+        p2_3:tag ;
+    skos:prefLabel "pyArchInit — Scheda US/USM, 2.3 Definizione stratigrafica"@it ;
+    skos:scopeNote "Tipologia di definizione stratigrafica"@it .
+

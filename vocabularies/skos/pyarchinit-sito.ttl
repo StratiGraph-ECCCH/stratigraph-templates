@@ -1,0 +1,108 @@
+# pyArchInit — Scheda Sito: le liste di base del thesaurus in SKOS.
+# GENERATO da tools/pyarchinit_thesaurus_to_skos.py (pyArchInit 5.21.0-alpha); non modificare a mano:
+# si rigenera dal database di pyArchInit.
+# Termini: pyArchInit, di Enzo Cocca e dei contributori, licenza GPL-2.0-or-later (vedi LICENSING.md).
+# Origin: external. I termini sono come pyArchInit li scrive; nessuna traduzione aggiunta.
+
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix p1_1: <https://w3id.org/extendedmatrix/vocab/pyarchinit/sito/1.1/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+p1_1:car a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p1_1: ;
+    skos:notation "Car" ;
+    skos:prefLabel "Carotaggi"@it ;
+    skos:topConceptOf p1_1: .
+
+p1_1:cdo a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p1_1: ;
+    skos:notation "Cdo" ;
+    skos:prefLabel "Assistenza in corso d'opera"@it ;
+    skos:topConceptOf p1_1: .
+
+p1_1:cpa a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p1_1: ;
+    skos:notation "CPA" ;
+    skos:prefLabel "Carta delle potenzialità archeologiche"@it ;
+    skos:topConceptOf p1_1: .
+
+p1_1:ipr a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p1_1: ;
+    skos:notation "Ipr" ;
+    skos:prefLabel "Indagine di archeologia preventiva"@it ;
+    skos:topConceptOf p1_1: .
+
+p1_1:res a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p1_1: ;
+    skos:notation "Res" ;
+    skos:prefLabel "Restauro"@it ;
+    skos:topConceptOf p1_1: .
+
+p1_1:son a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p1_1: ;
+    skos:notation "Son" ;
+    skos:prefLabel "Sondaggio preventivo"@it ;
+    skos:topConceptOf p1_1: .
+
+p1_1:sop a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p1_1: ;
+    skos:notation "Sop" ;
+    skos:prefLabel "Sondaggi preventivi"@it ;
+    skos:topConceptOf p1_1: .
+
+p1_1:sst a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p1_1: ;
+    skos:notation "Sst" ;
+    skos:prefLabel "Scavo stratigrafico"@it ;
+    skos:topConceptOf p1_1: .
+
+p1_1:tri a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p1_1: ;
+    skos:notation "Tri" ;
+    skos:prefLabel "Trincea preventiva"@it ;
+    skos:topConceptOf p1_1: .
+
+p1_1:trp a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p1_1: ;
+    skos:notation "Trp" ;
+    skos:prefLabel "Trincee preventive"@it ;
+    skos:topConceptOf p1_1: .
+
+p1_1:vpa a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p1_1: ;
+    skos:notation "VPA" ;
+    skos:prefLabel "Verifica preventiva dell'interessa archeologico"@it ;
+    skos:topConceptOf p1_1: .
+
+p1_1: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), site_table 1.1 «Definizione sito», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p1_1:car,
+        p1_1:cdo,
+        p1_1:cpa,
+        p1_1:ipr,
+        p1_1:res,
+        p1_1:son,
+        p1_1:sop,
+        p1_1:sst,
+        p1_1:tri,
+        p1_1:trp,
+        p1_1:vpa ;
+    skos:prefLabel "pyArchInit — Scheda Sito, 1.1 Definizione sito"@it ;
+    skos:scopeNote "Tipologia di intervento/sito"@it,
+        "Tipologia di intervento/sito."@it .
+

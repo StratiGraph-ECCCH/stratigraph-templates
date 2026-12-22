@@ -1,0 +1,29 @@
+# GENERATO da tools/pyarchinit_thesaurus_to_skos.py — non modificare a mano.
+scheme:
+  id: pyarchinit-fauna-13.10
+  authority: pyArchInit
+  origin: external
+  version: 5.21.0-alpha
+  lifecycle: proposed
+  curators:
+  - '@zalmoxes-laran'
+  labels:
+    it: pyArchInit — Scheda Fauna, 13.10 Connessione anatomica
+    en: pyArchInit — Scheda Fauna, list 13.10 «Connessione anatomica»
+  status: resolvable
+  uri: https://w3id.org/extendedmatrix/vocab/pyarchinit/fauna/13.10/
+  license: GPL-2.0-or-later
+  attribution: 'pyArchInit — thesaurus delle liste di base (tabella pyarchinit_thesaurus_sigle), di Enzo
+    Cocca e dei contributori di pyArchInit, GPL-2.0-or-later. Portato in SKOS da Extended Matrix (CNR-ISPC,
+    StratiGraph WP3) con tools/pyarchinit_thesaurus_to_skos.py: termini, sigle e descrizioni come pyArchInit
+    li scrive, nessuna traduzione aggiunta.'
+  resolve:
+    kind: skos_file
+    path: vocabularies/skos/pyarchinit-fauna.ttl
+  pyarchinit:
+    nome_tabella: fauna_table
+    tipologia_sigla: '13.10'
+  note: 'Lista di base del thesaurus di pyArchInit, in SKOS. Un concetto = lista + sigla; la sigla lega
+    le lingue solo quando nella lista nomina una voce per lingua (vedi sources/pyarchinit/REPORT.md).
+    Le voci aggiunte dai progetti restano fuori: viaggiano con l''import del progetto, e pyArchInit accetta
+    comunque termini fuori vocabolario.'

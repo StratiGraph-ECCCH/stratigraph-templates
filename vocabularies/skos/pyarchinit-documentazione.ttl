@@ -1,0 +1,170 @@
+# pyArchInit — Scheda Documentazione: le liste di base del thesaurus in SKOS.
+# GENERATO da tools/pyarchinit_thesaurus_to_skos.py (pyArchInit 5.21.0-alpha); non modificare a mano:
+# si rigenera dal database di pyArchInit.
+# Termini: pyArchInit, di Enzo Cocca e dei contributori, licenza GPL-2.0-or-later (vedi LICENSING.md).
+# Origin: external. I termini sono come pyArchInit li scrive; nessuna traduzione aggiunta.
+
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix p9_1: <https://w3id.org/extendedmatrix/vocab/pyarchinit/documentazione/9.1/> .
+@prefix p9_2: <https://w3id.org/extendedmatrix/vocab/pyarchinit/documentazione/9.2/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+p9_1:dia a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), documentazione_table 9.1 «Tipo documentazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di documentazione — Diario"@it ;
+    skos:inScheme p9_1: ;
+    skos:notation "DIA" ;
+    skos:prefLabel "Diario"@it ;
+    skos:topConceptOf p9_1: .
+
+p9_1:doc a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), documentazione_table 9.1 «Tipo documentazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di documentazione — Documentazione fotografica"@it ;
+    skos:inScheme p9_1: ;
+    skos:notation "DOC" ;
+    skos:prefLabel "Documentazione fotografica"@it ;
+    skos:topConceptOf p9_1: .
+
+p9_1:fot a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), documentazione_table 9.1 «Tipo documentazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di documentazione — Fotopiano"@it ;
+    skos:inScheme p9_1: ;
+    skos:notation "FOT" ;
+    skos:prefLabel "Fotopiano"@it ;
+    skos:topConceptOf p9_1: .
+
+p9_1:mod a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), documentazione_table 9.1 «Tipo documentazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di documentazione — Modello tridimensionale"@it ;
+    skos:inScheme p9_1: ;
+    skos:notation "MOD" ;
+    skos:prefLabel "Modello tridimensionale"@it ;
+    skos:topConceptOf p9_1: .
+
+p9_1:pla a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), documentazione_table 9.1 «Tipo documentazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di documentazione — Planimetria"@it ;
+    skos:inScheme p9_1: ;
+    skos:notation "PLA" ;
+    skos:prefLabel "Planimetria"@it ;
+    skos:topConceptOf p9_1: .
+
+p9_1:pro a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), documentazione_table 9.1 «Tipo documentazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di documentazione — Prospetto"@it ;
+    skos:inScheme p9_1: ;
+    skos:notation "PRO" ;
+    skos:prefLabel "Prospetto"@it ;
+    skos:topConceptOf p9_1: .
+
+p9_1:sez a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), documentazione_table 9.1 «Tipo documentazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di documentazione — Sezione"@it ;
+    skos:inScheme p9_1: ;
+    skos:notation "SEZ" ;
+    skos:prefLabel "Sezione"@it ;
+    skos:topConceptOf p9_1: .
+
+p9_1:tav a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), documentazione_table 9.1 «Tipo documentazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di documentazione — Tavola dei materiali"@it ;
+    skos:inScheme p9_1: ;
+    skos:notation "TAV" ;
+    skos:prefLabel "Tavola dei materiali"@it ;
+    skos:topConceptOf p9_1: .
+
+p9_2:com a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), documentazione_table 9.2 «Sorgente», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Sorgente della documentazione — Compilazione diretta"@it ;
+    skos:inScheme p9_2: ;
+    skos:notation "COM" ;
+    skos:prefLabel "Compilazione diretta"@it ;
+    skos:topConceptOf p9_2: .
+
+p9_2:dis a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), documentazione_table 9.2 «Sorgente», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Sorgente della documentazione — Disegno al tratto"@it ;
+    skos:inScheme p9_2: ;
+    skos:notation "DIS" ;
+    skos:prefLabel "Disegno al tratto"@it ;
+    skos:topConceptOf p9_2: .
+
+p9_2:fot-fotogrammetria a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), documentazione_table 9.2 «Sorgente», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Sorgente della documentazione — Fotogrammetria"@it ;
+    skos:inScheme p9_2: ;
+    skos:notation "FOT" ;
+    skos:prefLabel "Fotogrammetria"@it ;
+    skos:topConceptOf p9_2: .
+
+p9_2:fot-fotogrammetria-da-drone a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), documentazione_table 9.2 «Sorgente», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Sorgente della documentazione — Fotogrammetria da drone"@it ;
+    skos:inScheme p9_2: ;
+    skos:notation "FOT" ;
+    skos:prefLabel "Fotogrammetria da drone"@it ;
+    skos:topConceptOf p9_2: .
+
+p9_2:gns a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), documentazione_table 9.2 «Sorgente», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Sorgente della documentazione — GNSS"@it ;
+    skos:inScheme p9_2: ;
+    skos:notation "GNS" ;
+    skos:prefLabel "GNSS"@it ;
+    skos:topConceptOf p9_2: .
+
+p9_2:las a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), documentazione_table 9.2 «Sorgente», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Sorgente della documentazione — Laser scanner"@it ;
+    skos:inScheme p9_2: ;
+    skos:notation "LAS" ;
+    skos:prefLabel "Laser scanner"@it ;
+    skos:topConceptOf p9_2: .
+
+p9_2:ril a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), documentazione_table 9.2 «Sorgente», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Sorgente della documentazione — Rilievo diretto"@it ;
+    skos:inScheme p9_2: ;
+    skos:notation "RIL" ;
+    skos:prefLabel "Rilievo diretto"@it ;
+    skos:topConceptOf p9_2: .
+
+p9_2:sta a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), documentazione_table 9.2 «Sorgente», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Sorgente della documentazione — Stazione totale"@it ;
+    skos:inScheme p9_2: ;
+    skos:notation "STA" ;
+    skos:prefLabel "Stazione totale"@it ;
+    skos:topConceptOf p9_2: .
+
+p9_1: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), documentazione_table 9.1 «Tipo documentazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p9_1:dia,
+        p9_1:doc,
+        p9_1:fot,
+        p9_1:mod,
+        p9_1:pla,
+        p9_1:pro,
+        p9_1:sez,
+        p9_1:tav ;
+    skos:prefLabel "pyArchInit — Scheda Documentazione, 9.1 Tipo documentazione"@it .
+
+p9_2: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), documentazione_table 9.2 «Sorgente», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p9_2:com,
+        p9_2:dis,
+        p9_2:fot-fotogrammetria,
+        p9_2:fot-fotogrammetria-da-drone,
+        p9_2:gns,
+        p9_2:las,
+        p9_2:ril,
+        p9_2:sta ;
+    skos:prefLabel "pyArchInit — Scheda Documentazione, 9.2 Sorgente"@it .
+

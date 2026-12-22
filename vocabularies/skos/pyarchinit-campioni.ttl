@@ -1,0 +1,126 @@
+# pyArchInit — Scheda Campioni: le liste di base del thesaurus in SKOS.
+# GENERATO da tools/pyarchinit_thesaurus_to_skos.py (pyArchInit 5.21.0-alpha); non modificare a mano:
+# si rigenera dal database di pyArchInit.
+# Termini: pyArchInit, di Enzo Cocca e dei contributori, licenza GPL-2.0-or-later (vedi LICENSING.md).
+# Origin: external. I termini sono come pyArchInit li scrive; nessuna traduzione aggiunta.
+
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix p4_1: <https://w3id.org/extendedmatrix/vocab/pyarchinit/campioni/4.1/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+p4_1:car a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di campione — Carbone"@it ;
+    skos:inScheme p4_1: ;
+    skos:notation "CAR" ;
+    skos:prefLabel "Carbone"@it ;
+    skos:topConceptOf p4_1: .
+
+p4_1:cer a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di campione — Ceramica"@it ;
+    skos:inScheme p4_1: ;
+    skos:notation "CER" ;
+    skos:prefLabel "Ceramica"@it ;
+    skos:topConceptOf p4_1: .
+
+p4_1:int a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di campione — Intonaco"@it ;
+    skos:inScheme p4_1: ;
+    skos:notation "INT" ;
+    skos:prefLabel "Intonaco"@it ;
+    skos:topConceptOf p4_1: .
+
+p4_1:leg a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di campione — Legno"@it ;
+    skos:inScheme p4_1: ;
+    skos:notation "LEG" ;
+    skos:prefLabel "Legno"@it ;
+    skos:topConceptOf p4_1: .
+
+p4_1:mal a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di campione — Malta"@it ;
+    skos:inScheme p4_1: ;
+    skos:notation "MAL" ;
+    skos:prefLabel "Malta"@it ;
+    skos:topConceptOf p4_1: .
+
+p4_1:met a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di campione — Metallo"@it ;
+    skos:inScheme p4_1: ;
+    skos:notation "MET" ;
+    skos:prefLabel "Metallo"@it ;
+    skos:topConceptOf p4_1: .
+
+p4_1:oss-osso-animale a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di campione — Osso animale"@it ;
+    skos:inScheme p4_1: ;
+    skos:notation "OSS" ;
+    skos:prefLabel "Osso animale"@it ;
+    skos:topConceptOf p4_1: .
+
+p4_1:oss-osso-umano a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di campione — Osso umano"@it ;
+    skos:inScheme p4_1: ;
+    skos:notation "OSS" ;
+    skos:prefLabel "Osso umano"@it ;
+    skos:topConceptOf p4_1: .
+
+p4_1:pol a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di campione — Pollini"@it ;
+    skos:inScheme p4_1: ;
+    skos:notation "POL" ;
+    skos:prefLabel "Pollini"@it ;
+    skos:topConceptOf p4_1: .
+
+p4_1:sed a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di campione — Sedimento"@it ;
+    skos:inScheme p4_1: ;
+    skos:notation "SED" ;
+    skos:prefLabel "Sedimento"@it ;
+    skos:topConceptOf p4_1: .
+
+p4_1:sem a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di campione — Semi carbonizzati"@it ;
+    skos:inScheme p4_1: ;
+    skos:notation "SEM" ;
+    skos:prefLabel "Semi carbonizzati"@it ;
+    skos:topConceptOf p4_1: .
+
+p4_1:ter a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipo di campione — Terreno"@it ;
+    skos:inScheme p4_1: ;
+    skos:notation "TER" ;
+    skos:prefLabel "Terreno"@it ;
+    skos:topConceptOf p4_1: .
+
+p4_1: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), campioni_table 4.1 «Tipo campione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p4_1:car,
+        p4_1:cer,
+        p4_1:int,
+        p4_1:leg,
+        p4_1:mal,
+        p4_1:met,
+        p4_1:oss-osso-animale,
+        p4_1:oss-osso-umano,
+        p4_1:pol,
+        p4_1:sed,
+        p4_1:sem,
+        p4_1:ter ;
+    skos:prefLabel "pyArchInit — Scheda Campioni, 4.1 Tipo campione"@it .
+

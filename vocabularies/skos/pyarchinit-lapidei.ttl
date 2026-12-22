@@ -1,0 +1,295 @@
+# pyArchInit — Scheda Inventario Lapidei: le liste di base del thesaurus in SKOS.
+# GENERATO da tools/pyarchinit_thesaurus_to_skos.py (pyArchInit 5.21.0-alpha); non modificare a mano:
+# si rigenera dal database di pyArchInit.
+# Termini: pyArchInit, di Enzo Cocca e dei contributori, licenza GPL-2.0-or-later (vedi LICENSING.md).
+# Origin: external. I termini sono come pyArchInit li scrive; nessuna traduzione aggiunta.
+
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix p5_1: <https://w3id.org/extendedmatrix/vocab/pyarchinit/lapidei/5.1/> .
+@prefix p5_2: <https://w3id.org/extendedmatrix/vocab/pyarchinit/lapidei/5.2/> .
+@prefix p5_3: <https://w3id.org/extendedmatrix/vocab/pyarchinit/lapidei/5.3/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+p5_1:arc a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_lapidei_table 5.1 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipologia del lapideo — Architettonico"@it ;
+    skos:inScheme p5_1: ;
+    skos:notation "ARC" ;
+    skos:prefLabel "Architettonico"@it ;
+    skos:topConceptOf p5_1: .
+
+p5_1:dec a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_lapidei_table 5.1 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipologia del lapideo — Decorativo"@it ;
+    skos:inScheme p5_1: ;
+    skos:notation "DEC" ;
+    skos:prefLabel "Decorativo"@it ;
+    skos:topConceptOf p5_1: .
+
+p5_1:epi a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_lapidei_table 5.1 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipologia del lapideo — Epigrafico"@it ;
+    skos:inScheme p5_1: ;
+    skos:notation "EPI" ;
+    skos:prefLabel "Epigrafico"@it ;
+    skos:topConceptOf p5_1: .
+
+p5_1:fun a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_lapidei_table 5.1 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipologia del lapideo — Funerario"@it ;
+    skos:inScheme p5_1: ;
+    skos:notation "FUN" ;
+    skos:prefLabel "Funerario"@it ;
+    skos:topConceptOf p5_1: .
+
+p5_1:non a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_lapidei_table 5.1 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipologia del lapideo — Non determinabile"@it ;
+    skos:inScheme p5_1: ;
+    skos:notation "NON" ;
+    skos:prefLabel "Non determinabile"@it ;
+    skos:topConceptOf p5_1: .
+
+p5_1:scu a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_lapidei_table 5.1 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipologia del lapideo — Scultoreo"@it ;
+    skos:inScheme p5_1: ;
+    skos:notation "SCU" ;
+    skos:prefLabel "Scultoreo"@it ;
+    skos:topConceptOf p5_1: .
+
+p5_1:str a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_lapidei_table 5.1 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tipologia del lapideo — Strumentale"@it ;
+    skos:inScheme p5_1: ;
+    skos:notation "STR" ;
+    skos:prefLabel "Strumentale"@it ;
+    skos:topConceptOf p5_1: .
+
+p5_2:ala a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_lapidei_table 5.2 «Materiale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Materiale del lapideo — Alabastro"@it ;
+    skos:inScheme p5_2: ;
+    skos:notation "ALA" ;
+    skos:prefLabel "Alabastro"@it ;
+    skos:topConceptOf p5_2: .
+
+p5_2:are a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_lapidei_table 5.2 «Materiale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Materiale del lapideo — Arenaria"@it ;
+    skos:inScheme p5_2: ;
+    skos:notation "ARE" ;
+    skos:prefLabel "Arenaria"@it ;
+    skos:topConceptOf p5_2: .
+
+p5_2:bas a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_lapidei_table 5.2 «Materiale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Materiale del lapideo — Basalto"@it ;
+    skos:inScheme p5_2: ;
+    skos:notation "BAS" ;
+    skos:prefLabel "Basalto"@it ;
+    skos:topConceptOf p5_2: .
+
+p5_2:cal a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_lapidei_table 5.2 «Materiale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Materiale del lapideo — Calcare"@it ;
+    skos:inScheme p5_2: ;
+    skos:notation "CAL" ;
+    skos:prefLabel "Calcare"@it ;
+    skos:topConceptOf p5_2: .
+
+p5_2:gra a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_lapidei_table 5.2 «Materiale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Materiale del lapideo — Granito"@it ;
+    skos:inScheme p5_2: ;
+    skos:notation "GRA" ;
+    skos:prefLabel "Granito"@it ;
+    skos:topConceptOf p5_2: .
+
+p5_2:mar-marmo-bianco a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_lapidei_table 5.2 «Materiale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Materiale del lapideo — Marmo bianco"@it ;
+    skos:inScheme p5_2: ;
+    skos:notation "MAR" ;
+    skos:prefLabel "Marmo bianco"@it ;
+    skos:topConceptOf p5_2: .
+
+p5_2:mar-marmo-colorato a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_lapidei_table 5.2 «Materiale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Materiale del lapideo — Marmo colorato"@it ;
+    skos:inScheme p5_2: ;
+    skos:notation "MAR" ;
+    skos:prefLabel "Marmo colorato"@it ;
+    skos:topConceptOf p5_2: .
+
+p5_2:pan a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_lapidei_table 5.2 «Materiale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Materiale del lapideo — Panchina"@it ;
+    skos:inScheme p5_2: ;
+    skos:notation "PAN" ;
+    skos:prefLabel "Panchina"@it ;
+    skos:topConceptOf p5_2: .
+
+p5_2:tra a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_lapidei_table 5.2 «Materiale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Materiale del lapideo — Travertino"@it ;
+    skos:inScheme p5_2: ;
+    skos:notation "TRA" ;
+    skos:prefLabel "Travertino"@it ;
+    skos:topConceptOf p5_2: .
+
+p5_2:tuf a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_lapidei_table 5.2 «Materiale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Materiale del lapideo — Tufo"@it ;
+    skos:inScheme p5_2: ;
+    skos:notation "TUF" ;
+    skos:prefLabel "Tufo"@it ;
+    skos:topConceptOf p5_2: .
+
+p5_3:arc a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_lapidei_table 5.3 «Oggetto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Oggetto lapideo — Architrave"@it ;
+    skos:inScheme p5_3: ;
+    skos:notation "ARC" ;
+    skos:prefLabel "Architrave"@it ;
+    skos:topConceptOf p5_3: .
+
+p5_3:bas a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_lapidei_table 5.3 «Oggetto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Oggetto lapideo — Base di colonna"@it ;
+    skos:inScheme p5_3: ;
+    skos:notation "BAS" ;
+    skos:prefLabel "Base di colonna"@it ;
+    skos:topConceptOf p5_3: .
+
+p5_3:blo a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_lapidei_table 5.3 «Oggetto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Oggetto lapideo — Blocco squadrato"@it ;
+    skos:inScheme p5_3: ;
+    skos:notation "BLO" ;
+    skos:prefLabel "Blocco squadrato"@it ;
+    skos:topConceptOf p5_3: .
+
+p5_3:cap a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_lapidei_table 5.3 «Oggetto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Oggetto lapideo — Capitello"@it ;
+    skos:inScheme p5_3: ;
+    skos:notation "CAP" ;
+    skos:prefLabel "Capitello"@it ;
+    skos:topConceptOf p5_3: .
+
+p5_3:cip a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_lapidei_table 5.3 «Oggetto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Oggetto lapideo — Cippo"@it ;
+    skos:inScheme p5_3: ;
+    skos:notation "CIP" ;
+    skos:prefLabel "Cippo"@it ;
+    skos:topConceptOf p5_3: .
+
+p5_3:cor a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_lapidei_table 5.3 «Oggetto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Oggetto lapideo — Cornice"@it ;
+    skos:inScheme p5_3: ;
+    skos:notation "COR" ;
+    skos:prefLabel "Cornice"@it ;
+    skos:topConceptOf p5_3: .
+
+p5_3:fra a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_lapidei_table 5.3 «Oggetto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Oggetto lapideo — Frammento non determinabile"@it ;
+    skos:inScheme p5_3: ;
+    skos:notation "FRA" ;
+    skos:prefLabel "Frammento non determinabile"@it ;
+    skos:topConceptOf p5_3: .
+
+p5_3:las a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_lapidei_table 5.3 «Oggetto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Oggetto lapideo — Lastra pavimentale"@it ;
+    skos:inScheme p5_3: ;
+    skos:notation "LAS" ;
+    skos:prefLabel "Lastra pavimentale"@it ;
+    skos:topConceptOf p5_3: .
+
+p5_3:mac a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_lapidei_table 5.3 «Oggetto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Oggetto lapideo — Macina"@it ;
+    skos:inScheme p5_3: ;
+    skos:notation "MAC" ;
+    skos:prefLabel "Macina"@it ;
+    skos:topConceptOf p5_3: .
+
+p5_3:mor a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_lapidei_table 5.3 «Oggetto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Oggetto lapideo — Mortaio"@it ;
+    skos:inScheme p5_3: ;
+    skos:notation "MOR" ;
+    skos:prefLabel "Mortaio"@it ;
+    skos:topConceptOf p5_3: .
+
+p5_3:roc a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_lapidei_table 5.3 «Oggetto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Oggetto lapideo — Rocchio di colonna"@it ;
+    skos:inScheme p5_3: ;
+    skos:notation "ROC" ;
+    skos:prefLabel "Rocchio di colonna"@it ;
+    skos:topConceptOf p5_3: .
+
+p5_3:sog a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_lapidei_table 5.3 «Oggetto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Oggetto lapideo — Soglia"@it ;
+    skos:inScheme p5_3: ;
+    skos:notation "SOG" ;
+    skos:prefLabel "Soglia"@it ;
+    skos:topConceptOf p5_3: .
+
+p5_1: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_lapidei_table 5.1 «Tipologia», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p5_1:arc,
+        p5_1:dec,
+        p5_1:epi,
+        p5_1:fun,
+        p5_1:non,
+        p5_1:scu,
+        p5_1:str ;
+    skos:prefLabel "pyArchInit — Scheda Inventario Lapidei, 5.1 Tipologia"@it .
+
+p5_2: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_lapidei_table 5.2 «Materiale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p5_2:ala,
+        p5_2:are,
+        p5_2:bas,
+        p5_2:cal,
+        p5_2:gra,
+        p5_2:mar-marmo-bianco,
+        p5_2:mar-marmo-colorato,
+        p5_2:pan,
+        p5_2:tra,
+        p5_2:tuf ;
+    skos:prefLabel "pyArchInit — Scheda Inventario Lapidei, 5.2 Materiale"@it .
+
+p5_3: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), inventario_lapidei_table 5.3 «Oggetto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p5_3:arc,
+        p5_3:bas,
+        p5_3:blo,
+        p5_3:cap,
+        p5_3:cip,
+        p5_3:cor,
+        p5_3:fra,
+        p5_3:las,
+        p5_3:mac,
+        p5_3:mor,
+        p5_3:roc,
+        p5_3:sog ;
+    skos:prefLabel "pyArchInit — Scheda Inventario Lapidei, 5.3 Oggetto"@it .
+

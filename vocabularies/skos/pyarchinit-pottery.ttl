@@ -1,0 +1,1184 @@
+# pyArchInit — Scheda Ceramica (Pottery): le liste di base del thesaurus in SKOS.
+# GENERATO da tools/pyarchinit_thesaurus_to_skos.py (pyArchInit 5.21.0-alpha); non modificare a mano:
+# si rigenera dal database di pyArchInit.
+# Termini: pyArchInit, di Enzo Cocca e dei contributori, licenza GPL-2.0-or-later (vedi LICENSING.md).
+# Origin: external. I termini sono come pyArchInit li scrive; nessuna traduzione aggiunta.
+
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix p11_1: <https://w3id.org/extendedmatrix/vocab/pyarchinit/pottery/11.1/> .
+@prefix p11_12: <https://w3id.org/extendedmatrix/vocab/pyarchinit/pottery/11.12/> .
+@prefix p11_14: <https://w3id.org/extendedmatrix/vocab/pyarchinit/pottery/11.14/> .
+@prefix p11_15: <https://w3id.org/extendedmatrix/vocab/pyarchinit/pottery/11.15/> .
+@prefix p11_16: <https://w3id.org/extendedmatrix/vocab/pyarchinit/pottery/11.16/> .
+@prefix p11_2: <https://w3id.org/extendedmatrix/vocab/pyarchinit/pottery/11.2/> .
+@prefix p11_3: <https://w3id.org/extendedmatrix/vocab/pyarchinit/pottery/11.3/> .
+@prefix p11_4: <https://w3id.org/extendedmatrix/vocab/pyarchinit/pottery/11.4/> .
+@prefix p11_5: <https://w3id.org/extendedmatrix/vocab/pyarchinit/pottery/11.5/> .
+@prefix p11_6: <https://w3id.org/extendedmatrix/vocab/pyarchinit/pottery/11.6/> .
+@prefix p11_7: <https://w3id.org/extendedmatrix/vocab/pyarchinit/pottery/11.7/> .
+@prefix p11_8: <https://w3id.org/extendedmatrix/vocab/pyarchinit/pottery/11.8/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+p11_1:cw a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.1 «Impasto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Grober Ton"@de,
+        "Coarse ware fabric"@en,
+        "Impasto grossolano"@it ;
+    skos:inScheme p11_1: ;
+    skos:notation "CW" ;
+    skos:prefLabel "Grobkeramik"@de,
+        "Coarse ware"@en,
+        "Ceramica grossa"@it ;
+    skos:topConceptOf p11_1: .
+
+p11_1:fw a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.1 «Impasto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Feiner Ton"@de,
+        "Fine ware fabric"@en,
+        "Impasto fine"@it ;
+    skos:inScheme p11_1: ;
+    skos:notation "FW" ;
+    skos:prefLabel "Feinkeramik"@de,
+        "Fine ware"@en,
+        "Ceramica fine"@it ;
+    skos:topConceptOf p11_1: .
+
+p11_1:mcw a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.1 «Impasto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Mittelgrober Ton"@de,
+        "Medium coarse ware fabric"@en,
+        "Impasto medio-grossolano"@it ;
+    skos:inScheme p11_1: ;
+    skos:notation "MCW" ;
+    skos:prefLabel "Mittelgrobe Keramik"@de,
+        "Medium coarse ware"@en,
+        "Ceramica medio-grossa"@it ;
+    skos:topConceptOf p11_1: .
+
+p11_1:mfw a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.1 «Impasto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Mittelfeiner Ton"@de,
+        "Medium fine ware fabric"@en,
+        "Impasto medio-fine"@it ;
+    skos:inScheme p11_1: ;
+    skos:notation "MFW" ;
+    skos:prefLabel "Mittelfeine Keramik"@de,
+        "Medium fine ware"@en,
+        "Ceramica medio-fine"@it ;
+    skos:topConceptOf p11_1: .
+
+p11_12:amp a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.12 «Forma specifica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Amphorenform"@de,
+        "Amphora shape"@en,
+        "Forma anfora"@it ;
+    skos:inScheme p11_12: ;
+    skos:notation "AMP" ;
+    skos:prefLabel "Amphore"@de,
+        "Amphora"@en,
+        "Anfora"@it ;
+    skos:topConceptOf p11_12: .
+
+p11_12:bwl a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.12 «Forma specifica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Schalenform"@de,
+        "Bowl shape"@en,
+        "Forma ciotola"@it ;
+    skos:inScheme p11_12: ;
+    skos:notation "BWL" ;
+    skos:prefLabel "Schale"@de,
+        "Bowl"@en,
+        "Ciotola"@it ;
+    skos:topConceptOf p11_12: .
+
+p11_12:cup a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.12 «Forma specifica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tassenform"@de,
+        "Cup shape"@en,
+        "Forma tazza"@it ;
+    skos:inScheme p11_12: ;
+    skos:notation "CUP" ;
+    skos:prefLabel "Tasse"@de,
+        "Cup"@en,
+        "Tazza"@it ;
+    skos:topConceptOf p11_12: .
+
+p11_12:flk a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.12 «Forma specifica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Flaschenform"@de,
+        "Flask shape"@en,
+        "Forma fiasca"@it ;
+    skos:inScheme p11_12: ;
+    skos:notation "FLK" ;
+    skos:prefLabel "Flasche"@de,
+        "Flask"@en,
+        "Fiasca"@it ;
+    skos:topConceptOf p11_12: .
+
+p11_12:jar a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.12 «Forma specifica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Krugform"@de,
+        "Jar shape"@en,
+        "Forma giara"@it ;
+    skos:inScheme p11_12: ;
+    skos:notation "JAR" ;
+    skos:prefLabel "Krug"@de,
+        "Jar"@en,
+        "Giara"@it ;
+    skos:topConceptOf p11_12: .
+
+p11_12:jug a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.12 «Forma specifica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Kannenform"@de,
+        "Jug shape"@en,
+        "Forma brocca"@it ;
+    skos:inScheme p11_12: ;
+    skos:notation "JUG" ;
+    skos:prefLabel "Kanne"@de,
+        "Jug"@en,
+        "Brocca"@it ;
+    skos:topConceptOf p11_12: .
+
+p11_12:krt a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.12 «Forma specifica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Kraterform"@de,
+        "Krater shape"@en,
+        "Forma cratere"@it ;
+    skos:inScheme p11_12: ;
+    skos:notation "KRT" ;
+    skos:prefLabel "Krater"@de,
+        "Krater"@en,
+        "Cratere"@it ;
+    skos:topConceptOf p11_12: .
+
+p11_12:lid a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.12 «Forma specifica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Deckelform"@de,
+        "Lid shape"@en,
+        "Forma coperchio"@it ;
+    skos:inScheme p11_12: ;
+    skos:notation "LID" ;
+    skos:prefLabel "Deckel"@de,
+        "Lid"@en,
+        "Coperchio"@it ;
+    skos:topConceptOf p11_12: .
+
+p11_12:plt a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.12 «Forma specifica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Tellerform"@de,
+        "Plate shape"@en,
+        "Forma piatto"@it ;
+    skos:inScheme p11_12: ;
+    skos:notation "PLT" ;
+    skos:prefLabel "Teller"@de,
+        "Plate"@en,
+        "Piatto"@it ;
+    skos:topConceptOf p11_12: .
+
+p11_12:pth a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.12 «Forma specifica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Pithosform"@de,
+        "Pithos shape"@en,
+        "Forma pithos"@it ;
+    skos:inScheme p11_12: ;
+    skos:notation "PTH" ;
+    skos:prefLabel "Pithos"@de,
+        "Pithos"@en,
+        "Pithos"@it ;
+    skos:topConceptOf p11_12: .
+
+p11_12:spj a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.12 «Forma specifica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Krug mit Ausgussform"@de,
+        "Spouted jar shape"@en,
+        "Forma giara con beccuccio"@it ;
+    skos:inScheme p11_12: ;
+    skos:notation "SPJ" ;
+    skos:prefLabel "Krug mit Ausguss"@de,
+        "Spouted jar"@en,
+        "Giara con beccuccio"@it ;
+    skos:topConceptOf p11_12: .
+
+p11_14:applied a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.14 «Tipo decorazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Applied decoration"@en,
+        "Decorazione applicata"@it ;
+    skos:inScheme p11_14: ;
+    skos:notation "APPLIED" ;
+    skos:prefLabel "Applied"@en,
+        "Applicata"@it ;
+    skos:topConceptOf p11_14: .
+
+p11_14:banded a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.14 «Tipo decorazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Banded decoration"@en,
+        "Decorazione a bande"@it ;
+    skos:inScheme p11_14: ;
+    skos:notation "BANDED" ;
+    skos:prefLabel "Banded"@en,
+        "A bande"@it ;
+    skos:topConceptOf p11_14: .
+
+p11_14:burnished a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.14 «Tipo decorazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Burnished decoration"@en,
+        "Decorazione brunita"@it ;
+    skos:inScheme p11_14: ;
+    skos:notation "BURNISHED" ;
+    skos:prefLabel "Burnished"@en,
+        "Brunita"@it ;
+    skos:topConceptOf p11_14: .
+
+p11_14:impressed a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.14 «Tipo decorazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Impressed decoration"@en,
+        "Decorazione impressa"@it ;
+    skos:inScheme p11_14: ;
+    skos:notation "IMPRESSED" ;
+    skos:prefLabel "Impressed"@en,
+        "Impressa"@it ;
+    skos:topConceptOf p11_14: .
+
+p11_14:incised a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.14 «Tipo decorazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Incised decoration"@en,
+        "Decorazione incisa"@it ;
+    skos:inScheme p11_14: ;
+    skos:notation "INCISED" ;
+    skos:prefLabel "Incised"@en,
+        "Incisa"@it ;
+    skos:topConceptOf p11_14: .
+
+p11_14:none a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.14 «Tipo decorazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "No decoration"@en,
+        "Nessuna decorazione"@it ;
+    skos:inScheme p11_14: ;
+    skos:notation "NONE" ;
+    skos:prefLabel "None"@en,
+        "Nessuna"@it ;
+    skos:topConceptOf p11_14: .
+
+p11_14:painted a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.14 «Tipo decorazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Painted decoration"@en,
+        "Decorazione dipinta"@it ;
+    skos:inScheme p11_14: ;
+    skos:notation "PAINTED" ;
+    skos:prefLabel "Painted"@en,
+        "Dipinta"@it ;
+    skos:topConceptOf p11_14: .
+
+p11_14:slipped a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.14 «Tipo decorazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Slipped/slip decoration"@en,
+        "Decorazione a ingobbio"@it ;
+    skos:inScheme p11_14: ;
+    skos:notation "SLIPPED" ;
+    skos:prefLabel "Slipped"@en,
+        "Ingobbiata"@it ;
+    skos:topConceptOf p11_14: .
+
+p11_14:stamped a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.14 «Tipo decorazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Stamped decoration"@en,
+        "Decorazione stampigliata"@it ;
+    skos:inScheme p11_14: ;
+    skos:notation "STAMPED" ;
+    skos:prefLabel "Stamped"@en,
+        "Stampigliata"@it ;
+    skos:topConceptOf p11_14: .
+
+p11_15:abstract a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.15 «Motivo decorazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Abstract motif"@en,
+        "Motivo astratto"@it ;
+    skos:inScheme p11_15: ;
+    skos:notation "ABSTRACT" ;
+    skos:prefLabel "Abstract"@en,
+        "Astratto"@it ;
+    skos:topConceptOf p11_15: .
+
+p11_15:animal a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.15 «Motivo decorazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Animal/zoomorphic motif"@en,
+        "Motivo animale/zoomorfo"@it ;
+    skos:inScheme p11_15: ;
+    skos:notation "ANIMAL" ;
+    skos:prefLabel "Animal"@en,
+        "Animale"@it ;
+    skos:topConceptOf p11_15: .
+
+p11_15:bands a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.15 «Motivo decorazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Band motif"@en,
+        "Motivo a bande"@it ;
+    skos:inScheme p11_15: ;
+    skos:notation "BANDS" ;
+    skos:prefLabel "Bands"@en,
+        "Bande"@it ;
+    skos:topConceptOf p11_15: .
+
+p11_15:circles a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.15 «Motivo decorazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Circular motif"@en,
+        "Motivo circolare"@it ;
+    skos:inScheme p11_15: ;
+    skos:notation "CIRCLES" ;
+    skos:prefLabel "Circles"@en,
+        "Cerchi"@it ;
+    skos:topConceptOf p11_15: .
+
+p11_15:cross a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.15 «Motivo decorazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Cross/crossed motif"@en,
+        "Motivo a croce"@it ;
+    skos:inScheme p11_15: ;
+    skos:notation "CROSS" ;
+    skos:prefLabel "Cross"@en,
+        "Croci"@it ;
+    skos:topConceptOf p11_15: .
+
+p11_15:dots a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.15 «Motivo decorazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Dotted motif"@en,
+        "Motivo puntinato"@it ;
+    skos:inScheme p11_15: ;
+    skos:notation "DOTS" ;
+    skos:prefLabel "Dots"@en,
+        "Punti"@it ;
+    skos:topConceptOf p11_15: .
+
+p11_15:floral a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.15 «Motivo decorazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Floral/vegetal motif"@en,
+        "Motivo floreale/vegetale"@it ;
+    skos:inScheme p11_15: ;
+    skos:notation "FLORAL" ;
+    skos:prefLabel "Floral"@en,
+        "Floreale"@it ;
+    skos:topConceptOf p11_15: .
+
+p11_15:geometric a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.15 «Motivo decorazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Geometric motif"@en,
+        "Motivo geometrico"@it ;
+    skos:inScheme p11_15: ;
+    skos:notation "GEOMETRIC" ;
+    skos:prefLabel "Geometric"@en,
+        "Geometrico"@it ;
+    skos:topConceptOf p11_15: .
+
+p11_15:human a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.15 «Motivo decorazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Human/anthropomorphic motif"@en,
+        "Motivo umano/antropomorfo"@it ;
+    skos:inScheme p11_15: ;
+    skos:notation "HUMAN" ;
+    skos:prefLabel "Human"@en,
+        "Umano"@it ;
+    skos:topConceptOf p11_15: .
+
+p11_15:lines a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.15 «Motivo decorazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Linear motif"@en,
+        "Motivo lineare"@it ;
+    skos:inScheme p11_15: ;
+    skos:notation "LINES" ;
+    skos:prefLabel "Lines"@en,
+        "Linee"@it ;
+    skos:topConceptOf p11_15: .
+
+p11_15:triangles a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.15 «Motivo decorazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Triangular motif"@en,
+        "Motivo triangolare"@it ;
+    skos:inScheme p11_15: ;
+    skos:notation "TRIANGLES" ;
+    skos:prefLabel "Triangles"@en,
+        "Triangoli"@it ;
+    skos:topConceptOf p11_15: .
+
+p11_15:wave a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.15 «Motivo decorazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Wave/wavy motif"@en,
+        "Motivo ondulato"@it ;
+    skos:inScheme p11_15: ;
+    skos:notation "WAVE" ;
+    skos:prefLabel "Wave"@en,
+        "Onde"@it ;
+    skos:topConceptOf p11_15: .
+
+p11_15:zigzag a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.15 «Motivo decorazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Zigzag motif"@en,
+        "Motivo a zigzag"@it ;
+    skos:inScheme p11_15: ;
+    skos:notation "ZIGZAG" ;
+    skos:prefLabel "Zigzag"@en,
+        "Zigzag"@it ;
+    skos:topConceptOf p11_15: .
+
+p11_16:all a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.16 «Posizione decorazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Decoration all over"@en,
+        "Decorazione su tutta la superficie"@it ;
+    skos:inScheme p11_16: ;
+    skos:notation "ALL" ;
+    skos:prefLabel "All over"@en,
+        "Ovunque"@it ;
+    skos:topConceptOf p11_16: .
+
+p11_16:base a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.16 «Posizione decorazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Decoration on base"@en,
+        "Decorazione sul fondo"@it ;
+    skos:inScheme p11_16: ;
+    skos:notation "BASE" ;
+    skos:prefLabel "Base"@en,
+        "Fondo"@it ;
+    skos:topConceptOf p11_16: .
+
+p11_16:body a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.16 «Posizione decorazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Decoration on body"@en,
+        "Decorazione sul corpo"@it ;
+    skos:inScheme p11_16: ;
+    skos:notation "BODY" ;
+    skos:prefLabel "Body"@en,
+        "Corpo"@it ;
+    skos:topConceptOf p11_16: .
+
+p11_16:ext a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.16 «Posizione decorazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Decoration on external surface"@en,
+        "Decorazione superficie esterna"@it ;
+    skos:inScheme p11_16: ;
+    skos:notation "EXT" ;
+    skos:prefLabel "External"@en,
+        "Esterna"@it ;
+    skos:topConceptOf p11_16: .
+
+p11_16:handle a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.16 «Posizione decorazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Decoration on handle"@en,
+        "Decorazione sull'ansa"@it ;
+    skos:inScheme p11_16: ;
+    skos:notation "HANDLE" ;
+    skos:prefLabel "Handle"@en,
+        "Ansa"@it ;
+    skos:topConceptOf p11_16: .
+
+p11_16:int a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.16 «Posizione decorazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Decoration on internal surface"@en,
+        "Decorazione superficie interna"@it ;
+    skos:inScheme p11_16: ;
+    skos:notation "INT" ;
+    skos:prefLabel "Internal"@en,
+        "Interna"@it ;
+    skos:topConceptOf p11_16: .
+
+p11_16:neck a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.16 «Posizione decorazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Decoration on neck"@en,
+        "Decorazione sul collo"@it ;
+    skos:inScheme p11_16: ;
+    skos:notation "NECK" ;
+    skos:prefLabel "Neck"@en,
+        "Collo"@it ;
+    skos:topConceptOf p11_16: .
+
+p11_16:rim a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.16 «Posizione decorazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Decoration on rim"@en,
+        "Decorazione sull'orlo"@it ;
+    skos:inScheme p11_16: ;
+    skos:notation "RIM" ;
+    skos:prefLabel "Rim"@en,
+        "Orlo"@it ;
+    skos:topConceptOf p11_16: .
+
+p11_16:shoulder a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.16 «Posizione decorazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Decoration on shoulder"@en,
+        "Decorazione sulla spalla"@it ;
+    skos:inScheme p11_16: ;
+    skos:notation "SHOULDER" ;
+    skos:prefLabel "Shoulder"@en,
+        "Spalla"@it ;
+    skos:topConceptOf p11_16: .
+
+p11_2:25-50 a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.2 «Percentuale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "25 bis 50% erhalten"@de,
+        "25 to 50% preserved"@en,
+        "Conservato tra 25% e 50%"@it ;
+    skos:inScheme p11_2: ;
+    skos:notation "25-50" ;
+    skos:prefLabel "25-50%"@de,
+        "25-50%"@en,
+        "25-50%"@it ;
+    skos:topConceptOf p11_2: .
+
+p11_2:5 a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.2 «Percentuale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Weniger als 5% erhalten"@de,
+        "Less than 5% preserved"@en,
+        "Conservato meno del 5%"@it ;
+    skos:inScheme p11_2: ;
+    skos:notation "<5" ;
+    skos:prefLabel "<5%"@de,
+        "<5%"@en,
+        "<5%"@it ;
+    skos:topConceptOf p11_2: .
+
+p11_2:5-25 a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.2 «Percentuale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "5 bis 25% erhalten"@de,
+        "5 to 25% preserved"@en,
+        "Conservato tra 5% e 25%"@it ;
+    skos:inScheme p11_2: ;
+    skos:notation "5-25" ;
+    skos:prefLabel "5-25%"@de,
+        "5-25%"@en,
+        "5-25%"@it ;
+    skos:topConceptOf p11_2: .
+
+p11_2:50 a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.2 «Percentuale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Mehr als 50% erhalten"@de,
+        "More than 50% preserved"@en,
+        "Conservato oltre il 50%"@it ;
+    skos:inScheme p11_2: ;
+    skos:notation ">50" ;
+    skos:prefLabel ">50%"@de,
+        ">50%"@en,
+        ">50%"@it ;
+    skos:topConceptOf p11_2: .
+
+p11_3:cer a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.3 «Materiale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Keramisches Material"@de,
+        "Ceramic material"@en,
+        "Materiale ceramico"@it ;
+    skos:inScheme p11_3: ;
+    skos:notation "CER" ;
+    skos:prefLabel "Keramik"@de,
+        "Ceramic"@en,
+        "Ceramica"@it ;
+    skos:topConceptOf p11_3: .
+
+p11_3:stn a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.3 «Materiale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Steinmaterial"@de,
+        "Stone material"@en,
+        "Materiale litico"@it ;
+    skos:inScheme p11_3: ;
+    skos:notation "STN" ;
+    skos:prefLabel "Stein"@de,
+        "Stone"@en,
+        "Pietra"@it ;
+    skos:topConceptOf p11_3: .
+
+p11_4:cls a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.4 «Forma», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Geschlossene Form"@de,
+        "Closed form"@en,
+        "Forma chiusa"@it ;
+    skos:inScheme p11_4: ;
+    skos:notation "CLS" ;
+    skos:prefLabel "Geschlossen"@de,
+        "Closed"@en,
+        "Chiusa"@it ;
+    skos:topConceptOf p11_4: .
+
+p11_4:opn a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.4 «Forma», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Offene Form"@de,
+        "Open form"@en,
+        "Forma aperta"@it ;
+    skos:inScheme p11_4: ;
+    skos:notation "OPN" ;
+    skos:prefLabel "Offen"@de,
+        "Open"@en,
+        "Aperta"@it ;
+    skos:topConceptOf p11_4: .
+
+p11_4:und a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.4 «Forma», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Unbestimmbare Form"@de,
+        "Undeterminable form"@en,
+        "Forma indeterminabile"@it ;
+    skos:inScheme p11_4: ;
+    skos:notation "UND" ;
+    skos:prefLabel "Unbestimmbar"@de,
+        "Undeterminable"@en,
+        "Indeterminabile"@it ;
+    skos:topConceptOf p11_4: .
+
+p11_5:bse a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.5 «Forma specifica (parte)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Bodenfragment"@de,
+        "Base fragment"@en,
+        "Frammento di fondo"@it ;
+    skos:inScheme p11_5: ;
+    skos:notation "BSE" ;
+    skos:prefLabel "Boden"@de,
+        "Base"@en,
+        "Fondo"@it ;
+    skos:topConceptOf p11_5: .
+
+p11_5:ftd a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.5 «Forma specifica (parte)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Fussfragment"@de,
+        "Foot fragment"@en,
+        "Frammento di piede"@it ;
+    skos:inScheme p11_5: ;
+    skos:notation "FTD" ;
+    skos:prefLabel "Fuss"@de,
+        "Foot"@en,
+        "Piede"@it ;
+    skos:topConceptOf p11_5: .
+
+p11_5:hdl a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.5 «Forma specifica (parte)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Henkelfragment"@de,
+        "Handle fragment"@en,
+        "Frammento di ansa"@it ;
+    skos:inScheme p11_5: ;
+    skos:notation "HDL" ;
+    skos:prefLabel "Henkel"@de,
+        "Handle"@en,
+        "Ansa"@it ;
+    skos:topConceptOf p11_5: .
+
+p11_5:lip a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.5 «Forma specifica (parte)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Lippenfragment"@de,
+        "Lip fragment"@en,
+        "Frammento di labbro"@it ;
+    skos:inScheme p11_5: ;
+    skos:notation "LIP" ;
+    skos:prefLabel "Lippe"@de,
+        "Lip"@en,
+        "Labbro"@it ;
+    skos:topConceptOf p11_5: .
+
+p11_5:nck a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.5 «Forma specifica (parte)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Halsfragment"@de,
+        "Neck fragment"@en,
+        "Frammento di collo"@it ;
+    skos:inScheme p11_5: ;
+    skos:notation "NCK" ;
+    skos:prefLabel "Hals"@de,
+        "Neck"@en,
+        "Collo"@it ;
+    skos:topConceptOf p11_5: .
+
+p11_5:rim a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.5 «Forma specifica (parte)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Randfragment"@de,
+        "Rim fragment"@en,
+        "Frammento di orlo"@it ;
+    skos:inScheme p11_5: ;
+    skos:notation "RIM" ;
+    skos:prefLabel "Rand"@de,
+        "Rim"@en,
+        "Orlo"@it ;
+    skos:topConceptOf p11_5: .
+
+p11_5:spt a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.5 «Forma specifica (parte)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Ausgussfragment"@de,
+        "Spout fragment"@en,
+        "Frammento di beccuccio"@it ;
+    skos:inScheme p11_5: ;
+    skos:notation "SPT" ;
+    skos:prefLabel "Ausguss"@de,
+        "Spout"@en,
+        "Beccuccio"@it ;
+    skos:topConceptOf p11_5: .
+
+p11_5:wll a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.5 «Forma specifica (parte)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Wandungsfragment"@de,
+        "Wall fragment"@en,
+        "Frammento di parete"@it ;
+    skos:inScheme p11_5: ;
+    skos:notation "WLL" ;
+    skos:prefLabel "Wandung"@de,
+        "Wall"@en,
+        "Parete"@it ;
+    skos:topConceptOf p11_5: .
+
+p11_6:cs a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.6 «Tipo ceramica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Grobe Ware"@de,
+        "Coarse ware"@en,
+        "Ceramica grossa"@it ;
+    skos:inScheme p11_6: ;
+    skos:notation "CS" ;
+    skos:prefLabel "Grob"@de,
+        "Coarse"@en,
+        "Grossa"@it ;
+    skos:topConceptOf p11_6: .
+
+p11_6:fn a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.6 «Tipo ceramica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Feine Ware"@de,
+        "Fine ware"@en,
+        "Ceramica fine"@it ;
+    skos:inScheme p11_6: ;
+    skos:notation "FN" ;
+    skos:prefLabel "Fein"@de,
+        "Fine"@en,
+        "Fine"@it ;
+    skos:topConceptOf p11_6: .
+
+p11_6:md a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.6 «Tipo ceramica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Mittlere Ware"@de,
+        "Medium ware"@en,
+        "Ceramica media"@it ;
+    skos:inScheme p11_6: ;
+    skos:notation "MD" ;
+    skos:prefLabel "Mittel"@de,
+        "Medium"@en,
+        "Media"@it ;
+    skos:topConceptOf p11_6: .
+
+p11_7:10r5-6 a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.7 «Colore Munsell», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p11_7: ;
+    skos:notation "10R5/6" ;
+    skos:prefLabel "10R 5/6 Rot"@de,
+        "10R 5/6 Red"@en,
+        "10R 5/6 Rosso"@it ;
+    skos:topConceptOf p11_7: .
+
+p11_7:10yr6-3 a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.7 «Colore Munsell», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p11_7: ;
+    skos:notation "10YR6/3" ;
+    skos:prefLabel "10YR 6/3 Pale brown"@en ;
+    skos:topConceptOf p11_7: .
+
+p11_7:10yr8-2 a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.7 «Colore Munsell», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p11_7: ;
+    skos:notation "10YR8/2" ;
+    skos:prefLabel "10YR 8/2 Sehr hellbraun"@de,
+        "10YR 8/2 Very pale brown"@en,
+        "10YR 8/2 Marrone molto pallido"@it ;
+    skos:topConceptOf p11_7: .
+
+p11_7:2-5y7-2 a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.7 «Colore Munsell», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p11_7: ;
+    skos:notation "2.5Y7/2" ;
+    skos:prefLabel "2.5Y 7/2 Light gray"@en ;
+    skos:topConceptOf p11_7: .
+
+p11_7:2-5yr5-6 a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.7 «Colore Munsell», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p11_7: ;
+    skos:notation "2.5YR5/6" ;
+    skos:prefLabel "2.5YR 5/6 Rot"@de,
+        "2.5YR 5/6 Red"@en,
+        "2.5YR 5/6 Rosso"@it ;
+    skos:topConceptOf p11_7: .
+
+p11_7:5yr5-4 a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.7 «Colore Munsell», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p11_7: ;
+    skos:notation "5YR5/4" ;
+    skos:prefLabel "5YR 5/4 Reddish brown"@en ;
+    skos:topConceptOf p11_7: .
+
+p11_7:5yr6-6 a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.7 «Colore Munsell», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p11_7: ;
+    skos:notation "5YR6/6" ;
+    skos:prefLabel "5YR 6/6 Rötlichgelb"@de,
+        "5YR 6/6 Reddish yellow"@en,
+        "5YR 6/6 Giallo rossastro"@it ;
+    skos:topConceptOf p11_7: .
+
+p11_7:7-5yr6-4 a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.7 «Colore Munsell», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p11_7: ;
+    skos:notation "7.5YR6/4" ;
+    skos:prefLabel "7.5YR 6/4 Light brown"@en ;
+    skos:topConceptOf p11_7: .
+
+p11_7:7-5yr7-4 a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.7 «Colore Munsell», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p11_7: ;
+    skos:notation "7.5YR7/4" ;
+    skos:prefLabel "7.5YR 7/4 Rosa"@de,
+        "7.5YR 7/4 Pink"@en,
+        "7.5YR 7/4 Rosa"@it ;
+    skos:topConceptOf p11_7: .
+
+p11_7:gley1-5-n a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.7 «Colore Munsell», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p11_7: ;
+    skos:notation "GLEY1-5/N" ;
+    skos:prefLabel "GLEY1 5/N Gray"@en ;
+    skos:topConceptOf p11_7: .
+
+p11_8:bff a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.8 «Trattamento superficie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Buff-Oberfläche"@de,
+        "Buff surface"@en,
+        "Superficie buff"@it ;
+    skos:inScheme p11_8: ;
+    skos:notation "BFF" ;
+    skos:prefLabel "Buff"@de,
+        "Buff"@en,
+        "Buff"@it ;
+    skos:topConceptOf p11_8: .
+
+p11_8:brs a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.8 «Trattamento superficie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Brauner Überzug Oberflächenbehandlung"@de,
+        "Brown slipped surface treatment"@en,
+        "Trattamento superficie ingobbio marrone"@it ;
+    skos:inScheme p11_8: ;
+    skos:notation "BRS" ;
+    skos:prefLabel "Brauner Überzug"@de,
+        "Brown slipped"@en,
+        "Ingobbio marrone"@it ;
+    skos:topConceptOf p11_8: .
+
+p11_8:bs a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.8 «Trattamento superficie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Schwarzer Überzug Oberflächenbehandlung"@de,
+        "Black slipped surface treatment"@en,
+        "Trattamento superficie ingobbio nero"@it ;
+    skos:inScheme p11_8: ;
+    skos:notation "BS" ;
+    skos:prefLabel "Schwarzer Überzug"@de,
+        "Black slipped"@en,
+        "Ingobbio nero"@it ;
+    skos:topConceptOf p11_8: .
+
+p11_8:bsh a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.8 «Trattamento superficie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Geglättete Oberfläche"@de,
+        "Burnished surface"@en,
+        "Superficie brunita"@it ;
+    skos:inScheme p11_8: ;
+    skos:notation "BSH" ;
+    skos:prefLabel "Geglättet"@de,
+        "Burnished"@en,
+        "Brunita"@it ;
+    skos:topConceptOf p11_8: .
+
+p11_8:glz a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.8 «Trattamento superficie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Glasierte Oberfläche"@de,
+        "Glazed surface"@en,
+        "Superficie invetriata"@it ;
+    skos:inScheme p11_8: ;
+    skos:notation "GLZ" ;
+    skos:prefLabel "Glasiert"@de,
+        "Glazed"@en,
+        "Invetriata"@it ;
+    skos:topConceptOf p11_8: .
+
+p11_8:gs a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.8 «Trattamento superficie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Grauer Überzug Oberflächenbehandlung"@de,
+        "Gray slipped surface treatment"@en,
+        "Trattamento superficie ingobbio grigio"@it ;
+    skos:inScheme p11_8: ;
+    skos:notation "GS" ;
+    skos:prefLabel "Grauer Überzug"@de,
+        "Gray slipped"@en,
+        "Ingobbio grigio"@it ;
+    skos:topConceptOf p11_8: .
+
+p11_8:non a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.8 «Trattamento superficie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Keine Oberflächenbehandlung"@de,
+        "No surface treatment"@en,
+        "Nessun trattamento superficiale"@it ;
+    skos:inScheme p11_8: ;
+    skos:notation "NON" ;
+    skos:prefLabel "Keine"@de,
+        "None"@en,
+        "Nessuno"@it ;
+    skos:topConceptOf p11_8: .
+
+p11_8:plh a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.8 «Trattamento superficie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Polierte Oberfläche"@de,
+        "Polished surface"@en,
+        "Superficie levigata"@it ;
+    skos:inScheme p11_8: ;
+    skos:notation "PLH" ;
+    skos:prefLabel "Poliert"@de,
+        "Polished"@en,
+        "Levigata"@it ;
+    skos:topConceptOf p11_8: .
+
+p11_8:rbs a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.8 «Trattamento superficie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Rotbrauner Überzug Oberflächenbehandlung"@de,
+        "Reddish brown slipped surface treatment"@en,
+        "Trattamento superficie ingobbio marrone rossastro"@it ;
+    skos:inScheme p11_8: ;
+    skos:notation "RBS" ;
+    skos:prefLabel "Rotbrauner Überzug"@de,
+        "Reddish brown slipped"@en,
+        "Ingobbio marrone rossastro"@it ;
+    skos:topConceptOf p11_8: .
+
+p11_8:slb a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.8 «Trattamento superficie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Black slip coating"@en,
+        "Rivestimento a ingobbio nero"@it ;
+    skos:inScheme p11_8: ;
+    skos:notation "SLB" ;
+    skos:prefLabel "Slipped black"@en,
+        "Ingobbio nero"@it ;
+    skos:topConceptOf p11_8: .
+
+p11_8:slr a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.8 «Trattamento superficie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Roter Slip-Überzug"@de,
+        "Red slip coating"@en,
+        "Rivestimento a ingobbio rosso"@it ;
+    skos:inScheme p11_8: ;
+    skos:notation "SLR" ;
+    skos:prefLabel "Roter Überzug"@de,
+        "Slipped red"@en,
+        "Ingobbio rosso"@it ;
+    skos:topConceptOf p11_8: .
+
+p11_8:slw a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.8 «Trattamento superficie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "White slip coating"@en,
+        "Rivestimento a ingobbio bianco"@it ;
+    skos:inScheme p11_8: ;
+    skos:notation "SLW" ;
+    skos:prefLabel "Slipped white"@en,
+        "Ingobbio bianco"@it ;
+    skos:topConceptOf p11_8: .
+
+p11_8:smt a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.8 «Trattamento superficie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Verstrichene Oberfläche"@de,
+        "Smoothed surface"@en,
+        "Superficie lisciata"@it ;
+    skos:inScheme p11_8: ;
+    skos:notation "SMT" ;
+    skos:prefLabel "Verstrichen"@de,
+        "Smoothed"@en,
+        "Lisciata"@it ;
+    skos:topConceptOf p11_8: .
+
+p11_8:ws a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.8 «Trattamento superficie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Weißer Überzug Oberflächenbehandlung"@de,
+        "White slipped surface treatment"@en,
+        "Trattamento superficie ingobbio bianco"@it ;
+    skos:inScheme p11_8: ;
+    skos:notation "WS" ;
+    skos:prefLabel "Weißer Überzug"@de,
+        "White slipped"@en,
+        "Ingobbio bianco"@it ;
+    skos:topConceptOf p11_8: .
+
+p11_8:wsh a skos:Concept ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.8 «Trattamento superficie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Washed surface"@en,
+        "Superficie lavata"@it ;
+    skos:inScheme p11_8: ;
+    skos:notation "WSH" ;
+    skos:prefLabel "Washed"@en,
+        "Lavata"@it ;
+    skos:topConceptOf p11_8: .
+
+p11_3: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.3 «Materiale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p11_3:cer,
+        p11_3:stn ;
+    skos:prefLabel "pyArchInit — Scheda Ceramica (Pottery), 11.3 Materiale"@it .
+
+p11_4: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.4 «Forma», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p11_4:cls,
+        p11_4:opn,
+        p11_4:und ;
+    skos:prefLabel "pyArchInit — Scheda Ceramica (Pottery), 11.4 Forma"@it .
+
+p11_6: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.6 «Tipo ceramica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p11_6:cs,
+        p11_6:fn,
+        p11_6:md ;
+    skos:prefLabel "pyArchInit — Scheda Ceramica (Pottery), 11.6 Tipo ceramica"@it .
+
+p11_1: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.1 «Impasto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p11_1:cw,
+        p11_1:fw,
+        p11_1:mcw,
+        p11_1:mfw ;
+    skos:prefLabel "pyArchInit — Scheda Ceramica (Pottery), 11.1 Impasto"@it .
+
+p11_2: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.2 «Percentuale», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p11_2:25-50,
+        p11_2:5,
+        p11_2:5-25,
+        p11_2:50 ;
+    skos:prefLabel "pyArchInit — Scheda Ceramica (Pottery), 11.2 Percentuale"@it .
+
+p11_5: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.5 «Forma specifica (parte)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p11_5:bse,
+        p11_5:ftd,
+        p11_5:hdl,
+        p11_5:lip,
+        p11_5:nck,
+        p11_5:rim,
+        p11_5:spt,
+        p11_5:wll ;
+    skos:prefLabel "pyArchInit — Scheda Ceramica (Pottery), 11.5 Forma specifica (parte)"@it .
+
+p11_14: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.14 «Tipo decorazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p11_14:applied,
+        p11_14:banded,
+        p11_14:burnished,
+        p11_14:impressed,
+        p11_14:incised,
+        p11_14:none,
+        p11_14:painted,
+        p11_14:slipped,
+        p11_14:stamped ;
+    skos:prefLabel "pyArchInit — Scheda Ceramica (Pottery), 11.14 Tipo decorazione"@it .
+
+p11_16: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.16 «Posizione decorazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p11_16:all,
+        p11_16:base,
+        p11_16:body,
+        p11_16:ext,
+        p11_16:handle,
+        p11_16:int,
+        p11_16:neck,
+        p11_16:rim,
+        p11_16:shoulder ;
+    skos:prefLabel "pyArchInit — Scheda Ceramica (Pottery), 11.16 Posizione decorazione"@it .
+
+p11_7: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.7 «Colore Munsell», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:definition "Munsell-Farbe"@de,
+        "Munsell color"@en,
+        "Colore Munsell"@it ;
+    skos:hasTopConcept p11_7:10r5-6,
+        p11_7:10yr6-3,
+        p11_7:10yr8-2,
+        p11_7:2-5y7-2,
+        p11_7:2-5yr5-6,
+        p11_7:5yr5-4,
+        p11_7:5yr6-6,
+        p11_7:7-5yr6-4,
+        p11_7:7-5yr7-4,
+        p11_7:gley1-5-n ;
+    skos:prefLabel "pyArchInit — Scheda Ceramica (Pottery), 11.7 Colore Munsell"@it .
+
+p11_12: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.12 «Forma specifica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p11_12:amp,
+        p11_12:bwl,
+        p11_12:cup,
+        p11_12:flk,
+        p11_12:jar,
+        p11_12:jug,
+        p11_12:krt,
+        p11_12:lid,
+        p11_12:plt,
+        p11_12:pth,
+        p11_12:spj ;
+    skos:prefLabel "pyArchInit — Scheda Ceramica (Pottery), 11.12 Forma specifica"@it .
+
+p11_15: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.15 «Motivo decorazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p11_15:abstract,
+        p11_15:animal,
+        p11_15:bands,
+        p11_15:circles,
+        p11_15:cross,
+        p11_15:dots,
+        p11_15:floral,
+        p11_15:geometric,
+        p11_15:human,
+        p11_15:lines,
+        p11_15:triangles,
+        p11_15:wave,
+        p11_15:zigzag ;
+    skos:prefLabel "pyArchInit — Scheda Ceramica (Pottery), 11.15 Motivo decorazione"@it .
+
+p11_8: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), Pottery 11.8 «Trattamento superficie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.21.0-alpha" ;
+    skos:hasTopConcept p11_8:bff,
+        p11_8:brs,
+        p11_8:bs,
+        p11_8:bsh,
+        p11_8:glz,
+        p11_8:gs,
+        p11_8:non,
+        p11_8:plh,
+        p11_8:rbs,
+        p11_8:slb,
+        p11_8:slr,
+        p11_8:slw,
+        p11_8:smt,
+        p11_8:ws,
+        p11_8:wsh ;
+    skos:prefLabel "pyArchInit — Scheda Ceramica (Pottery), 11.8 Trattamento superficie"@it .
+
