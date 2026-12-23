@@ -48,7 +48,7 @@ _GRAPH_KEYS = {
     "verdict", "node_type", "node_types", "edge_type", "direction", "qualia",
     "property_name", "attaches_to", "target", "note", "blocked_on",
     "accepts", "where", "sub_epoch_of", "find", "concept_scheme",
-    "fallback_property", "row_element",
+    "fallback_property", "row_element", "among", "per_record",
 }
 _ANCHOR_KEYS = {"node_type", "edge_type", "direction", "where", "scope", "match", "note"}
 _CELL_KEYS = {"field", "block", "block_labels", "rows", "w", "label", "rotated", "style"}
@@ -101,6 +101,8 @@ def _graph(doc: Any, where: str) -> GraphBinding:
         fallback_property=doc.get("fallback_property"),
         row_element=rows[0],
         row_element_from=rows[1],
+        among={str(k): str(v) for k, v in (doc.get("among") or {}).items()},
+        per_record=bool(doc.get("per_record", False)),
     )
 
 

@@ -183,6 +183,9 @@ def _visual(t: Template) -> Dict[str, Any]:
 #   $node            the node this step finds or creates (see `resolve`)
 #   $prop            the PropertyNode this step mints
 #   $field.<id>.prop the PropertyNode minted by ANOTHER field's entry
+#   $field.<id>.node the node ANOTHER field's entry finds or creates
+#   $field.<id>.items the units ANOTHER (edge) field's entry cites
+#   $among           the first node of `among`, where a node not found is created
 #   $anchor.<name>   something the definition names and does not define
 #
 # `when: created` on a step = emit it only if `resolve` created the node rather
@@ -300,6 +303,12 @@ class _Ctx:
         where = (f.graph.attaches_to or "self") if f.graph else "self"
         if where == "self":
             return "$unit", []
+        if where.startswith("field:"):
+            # SPEC §2.4 (E.D., 23 Dec 2026): the box hangs on the node ANOTHER
+            # box finds or creates — the bag's counts on the bag CONTENITORE
+            # names, not on the unit
+            fid = where.split(":", 1)[1]
+            return f"$field.{fid}.node", [fid]
         if where.startswith("property:"):
             name = where.split(":", 1)[1]
             fid = self.property_fields.get(name)
@@ -731,8 +740,23 @@ def _entry(ctx: _Ctx, f: Field) -> Dict[str, Any]:
                 node["data"] = dict(g.where)
             if g.sub_epoch_of:
                 find["sub_epoch_of"] = f"$field.{g.sub_epoch_of}.node"
+            among_of = g.among.get("of") if g.among else None
+            if g.among:
+                # SPEC §2.4 `among`: found only among the nodes that reach the
+                # unit (or the units of the box `of`) by that edge — the bag
+                # among the unit's bags, or among the bags of the find's units
+                find["among"] = {"edge_type": g.among["edge_type"], "source": "$node",
+                                 "target": f"$field.{among_of}.items" if among_of else anchor}
             resolve = {"$node": {"find": find, "create": True}}
             steps = [{"emit": {"op": "add_node", "node": node}, "when": "created"}]
+            if among_of:
+                # created where it is looked for: `$among` = the first of the
+                # units of that box
+                ctx.edge(g.among["edge_type"], where, ({target["class"]}, None))
+                steps.append({"emit": {"op": "add_edge", "edge_type": g.among["edge_type"],
+                                       "source": "$node", "target": "$among"},
+                              "when": "created"})
+                after = after + [among_of]
             if g.sub_epoch_of:
                 parent = f"$field.{g.sub_epoch_of}.node"
                 ctx.edge("has_sub_epoch", where, (ctx.classes(parent), {target["class"]}))
@@ -751,6 +775,12 @@ def _entry(ctx: _Ctx, f: Field) -> Dict[str, Any]:
             out["where"] = dict(g.where)
         if g.sub_epoch_of:
             out["sub_epoch_of"] = g.sub_epoch_of
+        if g.among:
+            out["among"] = {"edge_type": g.among["edge_type"], "of": g.among.get("of") or "self"}
+        if g.per_record:
+            # another value is another record of the same unit: the box does
+            # not remove the nodes the other records named
+            out["per_record"] = True
 
     elif v == "edge":
         src, dst = (anchor, "$item") if g.direction == "outgoing" else ("$item", anchor)

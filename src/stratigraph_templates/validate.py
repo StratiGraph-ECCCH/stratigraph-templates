@@ -416,6 +416,7 @@ def _check_graph(t: Template, reg: Registry, problems: List[Problem], draft: boo
             if bad:
                 problems.append(Problem(where, f"graph.find: {bad}; a reference is found by "
                                                "'name' or 'url'"))
+        _check_among(t, reg, f, g, where, problems)
     for name, a in t.anchors.items():
         where = f"anchor '{name}'"
         if a.node_type not in reg.node_types:
@@ -680,3 +681,54 @@ def blocked_fields(t: Template) -> List[str]:
 def draft_undecided(t: Template) -> List[str]:
     """Fields whose binding a person has still to decide (`verdict: undecided`)."""
     return [f.id for f in t.fields if f.graph and f.graph.verdict == DRAFT_VERDICT]
+
+
+#: the field types that cite UNITS (an `edge` box towards other units)
+_UNIT_REF_TYPES = ("unit_ref_list",)
+
+
+def _check_among(t, reg, f, g, where: str, problems: List[Problem]) -> None:
+    """SPEC §2.4 `among`, `per_record` and `attaches_to: field:<id>` (E.D.,
+    23 Dec 2026, the bag is a node): where a node is looked for, and a box
+    that hangs on the node ANOTHER box names."""
+    if g.among:
+        if g.verdict != "node":
+            problems.append(Problem(where, "graph.among is for a 'node' verdict: it says among "
+                                           "which nodes the box's node is found"))
+        edge = g.among.get("edge_type")
+        extra = sorted(set(g.among) - {"edge_type", "of"})
+        if extra:
+            problems.append(Problem(where, f"graph.among: unknown key(s) {extra}; allowed: "
+                                           "edge_type, of"))
+        if not edge or edge not in reg.edge_types:
+            problems.append(Problem(where, f"graph.among edge type '{edge}' is not declared by "
+                                           f"s3Dgraphy (connections datamodel "
+                                           f"{reg.connections_version})"))
+        of = g.among.get("of")
+        if of is None:
+            if edge != g.edge_type or g.direction != "incoming":
+                problems.append(Problem(where, "graph.among without 'of' names the box's own edge "
+                                               "(incoming: the node reaches the unit by it)"))
+        else:
+            other = next((x for x in t.fields if x.id == of), None)
+            if other is None or other.id == f.id or other.type not in _UNIT_REF_TYPES \
+                    or not other.graph or other.graph.verdict != "edge":
+                problems.append(Problem(where, f"graph.among.of '{of}' is not a box citing units "
+                                               "(an 'edge' verdict on a unit_ref_list)"))
+    if g.per_record and (not g.among or g.among.get("of") is not None):
+        problems.append(Problem(where, "graph.per_record is for a 'node' box found among the "
+                                       "unit's own nodes (graph.among without 'of'): another "
+                                       "value is another record of the same unit"))
+    if g.per_record and (f.repeatable or f.type in _ROW_LIST_TYPES):
+        problems.append(Problem(where, "graph.per_record: a record names ONE node"))
+    target = g.attaches_to or "self"
+    if target.startswith("field:"):
+        fid = target.split(":", 1)[1]
+        other = next((x for x in t.fields if x.id == fid), None)
+        if other is None or other.id == f.id:
+            problems.append(Problem(where, f"attaches_to '{target}' names no field of this "
+                                           "definition"))
+        elif not other.graph or other.graph.verdict != "node" or other.repeatable \
+                or other.type in _ROW_LIST_TYPES:
+            problems.append(Problem(where, f"attaches_to '{target}' names a box that writes no "
+                                           "node, or more than one: a box hangs on ONE node"))

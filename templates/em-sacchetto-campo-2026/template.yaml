@@ -1,38 +1,45 @@
-# Extended Matrix — SACCHETTO: i reperti di un'unità contati per contenitore,
+# Extended Matrix — SACCHETTO: i reperti di un'unità contati per sacchetto,
 # classe e parte, sulla logica della Tabella Materiali ICCD (TMA), 2026.
 #
-# Decisione di E.D., 15 dic 2026, ore 15:25 (MICRO-DM1, decisione 2): il
-# sacchetto NON è un tipo di nodo — documenta l'unità, non ha una storia sua.
-# Questa scheda è ATTACCATA ALL'UNITÀ: una registrazione per unità e
-# contenitore, con i conteggi per classe e per parte (orli, fondi, pareti…).
-# Ogni riga è una PropertyNode `finds_count` dell'unità (s3Dgraphy
-# em_qualia_types 1.6.27) con data.container, data.find_class, data.find_part
-# (node datamodel 1.6.75). Un pezzo notevole che esce dal sacchetto si
-# registra con em-reperto-campo-2026 (DAL SACCHETTO).
+# Decisione di E.D., 23 dic 2026 (MICRO «il sacchetto diventa un nodo», che
+# sostituisce la decisione 2 del MICRO-DM1 del 15 dic): il sacchetto È un nodo,
+# FindsBagNode (s3Dgraphy 1.6.0.dev233, node datamodel 1.6.84, sigla BAG). Sul
+# campo il sacchetto è un oggetto: ha un cartellino, si fotografa, viaggia,
+# finisce in una cassa — e a una cosa che non è un nodo non si collega niente.
 #
-# LA CASELLA CONTENITORE si scrive una volta e arriva su OGNI RIGA dei
-# conteggi: `row_element: {container: {from_field: contenitore}}` (SPEC §2.4,
-# MICRO-DM3), cioè data.container su ogni PropertyNode `finds_count`, come fa
-# s3dgraphy.sampling.add_count (chiave finds_count@container|class|part).
+# LA SCHEDA SCRIVE SUL NODO SACCHETTO. La si apre dall'unità (la chiave resta
+# località, area, US): la casella CONTENITORE nomina il sacchetto, che si trova
+# fra i sacchetti di QUELL'unità (`among`, SPEC §2.4) o si crea `collected_from`
+# l'unità; i CONTEGGI per classe e parte e le OSSERVAZIONI sono proprietà del
+# sacchetto (`attaches_to: field:contenitore`), non più dell'unità. Un'unità ha
+# più sacchetti: ogni sacchetto è un record della stessa scheda (`per_record`),
+# e scriverne uno non tocca gli altri. Il nome del nodo è il numero scritto sul
+# cartellino, come lo scrive l'utente («P031», «Sacchetto 7/B»), come
+# s3dgraphy.sampling.add_bag. Un pezzo notevole che esce dal sacchetto si
+# registra con em-reperto-campo-2026 (DAL SACCHETTO, l'arco taken_out_of).
 #
 # 1.0.0 (2026-12-15, MICRO-DM1) = la prima lettura.
-# 1.1.0 (2026-12-15, MICRO-DM3 punto 3) = CONTENITORE da `none` con
-# `blocked_on` a verdetto pieno: il compilatore copia un campo del record come
-# row_element sulle righe di una tabella ripetuta. MINOR: un record 1.0.0 si
-# rilegge uguale, e il contenitore che la 1.0.0 lasciava fuori ora atterra.
+# 1.1.0 (2026-12-15, MICRO-DM3 punto 3) = CONTENITORE come data.container su
+# ogni riga di conteggio (`row_element: {container: {from_field: ...}}`).
+# 1.2.0 (2026-12-23, MICRO «il sacchetto nodo in StratiField») = il sacchetto
+# è un nodo: CONTENITORE da `property` a `node` (FindsBagNode, collected_from
+# l'unità), conteggi e osservazioni sul sacchetto, nessun data.container.
+# MINOR: le caselle, i loro tipi e i valori di un record 1.1.0 restano gli
+# stessi e si rileggono uguali; cambia dove atterrano, e una stanza scritta con
+# la 1.1.0 si porta al modello nuovo con s3dgraphy.api.migrate_bags.
 
 template:
   id: em-sacchetto-campo-2026
-  version: "1.1.0"
+  version: "1.2.0"
   standard:
     authority: "Extended Matrix"
     code: "TMA-CAMPO"
     version: "2026"
     kind: field_model
     title:
-      it: "Sacchetto — conteggio dei reperti di un'unità per contenitore (logica ICCD TMA)"
-      en: "Bag — finds of a unit counted by container (the logic of ICCD TMA)"
-    source: "Logica della Tabella Materiali ICCD (TMA) ridotta al campo; frasario T7.3 (A31, A33); decisione di E.D. del 15 dic 2026 (MICRO-DM1)"
+      it: "Sacchetto — conteggio dei reperti di un'unità per sacchetto (logica ICCD TMA)"
+      en: "Bag — finds of a unit counted by bag (the logic of ICCD TMA)"
+    source: "Logica della Tabella Materiali ICCD (TMA) ridotta al campo; frasario T7.3 (A31, A33); decisioni di E.D. del 15 dic 2026 (MICRO-DM1) e del 23 dic 2026 (il sacchetto è un nodo, FindsBagNode)"
     license: "CC BY 4.0"
     attribution: "Extended Matrix — StratiGraph WP3, CNR-ISPC; logica derivata dalla normativa ICCD TMA (MiC — ICCD)"
 
@@ -44,8 +51,9 @@ template:
       fields: [localita, area, us]
       pattern: "US {us} — {area} ({localita})"
       unit_field: us
-      # la scheda descrive l'UNITÀ (come la US 2021, con la stessa chiave): il
-      # sacchetto non è un nodo e non ha un nome nel grafo
+      # la scheda si apre dall'UNITÀ (come la US 2021, con la stessa chiave):
+      # il sacchetto è il nodo che la casella CONTENITORE nomina, uno per
+      # record, fra i sacchetti di quell'unità
     uid:
       policy: minted_by_creator
       opaque: true
@@ -83,8 +91,8 @@ template:
       required: true
       graph:
         verdict: identity
-        note: "L'unità che il sacchetto documenta. La scheda non decide il tipo dell'unità
-               (nessuna casella `node_type`): l'unità c'è già, la scrive la scheda US."
+        note: "L'unità da cui il sacchetto è stato raccolto. La scheda non decide il tipo
+               dell'unità (nessuna casella `node_type`): l'unità c'è già, la scrive la scheda US."
 
     - id: localita
       labels: {it: "LOCALITÀ", en: "LOCALITY"}
@@ -117,13 +125,20 @@ template:
       recorded_in: trench
       required: true
       graph:
-        verdict: property
-        property_name: container
-        note: "Il numero scritto sul sacchetto (P031). Non fa un nodo suo: è l'elemento
-               data.container (PropertyNode, node datamodel 1.6.75) di OGNI riga di CONTEGGI,
-               che lo nomina in `row_element: {container: {from_field: contenitore}}` (SPEC
-               §2.4). Era `none` con `blocked_on` fino alla 1.0.0 (MICRO-DM1); sbloccata dal
-               MICRO-DM3 (E.D., 15 dic 2026)."
+        verdict: node
+        node_type: FindsBagNode
+        edge_type: collected_from
+        direction: incoming
+        target: FindsBagNode
+        among: {edge_type: collected_from}
+        per_record: true
+        note: "Il numero scritto sul sacchetto (P031), come lo scrive l'utente: è il NOME del
+               nodo sacchetto (FindsBagNode, node datamodel 1.6.84), che va `collected_from`
+               l'unità (connections 1.6.81, em:collectedFrom). Si trova fra i sacchetti di
+               QUESTA unità (`among`): lo stesso numero in due unità sono due sacchetti. Un
+               altro numero è un altro sacchetto della stessa unità, cioè un altro record
+               (`per_record`): gli altri sacchetti restano. Fino alla 1.1.0 era data.container
+               su ogni conteggio (MICRO-DM3)."
 
     - id: conteggi
       labels: {it: "CONTEGGI", en: "COUNTS"}
@@ -134,16 +149,16 @@ template:
         verdict: property
         qualia: finds_count
         accepts: [finds_count]
+        attaches_to: field:contenitore
         row_element:
           find_class: em-find-class
           find_part: em-find-part
-          container: {from_field: contenitore}
         note: "Una riga per classe e parte: «12 frammenti di ceramica: 2 orli, 1 fondo, 9
                pareti» = (pottery, —, 12), (pottery, rim, 2), (pottery, base, 1),
-               (pottery, body, 9). Una riga senza parte è il totale della classe. Ogni riga
-               porta anche il CONTENITORE della scheda (data.container): due sacchetti della
-               stessa unità sono righe che il lettore distingue, come la chiave
-               finds_count@container|class|part del grafo."
+               (pottery, body, 9). Una riga senza parte è il totale della classe. Ogni riga è
+               una PropertyNode `finds_count` DEL SACCHETTO (qualia 1.6.36), con
+               data.find_class e data.find_part: il sacchetto è il nodo, e il suo nome dice il
+               contenitore (nessun data.container)."
 
     - id: osservazioni
       labels: {it: "OSSERVAZIONI", en: "OBSERVATIONS"}
@@ -154,5 +169,6 @@ template:
       graph:
         verdict: property
         property_name: observations
-        note: "Le osservazioni sui reperti del sacchetto vanno sull'unità («uno presenta
+        attaches_to: field:contenitore
+        note: "Le osservazioni sui reperti del sacchetto vanno sul sacchetto («uno presenta
                possibili tracce di taglio», A33): un conteggio non porta commenti."

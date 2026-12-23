@@ -156,6 +156,14 @@ class GraphBinding:
     #: (`row_element: {<element>: {from_field: <field id>}}`, SPEC §2.4,
     #: MICRO-DM3, E.D. 15 Dec 2026)
     row_element_from: Dict[str, str] = dc_field(default_factory=dict)
+    #: verdict node only: the node is found only AMONG the nodes that reach,
+    #: by `edge_type`, the unit (no `of`: the box's own edge) or the units of
+    #: the box `of` — the bag found among the unit's bags, or among the bags of
+    #: the find's units (SPEC §2.4, E.D. 23 Dec 2026). `{edge_type, of?}`
+    among: Dict[str, str] = dc_field(default_factory=dict)
+    #: verdict node with `among` of the unit: another value is another RECORD
+    #: of the same unit (another bag), so the box never removes the others
+    per_record: bool = False
 
 
 @dataclass

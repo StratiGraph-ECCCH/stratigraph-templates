@@ -21,9 +21,15 @@ ROOT = Path(__file__).resolve().parents[1]
 BAG = "em-sacchetto-campo-2026"
 
 
+#: the 1.1.0 definition, kept as a fixture: from 1.2.0 the bag is a node
+#: (E.D., 23 Dec 2026) and CONTENITORE no longer uses `from_field` — the
+#: mechanism stays, and these tests read it where it was first used
+BAG_1_1_0 = ROOT / "tests" / "fixtures" / "em-sacchetto-campo-2026-1.1.0.yaml"
+
+
 @pytest.fixture(scope="module")
 def bag():
-    return find_template(BAG)
+    return find_template(str(BAG_1_1_0))
 
 
 @pytest.fixture(scope="module")
@@ -90,7 +96,7 @@ def test_the_published_1_0_0_is_untouched():
     assert f["contenitore"]["verdict"] == "none" and "blocked_on" in f["contenitore"]
     assert "container" not in f["conteggi"]["steps"][0]["emit"]["node"]["data"]
     index = json.loads((ROOT / "dist/schede/index.json").read_text(encoding="utf-8"))
-    assert index["schede"][BAG]["latest"] == "1.1.0"
+    assert "1.1.0" in index["schede"][BAG]["versions"]
 
 
 # ── what is refused ──────────────────────────────────────────────────────────

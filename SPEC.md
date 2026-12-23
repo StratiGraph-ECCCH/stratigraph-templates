@@ -355,8 +355,9 @@ Every field declares what it **means**. There are seven admissible verdicts:
 | `none` | pure presentation: the sheet says it, the graph does not | — |
 
 Common keys: `attaches_to` (what it attaches to, default `self` = the unit
-described by the recording sheet), `target` (what sits at the other end of an edge),
-`note`, `blocked_on`.
+described by the recording sheet; `field:<id>` = the node that ANOTHER box with
+verdict `node` finds or creates — the bag's counts on the bag, §2.4), `target`
+(what sits at the other end of an edge), `note`, `blocked_on`.
 
 ### 2.1 · The gate: the names must exist
 
@@ -455,7 +456,9 @@ is always something the datamodel already has, never a convention of a reader.
 | `where: {<key>: <value>}` | a `node` verdict | what the node carries in em.json `data` to be THIS box's: it is found only among the nodes that carry it, and created carrying it. For a place, the pair `kind` + `level` of the LocationNodeGroup (s3Dgraphy nodes 1.6.39/1.6.43, the values named in the module **em-place-level**: `sito`, `area`, `saggio`, `settore`, `quadrato`, `ambiente`) |
 | `sub_epoch_of: <field>` | a `node` verdict on an EpochNode | the epoch is a SUB-EPOCH (`has_sub_epoch`) of the epoch of that other box. When this box has a value the unit's `has_first_epoch` goes to it, and the other box is reached through `has_sub_epoch`; when it is empty the other box keeps the unit's edge (§9.3, `yields_to`). With the other box empty, the sub-epoch is found by name among the sub-epochs of any epoch, and created only under one |
 | `row_element: {<element>: {scheme: <id>}}` | a `term_list` or `quantity_list` writing one PropertyNode per row (verdict `property` or `vocabulary`) | what tells one ROW's PropertyNode from the other rows' of the same quale: a node element of PropertyNode (`data.<element>`), its value a concept KEY of the scheme. The row carries it beside its value (`$item.<element>`), the node is created carrying it. The element must be declared by the snapshot for PropertyNode, the scheme must be in `template.vocabularies`. A row without it is a value whose discriminant is not said |
-| `row_element: {<element>: {from_field: <id>}}` | the same list boxes | an element every row takes from ANOTHER box of the record, said once on the sheet, not from a scheme: the bag's CONTAINER on each count (`data.container`, em-sacchetto-campo-2026 1.1.0, MICRO-DM3). The element must be declared by the snapshot for PropertyNode; the other box must be a single value (not a list) and say where its value lands — verdict `property` with `property_name: <element>`. That box writes nothing of its own (`steps: []`, `into_rows_of`). An empty box writes no such key |
+| `row_element: {<element>: {from_field: <id>}}` | the same list boxes | an element every row takes from ANOTHER box of the record, said once on the sheet, not from a scheme: the bag's CONTAINER on each count (`data.container`, em-sacchetto-campo-2026 1.1.0, MICRO-DM3; from 1.2.0 the bag is a node, see `among`). The element must be declared by the snapshot for PropertyNode; the other box must be a single value (not a list) and say where its value lands — verdict `property` with `property_name: <element>`. That box writes nothing of its own (`steps: []`, `into_rows_of`). An empty box writes no such key |
+| `among: {edge_type: <edge>, of: <id>}` | a `node` verdict | among WHICH nodes the box's node is found (and where it is created): only the nodes that reach, by `<edge>`, the unit — without `of`, and then `<edge>` is the box's own edge, `direction: incoming` — or a unit of the edge box `of` (a `unit_ref_list`). The bag (FindsBagNode, E.D. 23 Dec 2026) is found by its name among the bags `collected_from` THIS unit: the same number in two units is two bags. With `of`, a node not found is created with `<edge>` towards the first unit of that box (`$among`): the find's bag (em-reperto-campo-2026 1.1.0). Compiled as `resolve.$node.find.among: {edge_type, source: $node, target: $unit \| $field.<of>.items}` and `entry.among: {edge_type, of}` (`of: self` without one) |
+| `per_record: true` | a `node` verdict with `among` and no `of` | another value is another RECORD of the same unit, not a replacement: the box never removes the edges to the nodes other records named. A unit has several bags, one record each (em-sacchetto-campo-2026 1.2.0) |
 | `find: [name, url]` | `resource_ref_list`, `record_ref_list` | how a cited node is found, in order. In EM a document is cited by its NAME (D.nn); a name is never created by a sheet — the door numbers documents — while a url still creates the document as before |
 
 The ICCD US 2021 (3.0.0) uses all four: PERIODO reads the parent epoch and FASE
@@ -1025,7 +1028,9 @@ An entry has **steps**; a step `emit`s an operation in the exact wire form (that
 | `$node` | the node the step finds or creates (see `resolve`) |
 | `$prop` | the PropertyNode the step mints |
 | `$field.<id>.prop` | the PropertyNode minted by the entry of ANOTHER field (the entry has `after: [<id>]`) |
-| `$field.<id>.node` | the node ANOTHER field's entry finds or creates (FASE's parent epoch, §2.4) |
+| `$field.<id>.node` | the node ANOTHER field's entry finds or creates (FASE's parent epoch, §2.4; the bag a count `attaches_to: field:<id>`) |
+| `$field.<id>.items` | the units ANOTHER edge field's entry cites (the units the find is part of, `among.of`, §2.4) |
+| `$among` | the first of the nodes of `among` — where a node not found is created (the bag `collected_from` the find's first unit) |
 | `$values.<id>` | the value of ANOTHER field (the year a shared act is found by, §2.5) |
 | `$record.status` | the record's `status` (§5) |
 | `$anchor.<nome>` | an anchor: defined in `recipe.anchors` (§2.5), or named and not defined (see `open`) |

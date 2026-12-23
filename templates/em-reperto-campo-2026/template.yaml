@@ -7,8 +7,9 @@
 # di conservazione, in situ o prelevato, osservazioni. Il sacchetto di
 # frammenti contati NON è questa scheda: è em-sacchetto-campo-2026, attaccata
 # all'unità. Un pezzo notevole uscito da un sacchetto diventa un SF e dichiara
-# il sacchetto da cui viene (DAL SACCHETTO, la qualia from_container: una
-# proprietà, non un arco — il sacchetto non è un nodo).
+# il sacchetto da cui viene (DAL SACCHETTO): dalla 1.1.0 l'arco taken_out_of
+# verso il nodo sacchetto (FindsBagNode, E.D. 23 dic 2026), prima la qualia
+# from_container.
 #
 # NON È LA SCHEDA RA: la RA è un tracciato di CATALOGO (XSD, decine di
 # paragrafi). Di essa questa scheda prende solo ciò che si dice sul campo, e
@@ -21,10 +22,17 @@
 # 17:55: il reperto è uno special find e nel grafo si chiama come ogni SF,
 # col suo numero (F036), come il campione (S041). PATCH: campi, tipi e
 # verdetti uguali, un record 1.0.0 si rilegge uguale.
+# 1.1.0 (2026-12-23, MICRO «il sacchetto nodo in StratiField») = DAL SACCHETTO
+# da `property` (qualia from_container) a `node`: il reperto va `taken_out_of`
+# il sacchetto (FindsBagNode, connections 1.6.81, em:takenOutOf), trovato per
+# nome fra i sacchetti delle unità di cui il reperto è parte (`among`), creato
+# `collected_from` la prima di esse se non c'è ancora. MINOR: le caselle e i
+# valori di un record 1.0.1 restano e si rileggono uguali; una stanza con la
+# vecchia proprietà si porta al modello nuovo con s3dgraphy.api.migrate_bags.
 
 template:
   id: em-reperto-campo-2026
-  version: "1.0.1"
+  version: "1.1.0"
   standard:
     authority: "Extended Matrix"
     code: "RA-CAMPO"
@@ -129,10 +137,18 @@ template:
       recorded_in: lab
       # un pezzo notevole si riconosce di solito al lavaggio del sacchetto, non in trincea
       graph:
-        verdict: property
-        qualia: from_container
-        note: "Il sacchetto da cui è uscito il pezzo notevole (P031): una proprietà, non un
-               arco — il sacchetto non è un nodo (MICRO-DM1, decisione 2)."
+        verdict: node
+        node_type: FindsBagNode
+        edge_type: taken_out_of
+        direction: outgoing
+        target: FindsBagNode
+        among: {edge_type: collected_from, of: unita}
+        note: "Il sacchetto da cui è uscito il pezzo notevole (P031), col nome scritto sul
+               cartellino: l'arco taken_out_of verso il nodo sacchetto. Il sacchetto si cerca
+               fra quelli raccolti dalle unità della casella UNITÀ (`among`): lo stesso numero
+               in due unità sono due sacchetti. Se non c'è ancora si crea, `collected_from` la
+               prima unità. Un reperto viene da un solo sacchetto: nominarne un altro sposta
+               l'arco. Fino alla 1.0.1 era la qualia from_container (oggi SUPERSEDED)."
 
     - id: oggetto
       labels: {it: "CLASSE O OGGETTO", en: "CLASS OR OBJECT"}
