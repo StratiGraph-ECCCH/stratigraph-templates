@@ -3,15 +3,15 @@
   "source": "s3dgraphy working tree at ../s3Dgraphy/src/s3dgraphy/JSON_config",
   "taken_from": {
     "config_dir": "../s3Dgraphy/src/s3dgraphy/JSON_config",
-    "git_commit": "ac3c20896132fee32e7f0d551fb55d9f96b94f65",
+    "git_commit": "383964ed9db4133ecfa03318913c61da2c72a5a6",
     "git_dirty": false
   },
-  "taken_on": "2026-12-23",
-  "node_datamodel_version": "1.6.85",
-  "connections_version": "1.6.81",
-  "qualia_version": "1.6.36",
-  "em_ttl_version": "1.6.46",
-  "s3dgraphy_version": "1.6.0.dev233",
+  "taken_on": "2026-12-25",
+  "node_datamodel_version": "1.6.90",
+  "connections_version": "1.6.84",
+  "qualia_version": "1.6.37",
+  "em_ttl_version": "1.6.50",
+  "s3dgraphy_version": "1.6.0.dev242",
   "operations": [
     "add_node",
     "update_field",
@@ -871,13 +871,13 @@
       "deprecated": false,
       "spelling_of": null,
       "rdf": {
-        "predicate": "http://www.cidoc-crm.org/cidoc-crm/P10_falls_within",
+        "predicate": "http://www.cidoc-crm.org/cidoc-crm/P10i_contains",
         "subproperty": null,
         "extension": "https://w3id.org/em/ontology#hasSubEpoch",
         "extension_when": null,
         "inverse_extension": null,
         "inverse_extension_when": null,
-        "subject": "target"
+        "subject": "source"
       }
     },
     "has_sub_resource": {
@@ -1750,6 +1750,7 @@
     "https://w3id.org/em/ontology#cuts",
     "https://w3id.org/em/ontology#derivedFromDocument",
     "https://w3id.org/em/ontology#digestCovers",
+    "https://w3id.org/em/ontology#fieldSources",
     "https://w3id.org/em/ontology#fills",
     "https://w3id.org/em/ontology#firstAttestedInEpoch",
     "https://w3id.org/em/ontology#geometricErrorM",
@@ -1769,6 +1770,8 @@
     "https://w3id.org/em/ontology#isInActivity",
     "https://w3id.org/em/ontology#isOnResource",
     "https://w3id.org/em/ontology#lastEditedBy",
+    "https://w3id.org/em/ontology#levellingOrigin",
+    "https://w3id.org/em/ontology#levellingSensor",
     "https://w3id.org/em/ontology#locator",
     "https://w3id.org/em/ontology#lodLevel",
     "https://w3id.org/em/ontology#masterKind",
@@ -1778,6 +1781,8 @@
     "https://w3id.org/em/ontology#modifiedVia",
     "https://w3id.org/em/ontology#onPage",
     "https://w3id.org/em/ontology#orcidVerified",
+    "https://w3id.org/em/ontology#orientationOrigin",
+    "https://w3id.org/em/ontology#orientationSensor",
     "https://w3id.org/em/ontology#originalLanguage",
     "https://w3id.org/em/ontology#overlies",
     "https://w3id.org/em/ontology#packaging",
@@ -1785,9 +1790,12 @@
     "https://w3id.org/em/ontology#physicallyEquals",
     "https://w3id.org/em/ontology#pivot",
     "https://w3id.org/em/ontology#position",
+    "https://w3id.org/em/ontology#positionOrigin",
+    "https://w3id.org/em/ontology#positionSensor",
     "https://w3id.org/em/ontology#productRole",
     "https://w3id.org/em/ontology#promptReference",
     "https://w3id.org/em/ontology#propagation",
+    "https://w3id.org/em/ontology#rawValues",
     "https://w3id.org/em/ontology#reachable",
     "https://w3id.org/em/ontology#reconstructsAbsent",
     "https://w3id.org/em/ontology#reconstructsFrom",
@@ -1803,6 +1811,7 @@
     "https://w3id.org/em/ontology#sampledFrom",
     "https://w3id.org/em/ontology#scale",
     "https://w3id.org/em/ontology#scaleOrigin",
+    "https://w3id.org/em/ontology#scaleSensor",
     "https://w3id.org/em/ontology#software",
     "https://w3id.org/em/ontology#sourceDigest",
     "https://w3id.org/em/ontology#sourceLanguage",
@@ -2021,6 +2030,20 @@
       "value": null,
       "rdf": null
     },
+    "date": {
+      "declared_on": "DTCProcessNode",
+      "applies_to": [
+        "DTCAcquisitionNode",
+        "DTCProcessNode"
+      ],
+      "kind": "node_element",
+      "em_json": "data.date",
+      "value": "date",
+      "rdf": "crm:P4_has_time-span → crm:E52_Time-Span <step>/time, crm:P82_at_some_time_within",
+      "also_declared_on": [
+        "DTCAcquisitionNode"
+      ]
+    },
     "definition": {
       "declared_on": "StratigraphicNode",
       "applies_to": [
@@ -2192,6 +2215,20 @@
       "value": null,
       "rdf": null
     },
+    "field_sources": {
+      "declared_on": "ResourceNode",
+      "applies_to": [
+        "RegistrationTransformNode",
+        "ResourceNode"
+      ],
+      "kind": "node_element",
+      "em_json": "data.field_sources",
+      "value": null,
+      "rdf": "em:fieldSources",
+      "also_declared_on": [
+        "RegistrationTransformNode"
+      ]
+    },
     "find_class": {
       "declared_on": "PropertyNode",
       "applies_to": [
@@ -2304,6 +2341,26 @@
       "value": null,
       "rdf": null
     },
+    "levelling_origin": {
+      "declared_on": "RegistrationTransformNode",
+      "applies_to": [
+        "RegistrationTransformNode"
+      ],
+      "kind": "node_element",
+      "em_json": "data.levelling_origin",
+      "value": null,
+      "rdf": "em:levellingOrigin"
+    },
+    "levelling_sensor": {
+      "declared_on": "RegistrationTransformNode",
+      "applies_to": [
+        "RegistrationTransformNode"
+      ],
+      "kind": "node_element",
+      "em_json": "data.levelling_sensor",
+      "value": null,
+      "rdf": "em:levellingSensor"
+    },
     "master_confirmed": {
       "declared_on": "ResourceNode",
       "applies_to": [
@@ -2361,6 +2418,26 @@
       "value": null,
       "rdf": null
     },
+    "orientation_origin": {
+      "declared_on": "RegistrationTransformNode",
+      "applies_to": [
+        "RegistrationTransformNode"
+      ],
+      "kind": "node_element",
+      "em_json": "data.orientation_origin",
+      "value": null,
+      "rdf": "em:orientationOrigin"
+    },
+    "orientation_sensor": {
+      "declared_on": "RegistrationTransformNode",
+      "applies_to": [
+        "RegistrationTransformNode"
+      ],
+      "kind": "node_element",
+      "em_json": "data.orientation_sensor",
+      "value": null,
+      "rdf": "em:orientationSensor"
+    },
     "origin": {
       "declared_on": "FunctionalUnitNodeGroup",
       "applies_to": [
@@ -2407,6 +2484,26 @@
       "value": "string",
       "rdf": null
     },
+    "position_origin": {
+      "declared_on": "RegistrationTransformNode",
+      "applies_to": [
+        "RegistrationTransformNode"
+      ],
+      "kind": "node_element",
+      "em_json": "data.position_origin",
+      "value": null,
+      "rdf": "em:positionOrigin"
+    },
+    "position_sensor": {
+      "declared_on": "RegistrationTransformNode",
+      "applies_to": [
+        "RegistrationTransformNode"
+      ],
+      "kind": "node_element",
+      "em_json": "data.position_sensor",
+      "value": null,
+      "rdf": "em:positionSensor"
+    },
     "products": {
       "declared_on": "DTCProcessNode",
       "applies_to": [
@@ -2426,6 +2523,16 @@
       "em_json": "data.raster",
       "value": null,
       "rdf": null
+    },
+    "raw_values": {
+      "declared_on": "RegistrationTransformNode",
+      "applies_to": [
+        "RegistrationTransformNode"
+      ],
+      "kind": "node_element",
+      "em_json": "data.raw_values",
+      "value": null,
+      "rdf": "em:rawValues"
     },
     "reading_condition": {
       "declared_on": "PropertyNode",
@@ -2501,6 +2608,16 @@
       "em_json": "data.scale_origin",
       "value": null,
       "rdf": "em:scaleOrigin"
+    },
+    "scale_sensor": {
+      "declared_on": "RegistrationTransformNode",
+      "applies_to": [
+        "RegistrationTransformNode"
+      ],
+      "kind": "node_element",
+      "em_json": "data.scale_sensor",
+      "value": null,
+      "rdf": "em:scaleSensor"
     },
     "source_code": {
       "declared_on": "StratigraphicUnit",
@@ -2742,38 +2859,38 @@
     }
   },
   "datamodel": {
-    "digest": "sha256:0333cc524e55a2f74e70ddaf101005c602fba11153f107236c1c6ca9642bf9ac",
+    "digest": "sha256:e33abd95c9d00e1612e6df1f865ea5d6e50b62f586bf36921c981b461217e1d8",
     "versions": {
-      "nodes": "1.6.85",
-      "node_registry": "1.6.85",
-      "connections": "1.6.81",
+      "nodes": "1.6.90",
+      "node_registry": "1.6.90",
+      "connections": "1.6.84",
       "visual_rules": "1.6.76",
-      "qualia": "1.6.36",
-      "translations": "1.42"
+      "qualia": "1.6.37",
+      "translations": "1.44"
     },
     "digests": {
-      "nodes": "sha256:389d88e3a33d870d94e19bcfc479be5c8b1a414c6dbb6155fd36fad64a390248",
-      "node_registry": "sha256:84774a25e4b2bb72f532f98d42a2dc88900e32d18906de9b6a21ff0c995064f9",
-      "connections": "sha256:3deba16b0b22d52d746a3f61b0af4ee98e58ba9495d5ab4a1f06e1811e1d2952",
+      "nodes": "sha256:9b49b13ccb7e52df023197819af4a345a675cd4832f66b3c383add7b237d5b91",
+      "node_registry": "sha256:3754785367b8abc7b0565f54f6c4a479ea9bd4f51a6867e53d3fc62eb15fb789",
+      "connections": "sha256:7394ceaf9716090d3e2a7af1628cfcddf444c976f73c262340f556c3ebba6ff6",
       "visual_rules": "sha256:8e43ca28d7ed3e72ee5010d604a91941432b7e6d609e9b4c01da8ab00cb5cb09",
-      "qualia": "sha256:b9248b31e78fcebafcbdf641152b666497f8756df414bfb9aaaa102f1204bc28",
-      "translations": "sha256:5141904ffbdd0f7c0f8cd55a1a8c238d25738b4194af87d46f741a8d69bc66ae"
+      "qualia": "sha256:f009dd90bfc0a0e0b193985fd773dc6c8ad24610d0f548fd8632285534d967e0",
+      "translations": "sha256:16d61445ac38586b32b7620cfd39dde07ac46d20708108d3ca93ec9fb0cfe078"
     },
     "files": {
       "nodes": {
         "file": "s3Dgraphy_node_datamodel.json",
-        "digest": "sha256:389d88e3a33d870d94e19bcfc479be5c8b1a414c6dbb6155fd36fad64a390248",
-        "version": "1.6.85"
+        "digest": "sha256:9b49b13ccb7e52df023197819af4a345a675cd4832f66b3c383add7b237d5b91",
+        "version": "1.6.90"
       },
       "node_registry": {
         "file": "node_registry.generated.json",
-        "digest": "sha256:84774a25e4b2bb72f532f98d42a2dc88900e32d18906de9b6a21ff0c995064f9",
-        "version": "1.6.85"
+        "digest": "sha256:3754785367b8abc7b0565f54f6c4a479ea9bd4f51a6867e53d3fc62eb15fb789",
+        "version": "1.6.90"
       },
       "connections": {
         "file": "s3Dgraphy_connections_datamodel.json",
-        "digest": "sha256:3deba16b0b22d52d746a3f61b0af4ee98e58ba9495d5ab4a1f06e1811e1d2952",
-        "version": "1.6.81"
+        "digest": "sha256:7394ceaf9716090d3e2a7af1628cfcddf444c976f73c262340f556c3ebba6ff6",
+        "version": "1.6.84"
       },
       "visual_rules": {
         "file": "em_visual_rules.json",
@@ -2782,13 +2899,13 @@
       },
       "qualia": {
         "file": "em_qualia_types.json",
-        "digest": "sha256:b9248b31e78fcebafcbdf641152b666497f8756df414bfb9aaaa102f1204bc28",
-        "version": "1.6.36"
+        "digest": "sha256:f009dd90bfc0a0e0b193985fd773dc6c8ad24610d0f548fd8632285534d967e0",
+        "version": "1.6.37"
       },
       "translations": {
         "file": "datamodel_translations.json",
-        "digest": "sha256:5141904ffbdd0f7c0f8cd55a1a8c238d25738b4194af87d46f741a8d69bc66ae",
-        "version": "1.42"
+        "digest": "sha256:16d61445ac38586b32b7620cfd39dde07ac46d20708108d3ca93ec9fb0cfe078",
+        "version": "1.44"
       }
     }
   }
