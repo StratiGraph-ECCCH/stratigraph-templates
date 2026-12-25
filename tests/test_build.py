@@ -110,7 +110,11 @@ def test_build_writes_the_valid_ones_and_reports_the_rest(tmp_path, reg, vocab):
 
 def test_the_record_declares_the_version_it_followed(tmp_path):
     rec = load_record(ROOT / "examples" / "us-3014-demo.yaml")
-    assert (rec.template, rec.template_version) == (ICCD, find_template(ICCD).version)
+    # the example follows 6.0.0: a published version, still current in its boxes
+    # and values (6.0.1 only moved em-place-level to 0.2.0); it is not rewritten
+    assert (rec.template, rec.template_version) == (ICCD, "6.0.0")
+    assert (ROOT / "dist" / "schede" / ICCD / f"{rec.template_version}.json").is_file()
+    assert find_template(ICCD).version == "6.0.1"
     p = tmp_path / "r.yaml"
     p.write_text("record:\n  template: x\n  values: {}\n")
     with pytest.raises(TemplateSyntaxError, match="template_version"):

@@ -32,7 +32,7 @@ def compiled(iccd, reg, vocab):
 
 def test_campionature_is_no_longer_blocked(iccd):
     f = iccd.field("campionature")
-    assert iccd.version == "6.0.0"
+    assert iccd.version == "6.0.1"  # 6.0.1 (em-place-level 0.2.0) keeps it
     assert "campionature" not in blocked_fields(iccd)
     assert f.graph.blocked_on is None
     assert f.type == "record_ref_list" and f.repeatable
@@ -90,4 +90,5 @@ def test_the_5_0_0_stays_blocked_for_whoever_reads_a_5_0_0_record():
     assert e["verdict"] == "none" and e["steps"] == []
     assert "S13_Sample" in e["blocked_on"]["needs"]
     index = json.loads((DIST / "index.json").read_text(encoding="utf-8"))
-    assert index["schede"]["iccd-us-2021"]["latest"] == "6.0.0"
+    assert index["schede"]["iccd-us-2021"]["latest"] == "6.0.1"
+    assert {"5.0.0", "6.0.0", "6.0.1"} <= set(index["schede"]["iccd-us-2021"]["versions"])

@@ -1,4 +1,4 @@
-# Place level — modulo SKOS originato in Extended Matrix (em-place-level, 0.1.0).
+# Place level — modulo SKOS originato in Extended Matrix (em-place-level, 0.2.0).
 #
 # PERCHE' ESISTE. Le caselle di contesto di una scheda US (LOCALITÀ, AREA,
 # SAGGIO, SETTORE, QUADRATO, AMBIENTE) scrivono tutte un luogo raggiunto con lo
@@ -16,6 +16,14 @@
 # DA DOVE VENGONO I TERMINI. Dalle etichette del modello ICCD US 2021, dal
 # datamodel di s3Dgraphy e dalla mappatura di pyArchInit; definizioni scritte
 # qui. Etichette it ed en; le altre lingue si aggiungono dopo la verifica.
+#
+# 0.2.0 (decisione di E.D., 25 dic 2026). Tre livelli del piano functional,
+# accanto ad `ambiente`: edificio, struttura, deposizione_funeraria. Servono
+# alla casella ICCD «IDENTIFICATIVO … DI RIFERIMENTO» (EMStudio PT115), che
+# scrive un luogo functional e finora non poteva dire quale dei tre fosse.
+# Le altLabel «edificio» e «struttura» di `area` sono tolte: ora sono
+# concetti; `area` resta la partizione operativa (la casella
+# AREA/EDIFICIO/STRUTTURA), il luogo con una funzione è uno dei nuovi.
 
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix dct:  <http://purl.org/dc/terms/> .
@@ -28,9 +36,11 @@ em: a skos:ConceptScheme ;
     dct:description "The level of a place (an em.json LocationNodeGroup, data.level) a stratigraphic unit is in: the site, the operational places of an excavation (area, sector, trench, square) and the room. The value of data.level is the key; its kind (toponym, study, functional) is said by skos:note on each concept."@en ;
     dct:creator "Extended Matrix — StratiGraph WP3, CNR-ISPC" ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionInfo "0.1.0" ;
+    owl:versionInfo "0.2.0" ;
     dct:issued "2026-11-17"^^<http://www.w3.org/2001/XMLSchema#date> ;
-    skos:hasTopConcept em:sito, em:area, em:saggio, em:settore, em:quadrato, em:ambiente .
+    dct:modified "2026-12-25"^^<http://www.w3.org/2001/XMLSchema#date> ;
+    skos:hasTopConcept em:sito, em:area, em:saggio, em:settore, em:quadrato, em:ambiente,
+        em:edificio, em:struttura, em:deposizione_funeraria .
 
 em:sito a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
     skos:prefLabel "sito"@it ; skos:prefLabel "site"@en ;
@@ -43,9 +53,10 @@ em:sito a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
 
 em:area a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
     skos:prefLabel "area"@it ; skos:prefLabel "area"@en ;
-    skos:altLabel "edificio"@it ; skos:altLabel "struttura"@it ;
     skos:definition "La partizione operativa maggiore di uno scavo, o l'edificio o la struttura che lo scavo tratta come tale."@it ;
     skos:definition "The largest operational partition of an excavation, or the building or structure the excavation treats as one."@en ;
+    skos:scopeNote "Una partizione dello scavo (piano study). L'edificio o la struttura come luogo con una funzione sono em:edificio ed em:struttura (piano functional, 0.2.0)."@it ;
+    skos:scopeNote "A partition of the excavation (study plane). The building or the structure as a place with a function are em:edificio and em:struttura (functional plane, 0.2.0)."@en ;
     skos:note "kind: study" ;
     dct:source "ICCD, US — modello per il rilevamento sul campo 2021: casella «AREA/EDIFICIO/STRUTTURA»" ;
     dct:source "pyArchInit, us_table.area (s3dgraphy mappings/pyarchinit/pyarchinit_us_mapping.json, location_kind study)" .
@@ -83,3 +94,28 @@ em:ambiente a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
     skos:note "kind: functional" ;
     dct:source "ICCD, US — modello per il rilevamento sul campo 2021: casella «AMBIENTE/UNITÀ FUNZIONALE»" ;
     dct:source "pyArchInit, us_table.ambient (s3dgraphy mappings/pyarchinit/pyarchinit_us_mapping.json, location_kind functional); s3Dgraphy LocationNodeGroup kind functional «basilica, room A, courtyard»" .
+
+em:edificio a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:prefLabel "edificio"@it ; skos:prefLabel "building"@en ;
+    skos:definition "Una costruzione coperta e chiusa con una funzione riconosciuta (una casa, un tempio, una basilica), trattata come luogo: le unità stanno in essa, e i suoi ambienti stanno in essa."@it ;
+    skos:definition "A roofed and enclosed construction with a recognised function (a house, a temple, a basilica), treated as a place: the units are in it, and so are its rooms."@en ;
+    skos:note "kind: functional" ;
+    dct:source "ICCD, US — modello per il rilevamento sul campo 2021: casella «IDENTIFICATIVO … DI RIFERIMENTO» (edificio)" ;
+    dct:source "EMStudio MICRO-PT115 (25 dic 2026): la casella scrive un LocationNodeGroup kind functional; decisione di E.D. del 25 dic 2026" .
+
+em:struttura a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:prefLabel "struttura"@it ; skos:prefLabel "structure"@en ;
+    skos:definition "Un'opera costruita che non è un edificio (un muro di cinta, una fornace, una cisterna, una strada), trattata come luogo a cui le unità appartengono."@it ;
+    skos:definition "A built work that is not a building (an enclosure wall, a kiln, a cistern, a road), treated as a place the units belong to."@en ;
+    skos:note "kind: functional" ;
+    dct:source "ICCD, US — modello per il rilevamento sul campo 2021: casella «IDENTIFICATIVO … DI RIFERIMENTO» (struttura)" ;
+    dct:source "EMStudio MICRO-PT115 (25 dic 2026): la casella scrive un LocationNodeGroup kind functional; decisione di E.D. del 25 dic 2026" .
+
+em:deposizione_funeraria a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:prefLabel "deposizione funeraria"@it ; skos:prefLabel "burial"@en ;
+    skos:altLabel "sepoltura"@it ; skos:altLabel "tomba"@it ; skos:altLabel "grave"@en ;
+    skos:definition "Il luogo di una sepoltura (una tomba, una fossa, un'urna in posto): il defunto e ciò che fu deposto con lui, trattati come luogo a cui le unità appartengono."@it ;
+    skos:definition "The place of a burial (a tomb, a grave pit, an urn in place): the deceased and what was laid with them, treated as a place the units belong to."@en ;
+    skos:note "kind: functional" ;
+    dct:source "ICCD, US — modello per il rilevamento sul campo 2021: casella «IDENTIFICATIVO … DI RIFERIMENTO» (deposizione funeraria)" ;
+    dct:source "EMStudio MICRO-PT115 (25 dic 2026): la casella scrive un LocationNodeGroup kind functional; decisione di E.D. del 25 dic 2026" .

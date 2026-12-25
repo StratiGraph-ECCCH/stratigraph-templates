@@ -3,7 +3,7 @@
   "format_version": "1",
   "header": {
     "id": "iccd-us-2021",
-    "version": "6.0.0",
+    "version": "6.0.1",
     "standard": {
       "authority": "ICCD",
       "code": "US",
@@ -164,7 +164,7 @@
         "authority": "Extended Matrix",
         "status": "resolvable",
         "origin": "originated",
-        "version": "0.1.0",
+        "version": "0.2.0",
         "uri": "https://w3id.org/extendedmatrix/vocab/place-level/",
         "license": "CC BY 4.0"
       },
@@ -196,7 +196,7 @@
         "license": "CC BY 4.0"
       }
     ],
-    "digest": "sha256:85d7300b060095d7a4719d5c6568a2e883480ab4a7763baf00421b8f50ac7aad"
+    "digest": "sha256:1d103e3a23ac6cd5912b4cee9f4599f6c8ae74fad4a49f2e6b816759e53b648f"
   },
   "visual": {
     "identity": {

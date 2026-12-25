@@ -27,10 +27,12 @@
 # MINOR: le caselle, i loro tipi e i valori di un record 1.1.0 restano gli
 # stessi e si rileggono uguali; cambia dove atterrano, e una stanza scritta con
 # la 1.1.0 si porta al modello nuovo con s3dgraphy.api.migrate_bags.
+# 1.2.1 (2026-12-25) = PATCH: il vocabolario em-place-level passa a 0.2.0;
+# caselle e valori di un record 1.2.0 restano gli stessi.
 
 template:
   id: em-sacchetto-campo-2026
-  version: "1.2.0"
+  version: "1.2.1"
   standard:
     authority: "Extended Matrix"
     code: "TMA-CAMPO"

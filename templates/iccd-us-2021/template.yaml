@@ -73,7 +73,10 @@ template:
   # campione all'unità — come la scheda em-campione-2026, che dello stesso
   # campione (stesso numero) scrive il resto. MAJOR: il valore passa da un
   # testo a una lista, un record 5.0.0 si rileggerebbe diversamente.
-  version: "6.0.0"
+  # 6.0.1 (2026-12-25) = PATCH: il vocabolario em-place-level passa a 0.2.0
+  # (edificio, struttura, deposizione_funeraria, piano functional); le caselle
+  # e i valori di un record 6.0.0 restano gli stessi.
+  version: "6.0.1"
   standard:
     authority: ICCD
     code: US

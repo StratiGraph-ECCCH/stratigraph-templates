@@ -1,6 +1,7 @@
 """The sheets of a community package (MICRO-PL11, row W8 of the extensions plan).
 
-Pinned on em-profiles' example package (copied into a temporary folder: the
+Pinned on em-profiles' example package — its current version, 0.1.1 since
+em-profiles d68ebad (scope: community, MICRO-PT90) — (copied into a temporary folder: the
 compiler writes inside the package), read by s3Dgraphy:
 
 * the registry of a package's sheet is the snapshot of the core + the
@@ -76,9 +77,9 @@ def test_the_overlay_is_the_core_plus_the_package_and_the_snapshot_is_untouched(
     added = set(oreg.qualia) - before
     assert added == {"stat:larghezza_biorbitale", "stat:altezza_facciale", "stat:indice_facciale",
                      "stat:area_integrazione", "stat:lavorazione", "stat:fase_di_superficie"}
-    assert oreg.packages == [{"name": "esempio-statuaria", "prefix": "stat", "version": "0.1.0",
+    assert oreg.packages == [{"name": "esempio-statuaria", "prefix": "stat", "version": "0.1.1",
                               "iri": "https://w3id.org/extendedmatrix/profile/esempio-statuaria"}]
-    assert "+ community packages: esempio-statuaria 0.1.0 (6 qualia of theirs)" in oreg.provenance()
+    assert "+ community packages: esempio-statuaria 0.1.1 (6 qualia of theirs)" in oreg.provenance()
     # the core is not redefined: its names and versions are the snapshot's
     assert before <= set(oreg.qualia)
     assert (oreg.node_types, oreg.edge_types, oreg.versions_line()) == (reg.node_types, reg.edge_types,
@@ -115,7 +116,7 @@ def test_a_quale_the_package_does_not_declare_is_named_with_the_package(pkg_dir,
     t = load_template(src)
     probs = validate_template(t, pk.registry_with(reg, [p]),
                               known_schemes=pk.vocabularies_with(vocab, [p]).scheme_ids(), strict=False)
-    assert any("'stat:indice_inventato' is not declared by the package esempio-statuaria 0.1.0" in str(x)
+    assert any("'stat:indice_inventato' is not declared by the package esempio-statuaria 0.1.1" in str(x)
                for x in probs)
 
 
@@ -199,7 +200,7 @@ def test_the_command_line(pkg_dir, capsys):
     (pkg_dir / "profile.json").write_text(json.dumps(m, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     assert main(["package-build", str(pkg_dir), "--check"]) == 0
     out = capsys.readouterr().out
-    assert "+ community packages: esempio-statuaria 0.1.0" in out and "would be written" in out
+    assert "+ community packages: esempio-statuaria 0.1.1" in out and "would be written" in out
     assert "(--check: not stamped)" in out and not _compiled(pkg_dir).exists()
     assert main(["package-build", str(pkg_dir)]) == 0
     assert _compiled(pkg_dir).is_file() and _s3d_validate(pkg_dir).ok

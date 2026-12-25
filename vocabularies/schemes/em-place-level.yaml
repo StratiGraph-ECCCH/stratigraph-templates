@@ -6,7 +6,7 @@ scheme:
   id: em-place-level
   authority: Extended Matrix
   origin: originated
-  version: "0.1.0"
+  version: "0.2.0"
   lifecycle: proposed
   curators: ["@zalmoxes-laran"]
   labels:
@@ -15,7 +15,7 @@ scheme:
   status: resolvable
   uri: "https://w3id.org/extendedmatrix/vocab/place-level/"
   license: "CC BY 4.0"
-  attribution: "Extended Matrix — vocabolario originato in StratiGraph WP3 (CNR-ISPC), deciso da E. Demetrescu il 17 nov 2026; termini dalle etichette del modello ICCD US 2021 e dal datamodel di s3Dgraphy, definizioni scritte qui."
+  attribution: "Extended Matrix — vocabolario originato in StratiGraph WP3 (CNR-ISPC), deciso da E. Demetrescu il 17 nov 2026 (0.2.0: edificio, struttura, deposizione_funeraria, piano functional, decisione di E.D. del 25 dic 2026); termini dalle etichette del modello ICCD US 2021 e dal datamodel di s3Dgraphy, definizioni scritte qui."
   resolve:
     kind: skos_file
     path: "vocabularies/skos/place-level.ttl"

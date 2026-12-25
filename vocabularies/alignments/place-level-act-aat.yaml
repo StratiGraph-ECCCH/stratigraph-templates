@@ -28,3 +28,19 @@ alignments:
     status: proposed
     by: "MICRO-J (2026-11-17)"
     note: "aat:300077610 = recording (creating a record of data in some lasting form)"
+  # em-place-level 0.2.0 (decisione di E.D., 25 dic 2026). Id letti il
+  # 2026-12-25 dai record Linked Art di data.getty.edu/vocab/aat (lo SPARQL era
+  # giù), non a memoria. deposizione_funeraria: nessun id verificato da fonte,
+  # quindi nessun allineamento (never from memory).
+  - source: {scheme: em-place-level, concept: "https://w3id.org/extendedmatrix/vocab/place-level/edificio"}
+    match: closeMatch
+    target: {scheme: getty-aat, concept: "http://vocab.getty.edu/aat/300004792"}
+    status: proposed
+    by: "MICRO collocazione in vigore e luoghi (2026-12-25)"
+    note: "aat:300004792 = buildings (structures), broader aat:300004794"
+  - source: {scheme: em-place-level, concept: "https://w3id.org/extendedmatrix/vocab/place-level/struttura"}
+    match: broadMatch
+    target: {scheme: getty-aat, concept: "http://vocab.getty.edu/aat/300004794"}
+    status: proposed
+    by: "MICRO collocazione in vigore e luoghi (2026-12-25)"
+    note: "aat:300004794 = structures (single built works): comprende anche gli edifici, la struttura EM no — quindi broadMatch"
