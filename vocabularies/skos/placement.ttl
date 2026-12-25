@@ -1,0 +1,132 @@
+# Placement — modulo SKOS originato in Extended Matrix (em-placement, 0.1.0).
+#
+# PERCHE' ESISTE. Un modello 3D esce da un programma in un sistema qualunque.
+# Metterlo nel mondo vuol dire fissare quattro cose, e ognuna può venire da
+# un'origine diversa: un LiDAR dà la scala ma non il nord; la gravità di un
+# telefono dà l'alto ma non la posizione; i punti di controllo danno tutto.
+# E.D., 24 dic 2026 (MICRO «gli stati della collocazione di un modello, e i GCP
+# del rilievo»): una collocazione (RegistrationTransformNode di s3Dgraphy)
+# dichiara l'origine di ognuna delle quattro componenti, e il sensore di un
+# prior se lo si vuole dire. La chiave di un concetto (skos:notation) è il
+# valore che il grafo scrive (data.<componente>_origin, data.<componente>_sensor;
+# node datamodel 1.6.86); in RDF em:<componente>Origin, em:<componente>Sensor.
+#
+# Tre collezioni: le componenti, le origini, i sensori. Tutti i concetti sono
+# concetti di vertice dello schema: le collezioni dicono a che domanda
+# rispondono, non una gerarchia.
+
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix em:   <https://w3id.org/extendedmatrix/vocab/placement/> .
+
+em: a skos:ConceptScheme ;
+    dct:title "Placement"@en ;
+    dct:title "Collocazione"@it ;
+    dct:description "The placement of a 3D model in the world as four components — scale, levelling, orientation, position — each with its origin (control, prior, arbitrary) and, for a prior, the sensor it comes from. The key of a concept (skos:notation) is the value of a RegistrationTransformNode's data.<component>_origin or data.<component>_sensor (s3Dgraphy node datamodel 1.6.86)."@en ;
+    dct:creator "Extended Matrix — StratiGraph WP3, CNR-ISPC" ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionInfo "0.1.0" ;
+    dct:issued "2026-12-24"^^<http://www.w3.org/2001/XMLSchema#date> ;
+    skos:hasTopConcept em:scale, em:levelling, em:orientation, em:position, em:control, em:prior, em:arbitrary, em:lidar, em:imu-gravity, em:compass, em:gnss, em:measured-distance .
+
+em:components a skos:Collection ;
+    skos:prefLabel "componenti della collocazione"@it ; skos:prefLabel "placement components"@en ;
+    skos:member em:scale, em:levelling, em:orientation, em:position .
+
+em:origins a skos:Collection ;
+    skos:prefLabel "origini di una componente"@it ; skos:prefLabel "origins of a component"@en ;
+    skos:member em:control, em:prior, em:arbitrary .
+
+em:sensors a skos:Collection ;
+    skos:prefLabel "sensori di un prior"@it ; skos:prefLabel "sensors of a prior"@en ;
+    skos:member em:lidar, em:imu-gravity, em:compass, em:gnss, em:measured-distance .
+
+em:scale a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:notation "scale" ;
+    skos:prefLabel "scala"@it ; skos:prefLabel "scale"@en ;
+    skos:definition "Il fattore che porta le unità del modello a unità di misura del mondo: un modello in scala misura in metri."@it ;
+    skos:definition "The factor that turns the units of the model into units of the world: a model in scale measures in metres."@en ;
+    dct:source "Luhmann, Robson, Kyle, Boehm, Close-Range Photogrammetry and 3D Imaging (3ª ed., De Gruyter 2020), la trasformazione spaziale di similitudine: tre traslazioni, tre rotazioni, un fattore di scala" ;
+    dct:source "Extended Matrix, MICRO «gli stati della collocazione di un modello, e i GCP del rilievo», E.D. 24 dic 2026" .
+
+em:levelling a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:notation "levelling" ;
+    skos:prefLabel "orizzontamento"@it ; skos:prefLabel "levelling"@en ;
+    skos:definition "Le rotazioni attorno agli assi X e Y: dove sta l'alto, perché l'orizzontale del modello sia l'orizzontale del mondo."@it ;
+    skos:definition "The rotations about the X and Y axes: which way is up, so that the horizontal of the model is the horizontal of the world."@en ;
+    dct:source "Luhmann, Robson, Kyle, Boehm, Close-Range Photogrammetry and 3D Imaging (3ª ed., De Gruyter 2020), la trasformazione spaziale di similitudine: tre traslazioni, tre rotazioni, un fattore di scala" ;
+    dct:source "Extended Matrix, MICRO «gli stati della collocazione di un modello, e i GCP del rilievo», E.D. 24 dic 2026" .
+
+em:orientation a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:notation "orientation" ;
+    skos:prefLabel "orientamento"@it ; skos:prefLabel "orientation"@en ;
+    skos:definition "La rotazione attorno all'asse Z, verticale: dove sta il nord."@it ;
+    skos:definition "The rotation about the vertical Z axis: where the north is."@en ;
+    dct:source "Luhmann, Robson, Kyle, Boehm, Close-Range Photogrammetry and 3D Imaging (3ª ed., De Gruyter 2020), la trasformazione spaziale di similitudine: tre traslazioni, tre rotazioni, un fattore di scala" ;
+    dct:source "Extended Matrix, MICRO «gli stati della collocazione di un modello, e i GCP del rilievo», E.D. 24 dic 2026" .
+
+em:position a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:notation "position" ;
+    skos:prefLabel "posizione"@it ; skos:prefLabel "position"@en ;
+    skos:definition "La traslazione X, Y, Z: dove sta il modello nel sistema di riferimento."@it ;
+    skos:definition "The translation X, Y, Z: where the model is in the frame of reference."@en ;
+    dct:source "Luhmann, Robson, Kyle, Boehm, Close-Range Photogrammetry and 3D Imaging (3ª ed., De Gruyter 2020), la trasformazione spaziale di similitudine: tre traslazioni, tre rotazioni, un fattore di scala" ;
+    dct:source "Extended Matrix, MICRO «gli stati della collocazione di un modello, e i GCP del rilievo», E.D. 24 dic 2026" .
+
+em:control a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:notation "control" ;
+    skos:prefLabel "punti di controllo"@it ; skos:prefLabel "control"@en ;
+    skos:definition "La componente viene da punti di controllo a terra: punti rilevati nel mondo e riconosciuti sul modello o sulle fotografie."@it ;
+    skos:definition "The component comes from ground control points: points surveyed in the world and recognised on the model or on the photographs."@en ;
+    dct:source "Luhmann, Robson, Kyle, Boehm, Close-Range Photogrammetry and 3D Imaging (3ª ed., De Gruyter 2020), la trasformazione spaziale di similitudine: tre traslazioni, tre rotazioni, un fattore di scala" ;
+    dct:source "Extended Matrix, MICRO «gli stati della collocazione di un modello, e i GCP del rilievo», E.D. 24 dic 2026" .
+
+em:prior a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:notation "prior" ;
+    skos:prefLabel "misura nota"@it ; skos:prefLabel "prior"@en ;
+    skos:definition "La componente viene da un sensore o da una misura nota, senza punti di controllo: un LiDAR per la scala, la gravità dell'IMU per l'orizzontamento, una bussola per il nord, un GNSS per la posizione."@it ;
+    skos:definition "The component comes from a sensor or a known measure, without control points: a LiDAR for the scale, the gravity of an IMU for the levelling, a compass for the north, a GNSS for the position."@en ;
+    dct:source "Extended Matrix, MICRO «gli stati della collocazione di un modello, e i GCP del rilievo», E.D. 24 dic 2026" .
+
+em:arbitrary a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:notation "arbitrary" ;
+    skos:prefLabel "arbitraria"@it ; skos:prefLabel "arbitrary"@en ;
+    skos:definition "Né punti di controllo né una misura: la componente l'ha scelta il programma (la scala di un bundle adjustment senza controllo, un nord qualunque)."@it ;
+    skos:definition "Neither control points nor a measure: the program chose the component (the scale of a bundle adjustment without control, any north)."@en ;
+    dct:source "Extended Matrix, MICRO «gli stati della collocazione di un modello, e i GCP del rilievo», E.D. 24 dic 2026" .
+
+em:lidar a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:notation "lidar" ;
+    skos:prefLabel "LiDAR"@it ; skos:prefLabel "LiDAR"@en ;
+    skos:definition "Un sensore a tempo di volo misura distanze: dà la scala."@it ;
+    skos:definition "A time-of-flight sensor measures distances: it gives the scale."@en ;
+    dct:source "Extended Matrix, MICRO «gli stati della collocazione di un modello, e i GCP del rilievo», E.D. 24 dic 2026" .
+
+em:imu-gravity a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:notation "imu_gravity" ;
+    skos:prefLabel "gravità dell'IMU"@it ; skos:prefLabel "IMU gravity"@en ;
+    skos:definition "Il vettore di gravità misurato dall'unità inerziale di un dispositivo: dà l'orizzontamento."@it ;
+    skos:definition "The gravity vector measured by the inertial unit of a device: it gives the levelling."@en ;
+    dct:source "Extended Matrix, MICRO «gli stati della collocazione di un modello, e i GCP del rilievo», E.D. 24 dic 2026" .
+
+em:compass a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:notation "compass" ;
+    skos:prefLabel "bussola"@it ; skos:prefLabel "compass"@en ;
+    skos:definition "Il nord magnetico di una bussola o di un magnetometro: dà l'orientamento."@it ;
+    skos:definition "The magnetic north of a compass or a magnetometer: it gives the orientation."@en ;
+    dct:source "Extended Matrix, MICRO «gli stati della collocazione di un modello, e i GCP del rilievo», E.D. 24 dic 2026" .
+
+em:gnss a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:notation "gnss" ;
+    skos:prefLabel "GNSS"@it ; skos:prefLabel "GNSS"@en ;
+    skos:definition "La posizione da un ricevitore satellitare: dà la posizione, con l'accuratezza del ricevitore."@it ;
+    skos:definition "The position from a satellite receiver: it gives the position, with the accuracy of the receiver."@en ;
+    dct:source "Extended Matrix, MICRO «gli stati della collocazione di un modello, e i GCP del rilievo», E.D. 24 dic 2026" .
+
+em:measured-distance a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:notation "measured_distance" ;
+    skos:prefLabel "distanza misurata"@it ; skos:prefLabel "measured distance"@en ;
+    skos:definition "Una distanza nota fra due punti del modello — un metro, una barra di scala, una distanza della stazione totale: dà la scala."@it ;
+    skos:definition "A known distance between two points of the model — a tape, a scale bar, a distance of a total station: it gives the scale."@en ;
+    dct:source "Extended Matrix, MICRO «gli stati della collocazione di un modello, e i GCP del rilievo», E.D. 24 dic 2026" .

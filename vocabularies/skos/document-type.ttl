@@ -1,0 +1,98 @@
+# Document type — modulo SKOS originato in Extended Matrix (em-document-type, 0.1.0).
+#
+# PERCHE' ESISTE. Un DocumentNode di s3Dgraphy si classifica su tre assi —
+# ruolo (analitico o comparativo), natura del contenuto (2D, 3D, audio),
+# geometria del suo modello di rappresentazione — e nessuno dei tre dice CHE
+# COSA È il documento: un giornale di scavo e un PDF bibliografico sono
+# indistinguibili se non risalendo la catena. E.D., 15 dic 2026 (MICRO «il
+# diario e tre difetti»): il tipo è un quarto dato, dichiarato e facoltativo.
+# La chiave di un concetto (skos:notation) è il valore che il grafo scrive in
+# data.document_subtype; la categoria (data.document_type) la dice la nota.
+# Stesse chiavi di em_document_types.json di s3Dgraphy (2.5).
+#
+# IL GIORNALE DI SCAVO è un documento, non una narrativa: è una fonte primaria
+# che produciamo noi e che si legge per cavarne proprietà delle unità
+# (l'estrattore è il ponte fra una frase dettata e una proprietà di una US).
+# La narrativa fa il mestiere opposto e potrà incorporarlo. Sotto il documento
+# restano le registrazioni, garanzia dell'atto (regola del 1° dicembre 2026);
+# le versioni della trascrizione sono i file del documento.
+#
+# ESTENDIBILE DAL PROGETTO: local:<slug>, mai in questo namespace.
+
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix em:   <https://w3id.org/extendedmatrix/vocab/document-type/> .
+
+em: a skos:ConceptScheme ;
+    dct:title "Document type"@en ;
+    dct:title "Tipo di documento"@it ;
+    dct:description "What a document is — a field journal, a filled record sheet, an excavation report, a publication, a drawing, an archival photograph, an oral source: a fourth datum of a DocumentNode beside its role, its content nature and its geometry, declared and optional. The key of a concept (skos:notation) is the value of the document's data.document_subtype (s3Dgraphy em_document_types 2.5). Extensible by the project with local terms (local:<slug>), never in this namespace."@en ;
+    dct:creator "Extended Matrix — StratiGraph WP3, CNR-ISPC" ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionInfo "0.1.0" ;
+    dct:issued "2026-12-25"^^<http://www.w3.org/2001/XMLSchema#date> ;
+    skos:hasTopConcept em:field-journal, em:record-sheet, em:excavation-report, em:publication,
+        em:technical-drawing, em:historical-photograph, em:oral-source .
+
+em:field-journal a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:notation "field_journal" ;
+    skos:prefLabel "giornale di scavo"@it ; skos:prefLabel "field journal"@en ;
+    skos:altLabel "diario di scavo"@it ; skos:altLabel "excavation diary"@en ;
+    skos:definition "Il resoconto giorno per giorno dello scavo, scritto o dettato sul campo: una fonte primaria che si legge per cavarne proprietà delle unità. Le registrazioni di una dettatura restano sotto di esso come garanzia dell'atto; le versioni della trascrizione sono i suoi file."@it ;
+    skos:definition "The day-by-day account of the excavation, written or dictated on site: a primary source read to draw properties of the units from it. The recordings of a dictation stay beneath it as the guarantee of the act; the versions of the transcript are its files."@en ;
+    skos:note "category: field_documentation"@en ;
+    dct:source "Extended Matrix, MICRO «il diario e tre difetti», E.D. 15 dic 2026 (razionale delle sette decisioni, punti 1 e 3)" .
+
+em:record-sheet a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:notation "record_sheet" ;
+    skos:prefLabel "scheda compilata"@it ; skos:prefLabel "filled record sheet"@en ;
+    skos:definition "Una scheda — di un'unità, di un reperto, di un campione, di una tomba — conservata e citata come documento: il foglio di carta, la sua scansione, il modulo esportato. Quando i suoi campi sono soltanto le proprietà del nodo che descrive, non è un documento."@it ;
+    skos:definition "A record sheet — of a unit, a find, a sample, a tomb — kept and cited as a document: the paper sheet, its scan, the exported form. When its fields are just the properties of the node it describes, it is not a document."@en ;
+    skos:note "category: field_documentation"@en ;
+    dct:source "Extended Matrix, MICRO «il diario e tre difetti», E.D. 15 dic 2026" .
+
+em:excavation-report a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:notation "excavation_report" ;
+    skos:prefLabel "relazione di scavo"@it ; skos:prefLabel "excavation report"@en ;
+    skos:definition "Il resoconto scritto dopo una campagna o una fase, che argomenta ciò che il giornale e le schede hanno registrato."@it ;
+    skos:definition "The account written after a campaign or a phase, which argues what the journal and the sheets recorded."@en ;
+    skos:note "category: field_documentation"@en ;
+    dct:source "Extended Matrix, MICRO «il diario e tre difetti», E.D. 15 dic 2026" .
+
+em:publication a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:notation "publication" ;
+    skos:prefLabel "pubblicazione"@it ; skos:prefLabel "publication"@en ;
+    skos:altLabel "articolo"@it ; skos:altLabel "monografia"@it ; skos:altLabel "article"@en ; skos:altLabel "monograph"@en ;
+    skos:definition "Un libro, un articolo, una monografia, un catalogo: una voce di bibliografia, citata col suo riferimento."@it ;
+    skos:definition "A book, an article, a monograph, a catalogue: an entry of a bibliography, cited by its reference."@en ;
+    skos:note "category: bibliographic_documentation"@en ;
+    skos:closeMatch <http://vocab.getty.edu/aat/300111999> ;
+    dct:source "s3Dgraphy em_document_types 2.3 (MICRO-PT46, E.D. 12 dic 2026): Getty AAT 300111999 «publications (documents)», letto su data.getty.edu il 12 dic 2026" .
+
+em:technical-drawing a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:notation "technical_drawing" ;
+    skos:prefLabel "disegno"@it ; skos:prefLabel "drawing"@en ;
+    skos:altLabel "disegno tecnico"@it ; skos:altLabel "technical drawing"@en ;
+    skos:definition "Una pianta, una sezione, un prospetto, un disegno di reperto: un disegno citato come fonte."@it ;
+    skos:definition "A plan, a section, an elevation, the drawing of a find: a drawing cited as a source."@en ;
+    skos:note "category: spatial_documentation"@en ;
+    dct:source "s3Dgraphy em_document_types (spatial_documentation.technical_drawing)" .
+
+em:historical-photograph a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:notation "historical_photograph" ;
+    skos:prefLabel "fotografia d'archivio"@it ; skos:prefLabel "archival photograph"@en ;
+    skos:altLabel "fotografia storica"@it ; skos:altLabel "historical photograph"@en ;
+    skos:definition "Una fotografia che viene da un archivio e mostra un luogo o uno scavo com'era: si cita per ciò che documenta di allora."@it ;
+    skos:definition "A photograph that comes from an archive and shows a place or an excavation as it was: cited for what it documents of that time."@en ;
+    skos:note "category: historical_documentation"@en ;
+    dct:source "s3Dgraphy em_document_types (historical_documentation.historical_photograph)" .
+
+em:oral-source a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:notation "oral_source" ;
+    skos:prefLabel "fonte orale"@it ; skos:prefLabel "oral source"@en ;
+    skos:altLabel "testimonianza orale"@it ; skos:altLabel "oral testimony"@en ;
+    skos:definition "Una testimonianza detta a voce — un'intervista, il ricordo di un luogo o di uno scavo passato — tenuta come documento. Una registrazione di campo lo diventa solo per promozione esplicita."@it ;
+    skos:definition "A testimony told aloud — an interview, the memory of a place or of a past excavation — held as a document. A field recording becomes one only by an explicit promotion."@en ;
+    skos:note "category: historical_documentation"@en ;
+    dct:source "Extended Matrix, MICRO «il diario e tre difetti», E.D. 15 dic 2026; s3Dgraphy dtc-profile, «a recording is an act, not a document» (E.D. 1 dic 2026)" .

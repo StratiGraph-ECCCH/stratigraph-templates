@@ -1,0 +1,42 @@
+# Modulo ORIGINATO: il TIPO di un documento, che cosa è (E.D., 15 dic 2026,
+# MICRO «il diario e tre difetti», punto 1). I tre assi di un DocumentNode di
+# s3Dgraphy — ruolo, natura del contenuto, geometria — non dicono che cosa sia
+# il documento: un giornale di scavo e un PDF bibliografico si somigliano. Il
+# tipo è un quarto dato, dichiarato e facoltativo. La CHIAVE di un concetto
+# (skos:notation) è il valore che il grafo scrive in data.document_subtype, la
+# sua categoria in data.document_type: le stesse chiavi di em_document_types.json
+# di s3Dgraphy (2.5), che ne è la fonte di verità per il linguaggio. Le chiavi
+# hanno il trattino basso, i nomi locali degli IRI il trattino
+# (field_journal → field-journal).
+scheme:
+  id: em-document-type
+  authority: Extended Matrix
+  origin: originated
+  version: "0.1.0"
+  lifecycle: proposed
+  curators: ["@zalmoxes-laran"]
+  labels:
+    it: "Tipo di documento (Extended Matrix)"
+    en: "Document type (Extended Matrix)"
+  status: resolvable
+  uri: "https://w3id.org/extendedmatrix/vocab/document-type/"
+  license: "CC BY 4.0"
+  attribution: "Extended Matrix — vocabolario originato in StratiGraph WP3 (CNR-ISPC), deciso da E. Demetrescu il 15 dic 2026; definizioni scritte qui."
+  resolve:
+    kind: skos_file
+    path: "vocabularies/skos/document-type.ttl"
+  # chi può aggiungere termini: il progetto, tracciato (chi, quando), fuori dal namespace
+  extensible: project
+  note: >
+    Sette concetti, non un albero: il giornale di scavo (field_journal), la
+    scheda compilata (record_sheet), la relazione di scavo
+    (excavation_report), la pubblicazione — articolo o monografia —
+    (publication), il disegno (technical_drawing), la fotografia d'archivio
+    (historical_photograph), la fonte orale (oral_source). Il giornale di
+    scavo è un DocumentNode, non un NarrativeNode: una fonte primaria che si
+    produce scavando e si legge per cavarne proprietà; le registrazioni di una
+    dettatura restano sotto di esso come garanzia dell'atto, le versioni della
+    trascrizione sono i suoi file. Gli altri tipi di em_document_types (3d_model,
+    cartography, material_analysis, dating_analysis, archival_document,
+    condition_report, intervention_report, anastylosis_trajectories, dataset)
+    restano per ora solo in s3Dgraphy. Nessun concetto AAT: non verificato.

@@ -1,0 +1,38 @@
+# Modulo ORIGINATO: gli STATI DELLA COLLOCAZIONE di un modello 3D (E.D., 24
+# dic 2026, MICRO «gli stati della collocazione di un modello, e i GCP del
+# rilievo»). Una collocazione (RegistrationTransformNode di s3Dgraphy) fissa
+# QUATTRO componenti — la scala, l'orizzontamento (le rotazioni attorno a X e
+# Y), l'orientamento (la rotazione attorno a Z, il nord), la posizione (X, Y,
+# Z) — e ognuna ha la sua ORIGINE: control (i punti di controllo), prior (un
+# sensore o una misura nota) o arbitrary; assente = «non so». Un prior può dire
+# il SENSORE (LiDAR, gravità dell'IMU, bussola, GNSS, distanza misurata). Il
+# grafo scrive la CHIAVE del concetto (skos:notation) in
+# data.<componente>_origin e data.<componente>_sensor (s3Dgraphy node datamodel
+# 1.6.86, em.ttl 1.6.47: em:<componente>Origin, em:<componente>Sensor). Le
+# chiavi hanno il trattino basso, i nomi locali degli IRI il trattino
+# (imu_gravity → imu-gravity).
+scheme:
+  id: em-placement
+  authority: Extended Matrix
+  origin: originated
+  version: "0.1.0"
+  lifecycle: proposed
+  curators: ["@zalmoxes-laran"]
+  labels:
+    it: "Stati della collocazione di un modello (componenti, origini, sensori — Extended Matrix)"
+    en: "Placement states of a model (components, origins, sensors — Extended Matrix)"
+  status: resolvable
+  uri: "https://w3id.org/extendedmatrix/vocab/placement/"
+  license: "CC BY 4.0"
+  attribution: "Extended Matrix — vocabolario originato in StratiGraph WP3 (CNR-ISPC), deciso da E. Demetrescu il 24 dic 2026; le componenti sono i sette parametri della similitudine spaziale della fotogrammetria (Luhmann et al.), definizioni scritte qui."
+  resolve:
+    kind: skos_file
+    path: "vocabularies/skos/placement.ttl"
+  note: >
+    Dodici concetti in tre collezioni: le componenti (scale, levelling,
+    orientation, position), le origini (control, prior, arbitrary) e i sensori
+    di un prior (lidar, imu_gravity, compass, gnss, measured_distance). Stesse
+    chiavi delle tuple di s3Dgraphy (RegistrationTransformNode.COMPONENTS,
+    ORIGINS, PRIOR_SENSORS), che ne è la fonte di verità per il linguaggio.
+    «Collocato» non è un concetto: è una lettura del grafo (tutte e quattro le
+    componenti con origine misurata, s3dgraphy api.is_placed).
