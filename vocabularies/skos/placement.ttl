@@ -1,4 +1,7 @@
-# Placement — modulo SKOS originato in Extended Matrix (em-placement, 0.1.0).
+# Placement — modulo SKOS originato in Extended Matrix (em-placement, 0.2.0).
+# 0.2.0 (27 dic 2026): la componente levelling si chiama «messa in piano»
+# (E.D., 27 dic; «orizzontamento» resta altLabel) e il sensore
+# three_point_level, la messa in piano da tre punti (MICRO-COL2).
 #
 # PERCHE' ESISTE. Un modello 3D esce da un programma in un sistema qualunque.
 # Metterlo nel mondo vuol dire fissare quattro cose, e ognuna può venire da
@@ -26,9 +29,9 @@ em: a skos:ConceptScheme ;
     dct:description "The placement of a 3D model in the world as four components — scale, levelling, orientation, position — each with its origin (control, prior, arbitrary) and, for a prior, the sensor it comes from. The key of a concept (skos:notation) is the value of a RegistrationTransformNode's data.<component>_origin or data.<component>_sensor (s3Dgraphy node datamodel 1.6.86)."@en ;
     dct:creator "Extended Matrix — StratiGraph WP3, CNR-ISPC" ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionInfo "0.1.0" ;
+    owl:versionInfo "0.2.0" ;
     dct:issued "2026-12-24"^^<http://www.w3.org/2001/XMLSchema#date> ;
-    skos:hasTopConcept em:scale, em:levelling, em:orientation, em:position, em:control, em:prior, em:arbitrary, em:lidar, em:imu-gravity, em:compass, em:gnss, em:measured-distance .
+    skos:hasTopConcept em:scale, em:levelling, em:orientation, em:position, em:control, em:prior, em:arbitrary, em:lidar, em:imu-gravity, em:compass, em:gnss, em:measured-distance, em:three-point-level .
 
 em:components a skos:Collection ;
     skos:prefLabel "componenti della collocazione"@it ; skos:prefLabel "placement components"@en ;
@@ -40,7 +43,7 @@ em:origins a skos:Collection ;
 
 em:sensors a skos:Collection ;
     skos:prefLabel "sensori di un prior"@it ; skos:prefLabel "sensors of a prior"@en ;
-    skos:member em:lidar, em:imu-gravity, em:compass, em:gnss, em:measured-distance .
+    skos:member em:lidar, em:imu-gravity, em:compass, em:gnss, em:measured-distance, em:three-point-level .
 
 em:scale a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
     skos:notation "scale" ;
@@ -52,7 +55,8 @@ em:scale a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
 
 em:levelling a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
     skos:notation "levelling" ;
-    skos:prefLabel "orizzontamento"@it ; skos:prefLabel "levelling"@en ;
+    skos:prefLabel "messa in piano"@it ; skos:prefLabel "levelling"@en ;
+    skos:altLabel "orizzontamento"@it ;
     skos:definition "Le rotazioni attorno agli assi X e Y: dove sta l'alto, perché l'orizzontale del modello sia l'orizzontale del mondo."@it ;
     skos:definition "The rotations about the X and Y axes: which way is up, so that the horizontal of the model is the horizontal of the world."@en ;
     dct:source "Luhmann, Robson, Kyle, Boehm, Close-Range Photogrammetry and 3D Imaging (3ª ed., De Gruyter 2020), la trasformazione spaziale di similitudine: tre traslazioni, tre rotazioni, un fattore di scala" ;
@@ -85,7 +89,7 @@ em:control a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
 em:prior a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
     skos:notation "prior" ;
     skos:prefLabel "misura nota"@it ; skos:prefLabel "prior"@en ;
-    skos:definition "La componente viene da un sensore o da una misura nota, senza punti di controllo: un LiDAR per la scala, la gravità dell'IMU per l'orizzontamento, una bussola per il nord, un GNSS per la posizione."@it ;
+    skos:definition "La componente viene da un sensore o da una misura nota, senza punti di controllo: un LiDAR per la scala, la gravità dell'IMU per la messa in piano, una bussola per il nord, un GNSS per la posizione."@it ;
     skos:definition "The component comes from a sensor or a known measure, without control points: a LiDAR for the scale, the gravity of an IMU for the levelling, a compass for the north, a GNSS for the position."@en ;
     dct:source "Extended Matrix, MICRO «gli stati della collocazione di un modello, e i GCP del rilievo», E.D. 24 dic 2026" .
 
@@ -106,7 +110,7 @@ em:lidar a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
 em:imu-gravity a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
     skos:notation "imu_gravity" ;
     skos:prefLabel "gravità dell'IMU"@it ; skos:prefLabel "IMU gravity"@en ;
-    skos:definition "Il vettore di gravità misurato dall'unità inerziale di un dispositivo: dà l'orizzontamento."@it ;
+    skos:definition "Il vettore di gravità misurato dall'unità inerziale di un dispositivo: dà la messa in piano."@it ;
     skos:definition "The gravity vector measured by the inertial unit of a device: it gives the levelling."@en ;
     dct:source "Extended Matrix, MICRO «gli stati della collocazione di un modello, e i GCP del rilievo», E.D. 24 dic 2026" .
 
@@ -130,3 +134,10 @@ em:measured-distance a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: 
     skos:definition "Una distanza nota fra due punti del modello — un metro, una barra di scala, una distanza della stazione totale: dà la scala."@it ;
     skos:definition "A known distance between two points of the model — a tape, a scale bar, a distance of a total station: it gives the scale."@en ;
     dct:source "Extended Matrix, MICRO «gli stati della collocazione di un modello, e i GCP del rilievo», E.D. 24 dic 2026" .
+
+em:three-point-level a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:notation "three_point_level" ;
+    skos:prefLabel "messa in piano da tre punti"@it ; skos:prefLabel "three-point levelling"@en ;
+    skos:definition "Tre punti di un piano orizzontale scelti sul modello — un pavimento, un piano di posa, la cresta di un muro noto come orizzontale: il piano che passa per i tre punti è l'orizzontale, la sua normale la verticale. Dà la messa in piano, e solo quella."@it ;
+    skos:definition "Three points of a horizontal plane picked on the model — a floor, a paving, the top of a wall known to be level: the plane through them is the horizontal, its normal the vertical. It gives the levelling, and only that."@en ;
+    dct:source "Extended Matrix, MICRO-COL2, E.D. 27 dic 2026" .
