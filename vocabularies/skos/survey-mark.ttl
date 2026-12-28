@@ -1,0 +1,96 @@
+# Survey mark — modulo SKOS originato in Extended Matrix (em-survey-mark, 0.1.0).
+#
+# PERCHE' ESISTE. «Ground control point» tiene insieme tre cose: l'oggetto
+# fisico (il chiodo, la borchia, il pilastrino, il target di carta), la sua
+# posizione (una misura, con strumento, operatore, data e incertezza) e il
+# record. Questo modulo nomina la prima: il caposaldo come TIPO di un E22
+# Human-Made Object (P2 has type), non come classe — E.D., 28 dic 2026. E le
+# dà i due assi di status che E.D. ha distinto il 27 dic: la durata voluta alla
+# nascita, che non cambia più, e lo stato di oggi, che cambia e porta una data.
+# Tre collezioni; tutti i concetti sono di vertice: le collezioni dicono a che
+# domanda rispondono, non una gerarchia.
+#
+# Separato da em-placement (la collocazione dei modelli) per scelta di E.D.
+
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix em:   <https://w3id.org/extendedmatrix/vocab/survey-mark/> .
+
+em: a skos:ConceptScheme ;
+    dct:title "Survey mark"@en ;
+    dct:title "Caposaldo"@it ;
+    dct:description "The survey mark as a type (E55) of a human-made object (E22) that serves as a metric-spatial reference on site, with two separate axes of status: the durability intended when it was set, which never changes, and its condition today, which changes and carries a date."@en ;
+    dct:creator "Extended Matrix — StratiGraph WP3, CNR-ISPC" ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionInfo "0.1.0" ;
+    dct:issued "2026-12-28"^^<http://www.w3.org/2001/XMLSchema#date> ;
+    skos:hasTopConcept em:survey-mark, em:cemented, em:expendable, em:temporary, em:in-place, em:lost, em:remeasured .
+
+em:the-mark a skos:Collection ;
+    skos:prefLabel "la cosa"@it ; skos:prefLabel "the thing"@en ;
+    skos:member em:survey-mark .
+
+em:intended-durability a skos:Collection ;
+    skos:prefLabel "durata voluta alla nascita"@it ; skos:prefLabel "intended durability"@en ;
+    skos:member em:cemented, em:expendable, em:temporary .
+
+em:condition-today a skos:Collection ;
+    skos:prefLabel "stato di oggi"@it ; skos:prefLabel "condition today"@en ;
+    skos:member em:in-place, em:lost, em:remeasured .
+
+em:survey-mark a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:notation "survey_mark" ;
+    skos:prefLabel "caposaldo"@it ; skos:prefLabel "survey mark"@en ;
+    skos:altLabel "punto di riferimento topografico"@it ; skos:altLabel "survey marker"@en, "survey monument"@en ;
+    skos:definition "Un oggetto messo dall'uomo nel cantiere per segnare un punto da misurare e ritrovare — un chiodo, una borchia, un pilastrino, un target di carta o plastica. Fa da riferimento metrico-spaziale: è uno strumento del rilievo, non un oggetto di studio. La sua posizione non è una sua proprietà ma il risultato di una misura, e lo stesso caposaldo può averne più d'una. Si usa come tipo (E55) di un E22 Human-Made Object."@it ;
+    skos:definition "An object set by people on site to mark a point to be measured and found again — a nail, a stud, a small pillar, a paper or plastic target. It serves as a metric-spatial reference: a tool of the survey, not an object of study. Its position is not a property of it but the result of a measurement, and the same mark may have more than one. Used as a type (E55) of an E22 Human-Made Object."@en ;
+    skos:scopeNote "Un tipo, non una classe: un E22 con P2 has type questo concetto. Fuori dal matrix: un chiodo piantato nel muro di una US sta fisicamente dentro la US, ma non ne è parte."@it ;
+    dct:source "NOAA National Geodetic Survey, Survey Mark Recovery e Mark Descriptions Help (geodesy.noaa.gov): il survey mark, i suoi tipi (disco, asta infissa) e il suo ritrovamento" ;
+    dct:source "CIDOC CRM 7.1.3, E22 Human-Made Object, E55 Type, P2 has type" ;
+    dct:source "Extended Matrix, nota di disegno «I capisaldi e il sistema di riferimento del cantiere», E.D. 27 dic 2026; decisione E.D. 28 dic 2026 (il caposaldo è un tipo)" .
+
+em:cemented a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:notation "cemented" ;
+    skos:prefLabel "cementato"@it ; skos:prefLabel "cemented"@en ;
+    skos:definition "Messo per restare decenni: fissato nel cemento o nella roccia, per essere ritrovato e rimisurato nelle campagne future."@it ;
+    skos:definition "Set to last for decades: fixed in concrete or rock, to be found again and remeasured in future campaigns."@en ;
+    dct:source "Extended Matrix, nota di disegno «I capisaldi e il sistema di riferimento del cantiere», E.D. 27 dic 2026" .
+
+em:expendable a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:notation "expendable" ;
+    skos:prefLabel "sacrificabile"@it ; skos:prefLabel "expendable"@en ;
+    skos:definition "Messo sapendo che un domani si può perdere: un chiodo nel terreno o in una struttura che lo scavo può togliere. Serve finché c'è."@it ;
+    skos:definition "Set knowing it may be lost one day: a nail in the ground or in a structure the excavation may remove. It serves while it lasts."@en ;
+    dct:source "Extended Matrix, nota di disegno «I capisaldi e il sistema di riferimento del cantiere», E.D. 27 dic 2026" .
+
+em:temporary a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:notation "temporary" ;
+    skos:prefLabel "temporaneo"@it ; skos:prefLabel "temporary"@en ;
+    skos:definition "Appoggiato per una sola sessione di rilievo — un target di carta o plastica — e tolto a fine giornata: quello è l'unico momento in cui si può misurare."@it ;
+    skos:definition "Laid down for a single survey session — a paper or plastic target — and removed at the end of the day: that is the only moment it can be measured."@en ;
+    dct:source "Extended Matrix, nota di disegno «I capisaldi e il sistema di riferimento del cantiere», E.D. 27 dic 2026" .
+
+em:in-place a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:notation "in_place" ;
+    skos:prefLabel "in posto"@it ; skos:prefLabel "in place"@en ;
+    skos:definition "Ritrovato dove era stato messo, alla data dell'accertamento: ci si può appoggiare."@it ;
+    skos:definition "Found where it was set, at the date of the check: it can be relied on."@en ;
+    dct:source "NOAA National Geodetic Survey, Survey Mark Recovery (geodesy.noaa.gov): il ritrovamento di un caposaldo e il suo stato" ;
+    dct:source "Extended Matrix, nota di disegno «I capisaldi e il sistema di riferimento del cantiere», E.D. 27 dic 2026" .
+
+em:lost a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:notation "lost" ;
+    skos:prefLabel "perduto"@it ; skos:prefLabel "lost"@en ;
+    skos:definition "Cercato e non ritrovato, o distrutto, alla data dell'accertamento. Le sue misure passate restano valide per i dati che le hanno usate."@it ;
+    skos:definition "Searched for and not found, or destroyed, at the date of the check. Its past measurements stay valid for the data that used them."@en ;
+    dct:source "NOAA National Geodetic Survey, Survey Mark Recovery (geodesy.noaa.gov): il ritrovamento di un caposaldo e il suo stato" ;
+    dct:source "Extended Matrix, nota di disegno «I capisaldi e il sistema di riferimento del cantiere», E.D. 27 dic 2026" .
+
+em:remeasured a skos:Concept ; skos:inScheme em: ; skos:topConceptOf em: ;
+    skos:notation "remeasured" ;
+    skos:prefLabel "rimisurato"@it ; skos:prefLabel "remeasured"@en ;
+    skos:definition "Ritrovato in posto e misurato di nuovo in una campagna successiva: ha più di una posizione, e la nuova non cancella le precedenti."@it ;
+    skos:definition "Found in place and measured again in a later campaign: it has more than one position, and the new one does not erase the earlier ones."@en ;
+    dct:source "NOAA National Geodetic Survey, Survey Mark Recovery (geodesy.noaa.gov): il ritrovamento di un caposaldo e il suo stato" ;
+    dct:source "Extended Matrix, nota di disegno «I capisaldi e il sistema di riferimento del cantiere», E.D. 27 dic 2026" .

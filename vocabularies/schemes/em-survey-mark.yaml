@@ -1,0 +1,39 @@
+# Modulo ORIGINATO: il CAPOSALDO e i suoi due assi di status (E.D., 27-28 dic
+# 2026; nota di disegno brain/progetti/stratigraph/design/
+# em-design-capisaldi-e-riferimento-20261227, handoff «gli status del
+# caposaldo» della chat StratiGraph server, 28 dic). Il caposaldo — chiodo,
+# borchia, pilastrino, target — è un artefatto umano che fa da riferimento
+# metrico-spaziale: in CIDOC un E22 Human-Made Object con P2 has type →
+# survey_mark (un TIPO, E55, non una classe: nessuna classe nel datamodel).
+# Due assi distinti, e la distinzione è il punto: la DURATA VOLUTA alla
+# nascita (cemented, expendable, temporary), un fatto sulla creazione che non
+# cambia più, e lo STATO DI OGGI (in_place, lost, remeasured), che cambia e
+# porta una data. Modulo separato da em-placement: quello dice come un modello
+# è collocato nel mondo, questo dice che cosa sono i punti fisici del cantiere.
+scheme:
+  id: em-survey-mark
+  authority: Extended Matrix
+  origin: originated
+  version: "0.1.0"
+  lifecycle: proposed
+  curators: ["@zalmoxes-laran"]
+  labels:
+    it: "Caposaldo: il tipo, la durata voluta, lo stato di oggi (Extended Matrix)"
+    en: "Survey mark: the type, the intended durability, the condition today (Extended Matrix)"
+  status: resolvable
+  uri: "https://w3id.org/extendedmatrix/vocab/survey-mark/"
+  license: "CC BY 4.0"
+  attribution: "Extended Matrix — vocabolario originato in StratiGraph WP3 (CNR-ISPC), deciso da E. Demetrescu il 27-28 dic 2026; il termine survey mark e il ritrovamento dei capisaldi nell'uso della geodesia (NOAA National Geodetic Survey), definizioni scritte qui."
+  resolve:
+    kind: skos_file
+    path: "vocabularies/skos/survey-mark.ttl"
+  note: >
+    Sette concetti in tre collezioni: la cosa (survey_mark, il tipo E55 di un
+    E22), la durata voluta alla nascita (cemented, expendable, temporary) e lo
+    stato di oggi (in_place, lost, remeasured). La durata voluta dice al campo
+    «questo è l'unico momento in cui puoi misurarlo»; lo stato dice alla
+    campagna successiva «su questo ti puoi ancora appoggiare». Lo stato porta
+    una data e chi l'ha accertato: stanno sul nodo che lo dichiara, non nel
+    vocabolario. Le chiavi (skos:notation) sono proposte: il datamodel di
+    s3Dgraphy non le scrive ancora, e come i capisaldi si rappresentano nel
+    grafo lo decide un'altra chat.
