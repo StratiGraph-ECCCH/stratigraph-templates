@@ -80,8 +80,8 @@ def test_the_published_4_0_0_is_untouched(iccd_compiled):
                      .read_text(encoding="utf-8"))
     assert "fallback" not in old["recipe"]["fields"]["interpretazione"]
     # 5.0.0 (COLORE, the readings moist and dry), 6.0.0 (CAMPIONATURE) and
-    # 6.0.1 (em-place-level 0.2.0) keep the fallback
-    assert iccd_compiled["header"]["version"] == "6.0.1"
+    # 6.0.1 (em-place-level 0.2.0) and 6.0.2 (dev253 qualia) keep the fallback
+    assert iccd_compiled["header"]["version"] == "6.0.2"
 
 
 # ── the synonyms (skos:altLabel) ─────────────────────────────────────────────

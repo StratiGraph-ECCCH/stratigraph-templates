@@ -26,7 +26,11 @@
 
 template:
   id: em-campione-2026
-  version: "1.0.1"
+  # 1.0.2 (2026-12-29) = PATCH: ricompilata sul datamodel di s3Dgraphy
+  # 1.6.0.dev253 (nodi 1.6.110, connessioni 1.6.96, qualia 1.6.42), che
+  # registra come qualia proprietà che la 1.0.1 scriveva come non registrate;
+  # caselle e valori di un record 1.0.1 restano gli stessi.
+  version: "1.0.2"
   standard:
     authority: "Extended Matrix"
     code: "CAMPIONE"

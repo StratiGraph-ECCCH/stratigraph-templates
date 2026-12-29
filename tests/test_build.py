@@ -114,7 +114,7 @@ def test_the_record_declares_the_version_it_followed(tmp_path):
     # and values (6.0.1 only moved em-place-level to 0.2.0); it is not rewritten
     assert (rec.template, rec.template_version) == (ICCD, "6.0.0")
     assert (ROOT / "dist" / "schede" / ICCD / f"{rec.template_version}.json").is_file()
-    assert find_template(ICCD).version == "6.0.1"
+    assert find_template(ICCD).version == "6.0.2"  # 6.0.2: recompiled on s3Dgraphy 1.6.0.dev253
     p = tmp_path / "r.yaml"
     p.write_text("record:\n  template: x\n  values: {}\n")
     with pytest.raises(TemplateSyntaxError, match="template_version"):

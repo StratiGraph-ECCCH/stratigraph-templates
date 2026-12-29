@@ -3,15 +3,15 @@
   "source": "s3dgraphy working tree at ../s3Dgraphy/src/s3dgraphy/JSON_config",
   "taken_from": {
     "config_dir": "../s3Dgraphy/src/s3dgraphy/JSON_config",
-    "git_commit": "11b370d6531db40244bd9b0ca804d03bfe580286",
+    "git_commit": "95fe6341f0dd236638b8dc30c8ddcc8b175d5d79",
     "git_dirty": false
   },
-  "taken_on": "2026-12-25",
-  "node_datamodel_version": "1.6.91",
-  "connections_version": "1.6.84",
-  "qualia_version": "1.6.37",
-  "em_ttl_version": "1.6.51",
-  "s3dgraphy_version": "1.6.0.dev243",
+  "taken_on": "2026-12-29",
+  "node_datamodel_version": "1.6.110",
+  "connections_version": "1.6.96",
+  "qualia_version": "1.6.42",
+  "em_ttl_version": "1.6.63",
+  "s3dgraphy_version": "1.6.0.dev253",
   "operations": [
     "add_node",
     "update_field",
@@ -27,6 +27,7 @@
     "BR",
     "CidocEntityNode",
     "CombinerNode",
+    "CommentNode",
     "CommunityNode",
     "D1 Digital Object",
     "DTCAcquisitionNode",
@@ -105,6 +106,7 @@
     "AuthorNode": "author",
     "CidocEntityNode": "cidoc_entity",
     "CombinerNode": "combiner",
+    "CommentNode": "comment",
     "CommunityNode": "community",
     "ContinuityNode": "BR",
     "DTCAcquisitionNode": "dtc_acquisition",
@@ -220,12 +222,14 @@
     "identified_with",
     "includes_study",
     "initiated",
+    "is_about",
     "is_after",
     "is_bonded_to",
     "is_comparable_to",
     "is_in_activity",
     "is_in_district",
     "is_in_functional_unit",
+    "is_in_horizon",
     "is_in_location",
     "is_in_paradata_nodegroup",
     "is_in_periodization",
@@ -386,7 +390,7 @@
       "deprecated": false,
       "spelling_of": null,
       "rdf": {
-        "predicate": "http://www.cidoc-crm.org/extensions/crmdig/L21_used_as_derivation_source",
+        "predicate": "http://www.cidoc-crm.org/cidoc-crm/P67_refers_to",
         "subproperty": null,
         "extension": "http://www.w3.org/ns/prov#wasDerivedFrom",
         "extension_when": null,
@@ -679,7 +683,7 @@
       "deprecated": false,
       "spelling_of": null,
       "rdf": {
-        "predicate": null,
+        "predicate": "http://www.cidoc-crm.org/cidoc-crm/P67_refers_to",
         "subproperty": null,
         "extension": "http://www.w3.org/ns/prov#wasDerivedFrom",
         "extension_when": null,
@@ -1008,6 +1012,22 @@
         "subject": "source"
       }
     },
+    "is_about": {
+      "reverse": "is_subject_of",
+      "symmetric": false,
+      "type_tag": null,
+      "deprecated": false,
+      "spelling_of": null,
+      "rdf": {
+        "predicate": "http://www.cidoc-crm.org/cidoc-crm/P129_is_about",
+        "subproperty": null,
+        "extension": null,
+        "extension_when": null,
+        "inverse_extension": null,
+        "inverse_extension_when": null,
+        "subject": "source"
+      }
+    },
     "is_after": {
       "reverse": "is_before",
       "symmetric": false,
@@ -1096,6 +1116,22 @@
       "spelling_of": null,
       "rdf": {
         "predicate": "http://www.cidoc-crm.org/cidoc-crm/P46i_forms_part_of",
+        "subproperty": null,
+        "extension": null,
+        "extension_when": null,
+        "inverse_extension": null,
+        "inverse_extension_when": null,
+        "subject": "source"
+      }
+    },
+    "is_in_horizon": {
+      "reverse": "horizon_includes",
+      "symmetric": false,
+      "type_tag": null,
+      "deprecated": false,
+      "spelling_of": null,
+      "rdf": {
+        "predicate": "http://www.cidoc-crm.org/cidoc-crm/P10_falls_within",
         "subproperty": null,
         "extension": null,
         "extension_when": null,
@@ -1474,7 +1510,7 @@
       "deprecated": false,
       "spelling_of": null,
       "rdf": {
-        "predicate": "http://www.cidoc-crm.org/extensions/crmdig/L21_used_as_derivation_source",
+        "predicate": "http://www.cidoc-crm.org/cidoc-crm/P67_refers_to",
         "subproperty": null,
         "extension": "http://www.w3.org/ns/prov#wasRevisionOf",
         "extension_when": null,
@@ -1509,6 +1545,7 @@
     "conservation_status",
     "construction_technique",
     "control_sample",
+    "criteria_of_distinction",
     "current_custodian",
     "damage_type",
     "dating_method",
@@ -1537,6 +1574,7 @@
     "finish",
     "footprint",
     "footprint_area",
+    "formation_mode",
     "fragility",
     "from_container",
     "geometry",
@@ -1545,6 +1583,8 @@
     "height",
     "iconographic_program",
     "iconographic_subject",
+    "inclusions",
+    "inorganic_components",
     "integrity",
     "intervention_history",
     "inventory_number",
@@ -1558,6 +1598,8 @@
     "methodology_used",
     "monumental_status",
     "narrative_content",
+    "observations",
+    "organic_components",
     "orientation",
     "origin_type",
     "ownership_chain",
@@ -1576,6 +1618,7 @@
     "relative_chronology",
     "religious_significance",
     "review_status",
+    "rim_diameter",
     "ritual_function",
     "sampling_group",
     "school",
@@ -1595,6 +1638,7 @@
     "uncertainty_factors",
     "validation_method",
     "volume",
+    "wall_face",
     "weight",
     "width"
   ],
@@ -1682,6 +1726,7 @@
     "https://w3id.org/em/ontology#Node",
     "https://w3id.org/em/ontology#NodeGroup",
     "https://w3id.org/em/ontology#NonStructuralVirtualSU",
+    "https://w3id.org/em/ontology#Note",
     "https://w3id.org/em/ontology#Obliterated",
     "https://w3id.org/em/ontology#Paradata",
     "https://w3id.org/em/ontology#ParadataNodeGroup",
@@ -1751,6 +1796,7 @@
     "https://w3id.org/em/ontology#cuts",
     "https://w3id.org/em/ontology#derivedFromDocument",
     "https://w3id.org/em/ontology#digestCovers",
+    "https://w3id.org/em/ontology#embargoUntil",
     "https://w3id.org/em/ontology#fieldSources",
     "https://w3id.org/em/ontology#fills",
     "https://w3id.org/em/ontology#firstAttestedInEpoch",
@@ -1780,14 +1826,17 @@
     "https://w3id.org/em/ontology#modelIdentifier",
     "https://w3id.org/em/ontology#modifiedAt",
     "https://w3id.org/em/ontology#modifiedVia",
+    "https://w3id.org/em/ontology#noteState",
     "https://w3id.org/em/ontology#onPage",
     "https://w3id.org/em/ontology#orcidVerified",
     "https://w3id.org/em/ontology#orientationOrigin",
     "https://w3id.org/em/ontology#orientationSensor",
+    "https://w3id.org/em/ontology#originSite",
     "https://w3id.org/em/ontology#originalLanguage",
     "https://w3id.org/em/ontology#overlies",
     "https://w3id.org/em/ontology#packaging",
     "https://w3id.org/em/ontology#parameters",
+    "https://w3id.org/em/ontology#pendingValidation",
     "https://w3id.org/em/ontology#physicallyEquals",
     "https://w3id.org/em/ontology#pivot",
     "https://w3id.org/em/ontology#position",
@@ -1807,12 +1856,16 @@
     "https://w3id.org/em/ontology#resourceScope",
     "https://w3id.org/em/ontology#retrievedFrom",
     "https://w3id.org/em/ontology#reviewRequested",
+    "https://w3id.org/em/ontology#rotation",
     "https://w3id.org/em/ontology#rotationDegrees",
     "https://w3id.org/em/ontology#rotationOrder",
     "https://w3id.org/em/ontology#sampledFrom",
     "https://w3id.org/em/ontology#scale",
     "https://w3id.org/em/ontology#scaleOrigin",
     "https://w3id.org/em/ontology#scaleSensor",
+    "https://w3id.org/em/ontology#shift_x",
+    "https://w3id.org/em/ontology#shift_y",
+    "https://w3id.org/em/ontology#shift_z",
     "https://w3id.org/em/ontology#software",
     "https://w3id.org/em/ontology#sourceDigest",
     "https://w3id.org/em/ontology#sourceLanguage",
@@ -1862,6 +1915,7 @@
       "applies_to": [
         "ActivityNodeGroup",
         "CombinerNode",
+        "DTCAcquisitionNode",
         "ExtractorNode"
       ],
       "kind": "node_element",
@@ -1870,7 +1924,8 @@
       "rdf": null,
       "also_declared_on": [
         "ExtractorNode",
-        "CombinerNode"
+        "CombinerNode",
+        "DTCAcquisitionNode"
       ]
     },
     "act_kind": {
@@ -1888,6 +1943,7 @@
       "applies_to": [
         "ActivityNodeGroup",
         "CombinerNode",
+        "DTCAcquisitionNode",
         "ExtractorNode"
       ],
       "kind": "node_element",
@@ -1896,7 +1952,8 @@
       "rdf": null,
       "also_declared_on": [
         "ExtractorNode",
-        "CombinerNode"
+        "CombinerNode",
+        "DTCAcquisitionNode"
       ]
     },
     "active_alternative": {
@@ -2035,14 +2092,16 @@
       "declared_on": "DTCProcessNode",
       "applies_to": [
         "DTCAcquisitionNode",
-        "DTCProcessNode"
+        "DTCProcessNode",
+        "RegistrationTransformNode"
       ],
       "kind": "node_element",
       "em_json": "data.date",
       "value": "date",
       "rdf": "crm:P4_has_time-span → crm:E52_Time-Span <step>/time, crm:P82_at_some_time_within",
       "also_declared_on": [
-        "DTCAcquisitionNode"
+        "DTCAcquisitionNode",
+        "RegistrationTransformNode"
       ]
     },
     "definition": {
@@ -2292,6 +2351,16 @@
       "value": null,
       "rdf": null
     },
+    "imported_from": {
+      "declared_on": "CommentNode",
+      "applies_to": [
+        "CommentNode"
+      ],
+      "kind": "node_element",
+      "em_json": "data.imported_from",
+      "value": null,
+      "rdf": null
+    },
     "interpolation": {
       "declared_on": "CombinerNode",
       "applies_to": [
@@ -2456,6 +2525,16 @@
         }
       }
     },
+    "origin_site": {
+      "declared_on": "ResourceNode",
+      "applies_to": [
+        "ResourceNode"
+      ],
+      "kind": "node_element",
+      "em_json": "data.origin_site",
+      "value": null,
+      "rdf": "em:originSite"
+    },
     "pattern_role": {
       "declared_on": "FunctionalUnitNodeGroup",
       "applies_to": [
@@ -2515,6 +2594,21 @@
       "value": null,
       "rdf": "crmdig:L11_had_output + prov:generated → crmdig:D1_Digital_Object <act>/product/<role>/<digest> (em:productRole, em:checksum, em:residency, dcterms:format, rdfs:seeAlso, rdfs:label)"
     },
+    "range": {
+      "declared_on": "PropertyNode",
+      "applies_to": [
+        "PropertyNode"
+      ],
+      "kind": "node_element",
+      "em_json": "data.range",
+      "value": null,
+      "rdf": {
+        "on": "crm:E54_Dimension",
+        "min": "crm:P90a_has_lower_value_limit",
+        "max": "crm:P90b_has_upper_value_limit",
+        "unit": "crm:P91_has_unit"
+      }
+    },
     "raster": {
       "declared_on": "ResourceNode",
       "applies_to": [
@@ -2534,6 +2628,36 @@
       "em_json": "data.raw_values",
       "value": null,
       "rdf": "em:rawValues"
+    },
+    "read_at": {
+      "declared_on": "ExtractorNode",
+      "applies_to": [
+        "ExtractorNode"
+      ],
+      "kind": "node_element",
+      "em_json": "data.read_at",
+      "value": null,
+      "rdf": "<x> crm:P4_has_time-span <x>/read_at, a crm:E52_Time-Span, crm:P82_at_some_time_within the ISO time"
+    },
+    "read_unit": {
+      "declared_on": "ExtractorNode",
+      "applies_to": [
+        "ExtractorNode"
+      ],
+      "kind": "node_element",
+      "em_json": "data.read_unit",
+      "value": null,
+      "rdf": "<x>/belief crminf:J4_that <x>/read_unit, a crminf:I17_One-Proposition_Set: J30_has_domain the property read, J32_has_property_type crm:P91_has_unit, J31_has_range the crm:E58_Measurement_Unit (QUDT IRI, else s3d:unit_<u>, labelled)"
+    },
+    "read_value": {
+      "declared_on": "ExtractorNode",
+      "applies_to": [
+        "ExtractorNode"
+      ],
+      "kind": "node_element",
+      "em_json": "data.read_value",
+      "value": null,
+      "rdf": "<x>/belief crminf:J4_that <x>/read_value, a crminf:I17_One-Proposition_Set: J30_has_domain the property read, J32_has_property_type crm:P90_has_value, J31_has_range the value (typed literal)"
     },
     "reading_condition": {
       "declared_on": "PropertyNode",
@@ -2864,53 +2988,53 @@
     }
   },
   "datamodel": {
-    "digest": "sha256:4d951a5d460eb93b87ce800d4e1372623bd34421cc9199c8cfd238b8b945c597",
+    "digest": "sha256:7aa7f28f47f547a02a5acdd926b623dd78964de6695ef47a35f8ed58c0e1a009",
     "versions": {
-      "nodes": "1.6.91",
-      "node_registry": "1.6.91",
-      "connections": "1.6.84",
-      "visual_rules": "1.6.76",
-      "qualia": "1.6.37",
-      "translations": "1.44"
+      "nodes": "1.6.110",
+      "node_registry": "1.6.110",
+      "connections": "1.6.96",
+      "visual_rules": "1.6.79",
+      "qualia": "1.6.42",
+      "translations": "1.54"
     },
     "digests": {
-      "nodes": "sha256:994341c8e1b9b69ee5abd9694834bab72c86beae5ec8dedb9dc80ea8db68ef1d",
-      "node_registry": "sha256:0b983a63c283157def3abf3f6f8d939992a6fd569767b44dc76121fe34fe7c60",
-      "connections": "sha256:7394ceaf9716090d3e2a7af1628cfcddf444c976f73c262340f556c3ebba6ff6",
-      "visual_rules": "sha256:8e43ca28d7ed3e72ee5010d604a91941432b7e6d609e9b4c01da8ab00cb5cb09",
-      "qualia": "sha256:f009dd90bfc0a0e0b193985fd773dc6c8ad24610d0f548fd8632285534d967e0",
-      "translations": "sha256:16d61445ac38586b32b7620cfd39dde07ac46d20708108d3ca93ec9fb0cfe078"
+      "nodes": "sha256:1703e01a69edc47eefff29b5cd9fbc56a7070314528357f9644749b97f3df10e",
+      "node_registry": "sha256:19665312981a3b8f499a916848d7239231916aeef866d8848cff8630a2825002",
+      "connections": "sha256:4a4300342d0a1ffb0bd3886dc92bf92b4f94359e74bb77fbfab3e58209c6543b",
+      "visual_rules": "sha256:4b115233e91096f8c53aea350e8a64ac31cdf9c11992bf122216e4c1deed63ea",
+      "qualia": "sha256:483afb3b9e89fae5fbd89183479768ce12f45f001bd8d3699c0630f300058a27",
+      "translations": "sha256:cc22880e3de2b4f347411d15c580d199b37d6f185c1c1cb63851255106f75cf0"
     },
     "files": {
       "nodes": {
         "file": "s3Dgraphy_node_datamodel.json",
-        "digest": "sha256:994341c8e1b9b69ee5abd9694834bab72c86beae5ec8dedb9dc80ea8db68ef1d",
-        "version": "1.6.91"
+        "digest": "sha256:1703e01a69edc47eefff29b5cd9fbc56a7070314528357f9644749b97f3df10e",
+        "version": "1.6.110"
       },
       "node_registry": {
         "file": "node_registry.generated.json",
-        "digest": "sha256:0b983a63c283157def3abf3f6f8d939992a6fd569767b44dc76121fe34fe7c60",
-        "version": "1.6.91"
+        "digest": "sha256:19665312981a3b8f499a916848d7239231916aeef866d8848cff8630a2825002",
+        "version": "1.6.110"
       },
       "connections": {
         "file": "s3Dgraphy_connections_datamodel.json",
-        "digest": "sha256:7394ceaf9716090d3e2a7af1628cfcddf444c976f73c262340f556c3ebba6ff6",
-        "version": "1.6.84"
+        "digest": "sha256:4a4300342d0a1ffb0bd3886dc92bf92b4f94359e74bb77fbfab3e58209c6543b",
+        "version": "1.6.96"
       },
       "visual_rules": {
         "file": "em_visual_rules.json",
-        "digest": "sha256:8e43ca28d7ed3e72ee5010d604a91941432b7e6d609e9b4c01da8ab00cb5cb09",
-        "version": "1.6.76"
+        "digest": "sha256:4b115233e91096f8c53aea350e8a64ac31cdf9c11992bf122216e4c1deed63ea",
+        "version": "1.6.79"
       },
       "qualia": {
         "file": "em_qualia_types.json",
-        "digest": "sha256:f009dd90bfc0a0e0b193985fd773dc6c8ad24610d0f548fd8632285534d967e0",
-        "version": "1.6.37"
+        "digest": "sha256:483afb3b9e89fae5fbd89183479768ce12f45f001bd8d3699c0630f300058a27",
+        "version": "1.6.42"
       },
       "translations": {
         "file": "datamodel_translations.json",
-        "digest": "sha256:16d61445ac38586b32b7620cfd39dde07ac46d20708108d3ca93ec9fb0cfe078",
-        "version": "1.44"
+        "digest": "sha256:cc22880e3de2b4f347411d15c580d199b37d6f185c1c1cb63851255106f75cf0",
+        "version": "1.54"
       }
     }
   }

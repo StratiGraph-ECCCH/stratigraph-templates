@@ -3,7 +3,7 @@
   "format_version": "1",
   "header": {
     "id": "iccd-us-2021",
-    "version": "6.0.1",
+    "version": "6.0.2",
     "standard": {
       "authority": "ICCD",
       "code": "US",
@@ -196,7 +196,7 @@
         "license": "CC BY 4.0"
       }
     ],
-    "digest": "sha256:1d103e3a23ac6cd5912b4cee9f4599f6c8ae74fad4a49f2e6b816759e53b648f"
+    "digest": "sha256:4c421d9b649f46aa1699e12c2777ccda17a4bb224d4ad655df441485b29b06a3"
   },
   "visual": {
     "identity": {
@@ -3028,7 +3028,7 @@
         ],
         "property": {
           "property_type": "criteria_of_distinction",
-          "registered_qualia": false
+          "registered_qualia": true
         }
       },
       "modo_formazione": {
@@ -3102,7 +3102,7 @@
         ],
         "property": {
           "property_type": "inorganic_components",
-          "registered_qualia": false
+          "registered_qualia": true
         }
       },
       "componenti_organici": {
@@ -3139,7 +3139,7 @@
         ],
         "property": {
           "property_type": "organic_components",
-          "registered_qualia": false
+          "registered_qualia": true
         }
       },
       "consistenza": {
@@ -3769,7 +3769,7 @@
         ],
         "property": {
           "property_type": "observations",
-          "registered_qualia": false
+          "registered_qualia": true
         }
       },
       "interpretazione": {

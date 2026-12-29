@@ -32,7 +32,7 @@ def _colore(t):
 
 def test_COLORE_is_a_list_of_readings_with_their_condition(iccd):
     f = _colore(iccd)
-    assert iccd.version in ("5.0.0", "6.0.0", "6.0.1")  # 6.0.0 (CAMPIONATURE) and 6.0.1 (em-place-level 0.2.0) keep it
+    assert iccd.version in ("5.0.0", "6.0.0", "6.0.1", "6.0.2")  # 6.0.0 (CAMPIONATURE), 6.0.1 (em-place-level 0.2.0) and 6.0.2 (dev253 qualia) keep it
     assert f.type == "term_list" and f.repeatable
     assert f.graph.verdict == "vocabulary" and f.graph.qualia == "color"
     # one quale, the condition its row element
@@ -58,7 +58,9 @@ def test_the_element_is_the_datamodels():
     el = snap["node_elements"]["reading_condition"]
     assert el["em_json"] == "data.reading_condition"
     assert "PropertyNode" in el["applies_to"]
-    assert snap["node_datamodel_version"] >= "1.6.58" and snap["qualia_version"] >= "1.6.22"
+    def _v(s):  # numeric, not string: "1.6.110" comes after "1.6.58"
+        return tuple(int(x) for x in s.split("."))
+    assert _v(snap["node_datamodel_version"]) >= (1, 6, 58) and _v(snap["qualia_version"]) >= (1, 6, 22)
 
 
 def test_the_module_says_moist_and_dry_with_the_words_of_the_voice(vocab):

@@ -76,7 +76,11 @@ template:
   # 6.0.1 (2026-12-25) = PATCH: il vocabolario em-place-level passa a 0.2.0
   # (edificio, struttura, deposizione_funeraria, piano functional); le caselle
   # e i valori di un record 6.0.0 restano gli stessi.
-  version: "6.0.1"
+  # 6.0.2 (2026-12-29) = PATCH: ricompilata sul datamodel di s3Dgraphy
+  # 1.6.0.dev253 (nodi 1.6.110, connessioni 1.6.96, qualia 1.6.42), che
+  # registra come qualia proprietà che la 6.0.1 scriveva come non registrate;
+  # caselle e valori di un record 6.0.1 restano gli stessi.
+  version: "6.0.2"
   standard:
     authority: ICCD
     code: US
