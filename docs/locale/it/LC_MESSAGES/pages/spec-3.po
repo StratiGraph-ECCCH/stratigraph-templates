@@ -146,8 +146,8 @@ msgstr "le etichette ci sono tutte (`skos:prefLabel` per lingua nel file SKOS) e
 msgid "the list says which languages **nobody who answers for them** has verified yet; verifying a language removes it from the list, and that is a readable commit;"
 msgstr "la lista dice quali lingue **nessuno che ne risponda** ha ancora verificato; la verifica di una lingua la toglie dalla lista, ed è un commit leggibile;"
 
-msgid "only an `originated` module carries it: an external scheme answers for its own labels."
-msgstr "solo un modulo `originated` la porta: uno schema esterno risponde delle proprie etichette."
+msgid "any scheme may carry it, `external` included: \"nobody has verified these translations\" is true whoever owns the thesaurus (the pyArchInit schemes, which stay external, carry it). It must be a list of language codes."
+msgstr "la porta qualunque schema, anche `external`: «nessuno ha verificato queste traduzioni» è vero di chiunque sia il thesaurus (gli schemi pyArchInit, che restano external, la portano). Deve essere una lista di codici lingua."
 
 msgid "**Why per scheme × language and not per label.** s3Dgraphy marks verification string by string (`validated_<lang>` in `datamodel_translations.json`), and there it works because every string is already a JSON object. In SKOS a label is a literal: marking them one by one would mean reifying them (SKOS-XL), for modules of ten or forty concepts that a person reviews one language at a time anyway. One mechanism for the whole suite: this one."
 msgstr "**Perché per schema × lingua e non per etichetta.** s3Dgraphy marca la verifica stringa per stringa (`validated_<lang>` in `datamodel_translations.json`), e lì funziona perché ogni stringa è già un oggetto JSON. In SKOS un'etichetta è un letterale: marcarla una per una vorrebbe dire reificarla (SKOS-XL), per moduli di dieci o quaranta concetti che una persona rivede comunque una lingua alla volta. Un meccanismo solo per tutta la suite: questo."

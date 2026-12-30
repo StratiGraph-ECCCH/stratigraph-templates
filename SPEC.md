@@ -746,8 +746,9 @@ scheme:
   resolve like the others: a draft is operational;
 * the list says which languages **nobody who answers for them** has verified yet; verifying
   a language removes it from the list, and that is a readable commit;
-* only an `originated` module carries it: an external scheme answers for its own
-  labels.
+* any scheme may carry it, `external` included: "nobody has verified these
+  translations" is true whoever owns the thesaurus (the pyArchInit schemes, which stay
+  external, carry it). It must be a list of language codes.
 
 **Why per scheme × language and not per label.** s3Dgraphy marks verification
 string by string (`validated_<lang>` in `datamodel_translations.json`), and there it

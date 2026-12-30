@@ -72,7 +72,7 @@ class Scheme:
     #: declared schemes only: the originated module that answers for it until
     #: the authority publishes (SPEC §3.2)
     provisional: Optional[str] = None
-    #: originated schemes only: languages whose labels nobody has verified yet
+    #: any origin: languages whose labels nobody has verified yet
     #: (operational now, corrected after review — SPEC §3.3)
     unverified_languages: List[str] = dc_field(default_factory=list)
     #: originated schemes only: who may add terms beside ours — ``project``:
@@ -262,15 +262,12 @@ class Vocabularies:
                             f"{p.name}: scheme '{s['id']}' is originated, so it must declare "
                             f"'{required}' — a module we maintain without one is unciteable"
                         )
+            # Allowed on any scheme, external included: "nobody has verified these
+            # translations" is true and useful whoever owns the thesaurus (E.D., 30 Dec 2026).
             unverified = s.get("unverified_languages") or []
             if not isinstance(unverified, list) or not all(isinstance(x, str) and x for x in unverified):
                 raise VocabularyError(
                     f"{p.name}: scheme '{s['id']}' unverified_languages must be a list of language codes"
-                )
-            if unverified and origin != "originated":
-                raise VocabularyError(
-                    f"{p.name}: scheme '{s['id']}' is {origin}: only a module we maintain says which of "
-                    f"its languages nobody has verified — an external scheme answers for its own labels"
                 )
             extensible = s.get("extensible")
             if extensible not in (None, "project"):

@@ -93,10 +93,18 @@ def test_il_provvisorio_deve_essere_risolvibile(tmp_path):
         Vocabularies.load(schemes_dir=tmp_path, alignments_dir=tmp_path)
 
 
-def test_unverified_languages_solo_su_un_modulo_nostro(tmp_path):
+def test_unverified_languages_ammesso_anche_su_uno_schema_esterno(tmp_path):
     _scheme(tmp_path, "ext", "scheme:\n  id: ext\n  authority: E\n  status: declared\n"
             "  labels: {it: e}\n  unverified_languages: [de]\n")
-    with pytest.raises(VocabularyError, match="only a module we maintain"):
+    v = Vocabularies.load(schemes_dir=tmp_path, alignments_dir=tmp_path)
+    assert v.schemes["ext"].origin == "external"
+    assert v.schemes["ext"].unverified_languages == ["de"]
+
+
+def test_unverified_languages_deve_essere_una_lista_di_codici(tmp_path):
+    _scheme(tmp_path, "ext", "scheme:\n  id: ext\n  authority: E\n  status: declared\n"
+            "  labels: {it: e}\n  unverified_languages: de\n")
+    with pytest.raises(VocabularyError, match="list of language codes"):
         Vocabularies.load(schemes_dir=tmp_path, alignments_dir=tmp_path)
 
 
