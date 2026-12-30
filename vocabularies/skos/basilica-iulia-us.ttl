@@ -1,0 +1,54 @@
+# Basilica Iulia — Catalogo delle US: i vocabolari del progetto in SKOS.
+# GENERATO da tools/basilica_iulia_to_skos.py — non modificare a mano.
+# Autori: Basilica Iulia project (CNR-ISPC). Licenza CC BY 4.0. Origin: external.
+# Termini come il foglio li scrive, in italiano; nessuna traduzione aggiunta.
+
+@prefix causa-di-formazione: <https://w3id.org/extendedmatrix/vocab/basilica-iulia/us/causa-di-formazione/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix positiva-negativa: <https://w3id.org/extendedmatrix/vocab/basilica-iulia/us/positiva-negativa/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+causa-di-formazione:artificiale a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_US.xlsx, foglio «Vocabolario Causa di Formazione», riga 3" ;
+    skos:inScheme causa-di-formazione: ;
+    skos:prefLabel "Artificiale"@it ;
+    skos:topConceptOf causa-di-formazione: .
+
+causa-di-formazione:naturale a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_US.xlsx, foglio «Vocabolario Causa di Formazione», riga 2" ;
+    skos:inScheme causa-di-formazione: ;
+    skos:prefLabel "Naturale"@it ;
+    skos:topConceptOf causa-di-formazione: .
+
+positiva-negativa:negativa a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_US.xlsx, foglio «Vocabolario PositivaNegativa», riga 3" ;
+    skos:inScheme positiva-negativa: ;
+    skos:prefLabel "Negativa"@it ;
+    skos:topConceptOf positiva-negativa: .
+
+positiva-negativa:positiva a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_US.xlsx, foglio «Vocabolario PositivaNegativa», riga 2" ;
+    skos:inScheme positiva-negativa: ;
+    skos:prefLabel "Positiva"@it ;
+    skos:topConceptOf positiva-negativa: .
+
+causa-di-formazione: a skos:ConceptScheme ;
+    dct:creator "Basilica Iulia project (CNR-ISPC)" ;
+    dct:description "Indicare se la causa di formazione dell'US è naturale (es. se si tratta di sedimentazione fluviale, deposito eolico, ecc.) oppure è artificiale ossia creata dall'uomo volontariamente o involontariamente (ad es. si tratta di una struttura costruita, una fossa scavata, ecc.)"@it ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:publisher "Basilica Iulia project (CNR-ISPC)" ;
+    dct:source "CATALOGUE_US.xlsx, foglio «Vocabolario Causa di Formazione»" ;
+    dct:title "Basilica Iulia — catalogue of the stratigraphic units (US), list «Causa di formazione»"@en,
+        "Basilica Iulia — Catalogo delle US, Causa di formazione"@it ;
+    owl:versionInfo "0.1.0" .
+
+positiva-negativa: a skos:ConceptScheme ;
+    dct:creator "Basilica Iulia project (CNR-ISPC)" ;
+    dct:description "Indicare se l'US è positiva o negativa"@it ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:publisher "Basilica Iulia project (CNR-ISPC)" ;
+    dct:source "CATALOGUE_US.xlsx, foglio «Vocabolario PositivaNegativa»" ;
+    dct:title "Basilica Iulia — catalogue of the stratigraphic units (US), list «Positiva/Negativa»"@en,
+        "Basilica Iulia — Catalogo delle US, Positiva/Negativa"@it ;
+    owl:versionInfo "0.1.0" .

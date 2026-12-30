@@ -3,10 +3,11 @@ scheme:
   id: pyarchinit-inventario-materiali-3.2
   authority: pyArchInit
   origin: external
-  version: 5.21.0-alpha
+  version: 5.33.5-alpha
   lifecycle: proposed
   curators:
   - '@zalmoxes-laran'
+  - '@enzococca'
   labels:
     it: pyArchInit — Scheda Inventario Materiali, 3.2 Classe materiale
     en: pyArchInit — Scheda Inventario Materiali, list 3.2 «Classe materiale»
@@ -17,6 +18,17 @@ scheme:
     Cocca e dei contributori di pyArchInit, GPL-2.0-or-later. Portato in SKOS da Extended Matrix (CNR-ISPC,
     StratiGraph WP3) con tools/pyarchinit_thesaurus_to_skos.py: termini, sigle e descrizioni come pyArchInit
     li scrive, nessuna traduzione aggiunta.'
+  unverified_languages:
+  - ar
+  - ca
+  - de
+  - el
+  - en
+  - es
+  - fr
+  - pl
+  - pt
+  - ro
   resolve:
     kind: skos_file
     path: vocabularies/skos/pyarchinit-inventario-materiali.ttl

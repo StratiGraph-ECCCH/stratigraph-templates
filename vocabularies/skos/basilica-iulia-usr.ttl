@@ -1,0 +1,424 @@
+# Basilica Iulia — Catalogo delle USR: i vocabolari del progetto in SKOS.
+# GENERATO da tools/basilica_iulia_to_skos.py — non modificare a mano.
+# Autori: Basilica Iulia project (CNR-ISPC). Licenza CC BY 4.0. Origin: external.
+# Termini come il foglio li scrive, in italiano; nessuna traduzione aggiunta.
+
+@prefix componenti-inorganiche: <https://w3id.org/extendedmatrix/vocab/basilica-iulia/usr/componenti-inorganiche/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix forma: <https://w3id.org/extendedmatrix/vocab/basilica-iulia/usr/forma/> .
+@prefix materiale: <https://w3id.org/extendedmatrix/vocab/basilica-iulia/usr/materiale/> .
+@prefix materiali: <https://w3id.org/extendedmatrix/vocab/basilica-iulia/usr/materiali/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix posa-in-opera: <https://w3id.org/extendedmatrix/vocab/basilica-iulia/usr/posa-in-opera/> .
+@prefix rivestimento: <https://w3id.org/extendedmatrix/vocab/basilica-iulia/usr/rivestimento/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix tipologia: <https://w3id.org/extendedmatrix/vocab/basilica-iulia/usr/tipologia/> .
+
+componenti-inorganiche:calce a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario componenti inorg.», riga 2" ;
+    skos:inScheme componenti-inorganiche: ;
+    skos:prefLabel "Calce"@it ;
+    skos:topConceptOf componenti-inorganiche: .
+
+componenti-inorganiche:calcite a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario componenti inorg.», riga 3" ;
+    skos:inScheme componenti-inorganiche: ;
+    skos:prefLabel "Calcite"@it ;
+    skos:topConceptOf componenti-inorganiche: .
+
+componenti-inorganiche:cocciopesto a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario componenti inorg.», riga 4" ;
+    skos:inScheme componenti-inorganiche: ;
+    skos:prefLabel "Cocciopesto"@it ;
+    skos:topConceptOf componenti-inorganiche: .
+
+componenti-inorganiche:granulometria-fine a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario componenti inorg.», riga 5" ;
+    skos:inScheme componenti-inorganiche: ;
+    skos:prefLabel "Granulometria fine"@it ;
+    skos:topConceptOf componenti-inorganiche: .
+
+componenti-inorganiche:granulometria-grossa a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario componenti inorg.», riga 6" ;
+    skos:inScheme componenti-inorganiche: ;
+    skos:prefLabel "Granulometria grossa"@it ;
+    skos:topConceptOf componenti-inorganiche: .
+
+componenti-inorganiche:granulometria-media a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario componenti inorg.», riga 7" ;
+    skos:inScheme componenti-inorganiche: ;
+    skos:prefLabel "Granulometria media"@it ;
+    skos:topConceptOf componenti-inorganiche: .
+
+componenti-inorganiche:granulometria-medio-fine a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario componenti inorg.», riga 8" ;
+    skos:inScheme componenti-inorganiche: ;
+    skos:prefLabel "Granulometria medio-fine"@it ;
+    skos:topConceptOf componenti-inorganiche: .
+
+componenti-inorganiche:granulometria-medio-grossa a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario componenti inorg.», riga 9" ;
+    skos:inScheme componenti-inorganiche: ;
+    skos:prefLabel "Granulometria medio-grossa"@it ;
+    skos:topConceptOf componenti-inorganiche: .
+
+componenti-inorganiche:grumi-di-calce a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario componenti inorg.», riga 10" ;
+    skos:inScheme componenti-inorganiche: ;
+    skos:prefLabel "Grumi di calce"@it ;
+    skos:topConceptOf componenti-inorganiche: .
+
+componenti-inorganiche:pozzolana-nera a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario componenti inorg.», riga 11" ;
+    skos:inScheme componenti-inorganiche: ;
+    skos:prefLabel "Pozzolana nera"@it ;
+    skos:topConceptOf componenti-inorganiche: .
+
+componenti-inorganiche:pozzolana-rossa a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario componenti inorg.», riga 12" ;
+    skos:inScheme componenti-inorganiche: ;
+    skos:prefLabel "Pozzolana rossa"@it ;
+    skos:topConceptOf componenti-inorganiche: .
+
+componenti-inorganiche:sabbia a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario componenti inorg.», riga 13" ;
+    skos:inScheme componenti-inorganiche: ;
+    skos:prefLabel "Sabbia"@it ;
+    skos:topConceptOf componenti-inorganiche: .
+
+forma:circolari a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario forma», riga 2" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Circolari"@it ;
+    skos:topConceptOf forma: .
+
+forma:irregolari a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario forma», riga 3" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Irregolari"@it ;
+    skos:topConceptOf forma: .
+
+forma:parallelepipedi-e a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario forma», riga 4" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Parallelepipedi/e"@it ;
+    skos:topConceptOf forma: .
+
+forma:quadrati-e a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario forma», riga 5" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Quadrati/e"@it ;
+    skos:topConceptOf forma: .
+
+forma:rettangolari a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario forma», riga 6" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Rettangolari"@it ;
+    skos:topConceptOf forma: .
+
+forma:romboidali a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario forma», riga 7" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Romboidali"@it ;
+    skos:topConceptOf forma: .
+
+forma:trapezoidali a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario forma», riga 8" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Trapezoidali"@it ;
+    skos:topConceptOf forma: .
+
+forma:triangolari a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario forma», riga 9" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Triangolari"@it ;
+    skos:topConceptOf forma: .
+
+materiale:elementi-in-cotto a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario materiale», riga 2" ;
+    skos:inScheme materiale: ;
+    skos:prefLabel "Elementi in cotto"@it ;
+    skos:topConceptOf materiale: .
+
+materiale:elementi-lapidei a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario materiale», riga 3" ;
+    skos:inScheme materiale: ;
+    skos:prefLabel "Elementi lapidei"@it ;
+    skos:topConceptOf materiale: .
+
+materiale:intonaco a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario materiale», riga 4" ;
+    skos:inScheme materiale: ;
+    skos:prefLabel "Intonaco"@it ;
+    skos:topConceptOf materiale: .
+
+materiale:malta a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario materiale», riga 5" ;
+    skos:inScheme materiale: ;
+    skos:prefLabel "Malta"@it ;
+    skos:topConceptOf materiale: .
+
+materiale:marmo a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario materiale», riga 6" ;
+    skos:inScheme materiale: ;
+    skos:prefLabel "Marmo"@it ;
+    skos:topConceptOf materiale: .
+
+materiali:ciottoli a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario materiali», riga 2" ;
+    skos:inScheme materiali: ;
+    skos:prefLabel "Ciottoli"@it ;
+    skos:topConceptOf materiali: .
+
+materiali:lastre-grande-modulo a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario materiali», riga 3" ;
+    skos:inScheme materiali: ;
+    skos:prefLabel "Lastre (grande modulo)"@it ;
+    skos:topConceptOf materiali: .
+
+materiali:lastre-piccolo-modulo a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario materiali», riga 4" ;
+    skos:inScheme materiali: ;
+    skos:prefLabel "Lastre (piccolo modulo)"@it ;
+    skos:topConceptOf materiali: .
+
+materiali:mattoncini a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario materiali», riga 5" ;
+    skos:inScheme materiali: ;
+    skos:prefLabel "Mattoncini"@it ;
+    skos:topConceptOf materiali: .
+
+materiali:piastrelle a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario materiali», riga 6" ;
+    skos:inScheme materiali: ;
+    skos:prefLabel "Piastrelle"@it ;
+    skos:topConceptOf materiali: .
+
+materiali:tessere a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario materiali», riga 7" ;
+    skos:inScheme materiali: ;
+    skos:prefLabel "Tessere"@it ;
+    skos:topConceptOf materiali: .
+
+posa-in-opera:di-piatto-a-motivi-decorativi a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario posa in opera», riga 2" ;
+    skos:inScheme posa-in-opera: ;
+    skos:prefLabel "Di piatto a motivi decorativi"@it ;
+    skos:topConceptOf posa-in-opera: .
+
+posa-in-opera:di-piatto-a-spina-di-pesce a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario posa in opera», riga 3" ;
+    skos:inScheme posa-in-opera: ;
+    skos:prefLabel "Di piatto a spina di pesce"@it ;
+    skos:topConceptOf posa-in-opera: .
+
+posa-in-opera:di-piatto-in-file-parallele a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario posa in opera», riga 4" ;
+    skos:inScheme posa-in-opera: ;
+    skos:prefLabel "Di piatto in file parallele"@it ;
+    skos:topConceptOf posa-in-opera: .
+
+posa-in-opera:di-taglio-a-motivi-decorativi a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario posa in opera», riga 5" ;
+    skos:inScheme posa-in-opera: ;
+    skos:prefLabel "Di taglio a motivi decorativi"@it ;
+    skos:topConceptOf posa-in-opera: .
+
+posa-in-opera:di-taglio-a-spina-di-pesce a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario posa in opera», riga 6" ;
+    skos:inScheme posa-in-opera: ;
+    skos:prefLabel "Di taglio a spina di pesce"@it ;
+    skos:topConceptOf posa-in-opera: .
+
+posa-in-opera:di-taglio-in-file-parallele a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario posa in opera», riga 7" ;
+    skos:inScheme posa-in-opera: ;
+    skos:prefLabel "Di taglio in file parallele"@it ;
+    skos:topConceptOf posa-in-opera: .
+
+rivestimento:battuto a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario rivestimento», riga 2" ;
+    skos:inScheme rivestimento: ;
+    skos:prefLabel "Battuto"@it ;
+    skos:topConceptOf rivestimento: .
+
+rivestimento:cocciopesto a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario rivestimento», riga 3" ;
+    skos:inScheme rivestimento: ;
+    skos:prefLabel "Cocciopesto"@it ;
+    skos:topConceptOf rivestimento: .
+
+rivestimento:lava-pesta a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario rivestimento», riga 4" ;
+    skos:inScheme rivestimento: ;
+    skos:prefLabel "Lava pesta"@it ;
+    skos:topConceptOf rivestimento: .
+
+rivestimento:mosaico-figurato a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario rivestimento», riga 5" ;
+    skos:inScheme rivestimento: ;
+    skos:prefLabel "Mosaico figurato"@it ;
+    skos:topConceptOf rivestimento: .
+
+rivestimento:mosaico-geometrico a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario rivestimento», riga 6" ;
+    skos:inScheme rivestimento: ;
+    skos:prefLabel "Mosaico geometrico"@it ;
+    skos:topConceptOf rivestimento: .
+
+rivestimento:opus-scutulatum a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario rivestimento», riga 7" ;
+    skos:inScheme rivestimento: ;
+    skos:prefLabel "Opus scutulatum"@it ;
+    skos:topConceptOf rivestimento: .
+
+rivestimento:opus-sectile a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario rivestimento», riga 8" ;
+    skos:inScheme rivestimento: ;
+    skos:prefLabel "Opus sectile"@it ;
+    skos:topConceptOf rivestimento: .
+
+rivestimento:opus-signinum a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario rivestimento», riga 9" ;
+    skos:inScheme rivestimento: ;
+    skos:prefLabel "Opus signinum"@it ;
+    skos:topConceptOf rivestimento: .
+
+rivestimento:opus-spicatum a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario rivestimento», riga 10" ;
+    skos:inScheme rivestimento: ;
+    skos:prefLabel "Opus spicatum"@it ;
+    skos:topConceptOf rivestimento: .
+
+rivestimento:opus-tessellatum a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario rivestimento», riga 11" ;
+    skos:inScheme rivestimento: ;
+    skos:prefLabel "Opus tessellatum"@it ;
+    skos:topConceptOf rivestimento: .
+
+rivestimento:opus-vermiculatum a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario rivestimento», riga 12" ;
+    skos:inScheme rivestimento: ;
+    skos:prefLabel "Opus vermiculatum"@it ;
+    skos:topConceptOf rivestimento: .
+
+rivestimento:pittura-a-fresco a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario rivestimento», riga 13" ;
+    skos:inScheme rivestimento: ;
+    skos:prefLabel "Pittura a fresco"@it ;
+    skos:topConceptOf rivestimento: .
+
+rivestimento:pittura-a-semifresco a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario rivestimento», riga 14" ;
+    skos:inScheme rivestimento: ;
+    skos:prefLabel "Pittura a semifresco"@it ;
+    skos:topConceptOf rivestimento: .
+
+rivestimento:pittura-a-tempera a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario rivestimento», riga 15" ;
+    skos:inScheme rivestimento: ;
+    skos:prefLabel "Pittura a tempera"@it ;
+    skos:topConceptOf rivestimento: .
+
+rivestimento:rivestimento-di-lastre-lisce a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario rivestimento», riga 16" ;
+    skos:inScheme rivestimento: ;
+    skos:prefLabel "Rivestimento di lastre lisce"@it ;
+    skos:topConceptOf rivestimento: .
+
+rivestimento:rivestimento-di-lastre-modanate a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario rivestimento», riga 17" ;
+    skos:inScheme rivestimento: ;
+    skos:prefLabel "Rivestimento di lastre modanate"@it ;
+    skos:topConceptOf rivestimento: .
+
+rivestimento:stucco a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario rivestimento», riga 18" ;
+    skos:inScheme rivestimento: ;
+    skos:prefLabel "Stucco"@it ;
+    skos:topConceptOf rivestimento: .
+
+tipologia:rivestimento-di-soffitto a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario tipologia», riga 4" ;
+    skos:inScheme tipologia: ;
+    skos:prefLabel "Rivestimento di soffitto"@it ;
+    skos:topConceptOf tipologia: .
+
+tipologia:rivestimento-parietale a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario tipologia», riga 2" ;
+    skos:inScheme tipologia: ;
+    skos:prefLabel "Rivestimento parietale"@it ;
+    skos:topConceptOf tipologia: .
+
+tipologia:rivestimento-pavimentale a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_USR.xlsx, foglio «Vocabolario tipologia», riga 3" ;
+    skos:inScheme tipologia: ;
+    skos:prefLabel "Rivestimento pavimentale"@it ;
+    skos:topConceptOf tipologia: .
+
+tipologia: a skos:ConceptScheme ;
+    dct:creator "Basilica Iulia project (CNR-ISPC)" ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:publisher "Basilica Iulia project (CNR-ISPC)" ;
+    dct:source "CATALOGUE_USR.xlsx, foglio «Vocabolario tipologia»" ;
+    dct:title "Basilica Iulia — catalogue of the coating units (USR), list «Tipologia»"@en,
+        "Basilica Iulia — Catalogo delle USR, Tipologia"@it ;
+    owl:versionInfo "0.1.0" ;
+    skos:editorialNote "Il menu della colonna si ferma alla riga 3: «Rivestimento di soffitto» (riga 4) è nella lista ma il foglio non la propone."@it .
+
+materiale: a skos:ConceptScheme ;
+    dct:creator "Basilica Iulia project (CNR-ISPC)" ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:publisher "Basilica Iulia project (CNR-ISPC)" ;
+    dct:source "CATALOGUE_USR.xlsx, foglio «Vocabolario materiale»" ;
+    dct:title "Basilica Iulia — catalogue of the coating units (USR), list «Materiale»"@en,
+        "Basilica Iulia — Catalogo delle USR, Materiale"@it ;
+    owl:versionInfo "0.1.0" .
+
+materiali: a skos:ConceptScheme ;
+    dct:creator "Basilica Iulia project (CNR-ISPC)" ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:publisher "Basilica Iulia project (CNR-ISPC)" ;
+    dct:source "CATALOGUE_USR.xlsx, foglio «Vocabolario materiali»" ;
+    dct:title "Basilica Iulia — catalogue of the coating units (USR), list «Materiali»"@en,
+        "Basilica Iulia — Catalogo delle USR, Materiali"@it ;
+    owl:versionInfo "0.1.0" ;
+    skos:editorialNote "Una nota nel foglio dice di togliere questa lista: la colonna chiede il tipo di marmo, la lista dà gli elementi (tessere, lastre). Da confermare se resta."@it .
+
+posa-in-opera: a skos:ConceptScheme ;
+    dct:creator "Basilica Iulia project (CNR-ISPC)" ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:publisher "Basilica Iulia project (CNR-ISPC)" ;
+    dct:source "CATALOGUE_USR.xlsx, foglio «Vocabolario posa in opera»" ;
+    dct:title "Basilica Iulia — catalogue of the coating units (USR), list «Posa in opera»"@en,
+        "Basilica Iulia — Catalogo delle USR, Posa in opera"@it ;
+    owl:versionInfo "0.1.0" .
+
+forma: a skos:ConceptScheme ;
+    dct:creator "Basilica Iulia project (CNR-ISPC)" ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:publisher "Basilica Iulia project (CNR-ISPC)" ;
+    dct:source "CATALOGUE_USR.xlsx, foglio «Vocabolario forma»" ;
+    dct:title "Basilica Iulia — catalogue of the coating units (USR), list «Forma»"@en,
+        "Basilica Iulia — Catalogo delle USR, Forma"@it ;
+    owl:versionInfo "0.1.0" .
+
+componenti-inorganiche: a skos:ConceptScheme ;
+    dct:creator "Basilica Iulia project (CNR-ISPC)" ;
+    dct:description "Per componenti inorganiche si intende sabbia, calce, calcite, pozzolana, cocciopesto"@it ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:publisher "Basilica Iulia project (CNR-ISPC)" ;
+    dct:source "CATALOGUE_USR.xlsx, foglio «Vocabolario componenti inorg.»" ;
+    dct:title "Basilica Iulia — catalogue of the coating units (USR), list «Componenti inorganiche»"@en,
+        "Basilica Iulia — Catalogo delle USR, Componenti inorganiche"@it ;
+    owl:versionInfo "0.1.0" ;
+    skos:editorialNote "La lista mette insieme componenti (calce, sabbia, pozzolana) e classi di granulometria. Nessuna colonna la usa come menu."@it .
+
+rivestimento: a skos:ConceptScheme ;
+    dct:creator "Basilica Iulia project (CNR-ISPC)" ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:publisher "Basilica Iulia project (CNR-ISPC)" ;
+    dct:source "CATALOGUE_USR.xlsx, foglio «Vocabolario rivestimento»" ;
+    dct:title "Basilica Iulia — catalogue of the coating units (USR), list «Tecnica di rivestimento»"@en,
+        "Basilica Iulia — Catalogo delle USR, Tecnica di rivestimento"@it ;
+    owl:versionInfo "0.1.0" .

@@ -1,5 +1,5 @@
 # pyArchInit — Scheda Individui: le liste di base del thesaurus in SKOS.
-# GENERATO da tools/pyarchinit_thesaurus_to_skos.py (pyArchInit 5.21.0-alpha); non modificare a mano:
+# GENERATO da tools/pyarchinit_thesaurus_to_skos.py (pyArchInit 5.33.5-alpha); non modificare a mano:
 # si rigenera dal database di pyArchInit.
 # Termini: pyArchInit, di Enzo Cocca e dei contributori, licenza GPL-2.0-or-later (vedi LICENSING.md).
 # Origin: external. I termini sono come pyArchInit li scrive; nessuna traduzione aggiunta.
@@ -12,329 +12,1079 @@
 @prefix p8_4: <https://w3id.org/extendedmatrix/vocab/pyarchinit/individui/8.4/> .
 @prefix p8_5: <https://w3id.org/extendedmatrix/vocab/pyarchinit/individui/8.5/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
-
-p8_1:ass a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.1 «Orientamento del cranio», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Posizione del cranio — Assente"@it ;
-    skos:inScheme p8_1: ;
-    skos:notation "ASS" ;
-    skos:prefLabel "Assente"@it ;
-    skos:topConceptOf p8_1: .
-
-p8_1:in a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.1 «Orientamento del cranio», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Posizione del cranio — In asse"@it ;
-    skos:inScheme p8_1: ;
-    skos:notation "IN" ;
-    skos:prefLabel "In asse"@it ;
-    skos:topConceptOf p8_1: .
-
-p8_1:non a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.1 «Orientamento del cranio», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Posizione del cranio — Non determinabile"@it ;
-    skos:inScheme p8_1: ;
-    skos:notation "NON" ;
-    skos:prefLabel "Non determinabile"@it ;
-    skos:topConceptOf p8_1: .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 p8_1:rec-reclinato-all-indietro a skos:Concept ;
+    dct:isReplacedBy p8_1:rei ;
     dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.1 «Orientamento del cranio», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
     skos:definition "Posizione del cranio — Reclinato all'indietro"@it ;
     skos:inScheme p8_1: ;
     skos:notation "REC" ;
-    skos:prefLabel "Reclinato all'indietro"@it ;
-    skos:topConceptOf p8_1: .
+    skos:prefLabel "Reclinato all'indietro"@it .
 
 p8_1:rec-reclinato-in-avanti a skos:Concept ;
+    dct:isReplacedBy p8_1:rec ;
     dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.1 «Orientamento del cranio», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
     skos:definition "Posizione del cranio — Reclinato in avanti"@it ;
     skos:inScheme p8_1: ;
     skos:notation "REC" ;
-    skos:prefLabel "Reclinato in avanti"@it ;
-    skos:topConceptOf p8_1: .
+    skos:prefLabel "Reclinato in avanti"@it .
 
 p8_1:ruo-ruotato-a-destra a skos:Concept ;
+    dct:isReplacedBy p8_1:ruo ;
     dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.1 «Orientamento del cranio», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
     skos:definition "Posizione del cranio — Ruotato a destra"@it ;
     skos:inScheme p8_1: ;
     skos:notation "RUO" ;
-    skos:prefLabel "Ruotato a destra"@it ;
-    skos:topConceptOf p8_1: .
+    skos:prefLabel "Ruotato a destra"@it .
 
 p8_1:ruo-ruotato-a-sinistra a skos:Concept ;
+    dct:isReplacedBy p8_1:rus ;
     dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.1 «Orientamento del cranio», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
     skos:definition "Posizione del cranio — Ruotato a sinistra"@it ;
     skos:inScheme p8_1: ;
     skos:notation "RUO" ;
-    skos:prefLabel "Ruotato a sinistra"@it ;
-    skos:topConceptOf p8_1: .
+    skos:prefLabel "Ruotato a sinistra"@it .
 
 p8_2:dec-decubito-laterale-destro a skos:Concept ;
+    dct:isReplacedBy p8_2:dec ;
     dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.2 «Posizione del corpo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
     skos:definition "Posizione dello scheletro — Decubito laterale destro"@it ;
     skos:inScheme p8_2: ;
     skos:notation "DEC" ;
-    skos:prefLabel "Decubito laterale destro"@it ;
-    skos:topConceptOf p8_2: .
+    skos:prefLabel "Decubito laterale destro"@it .
 
 p8_2:dec-decubito-laterale-sinistro a skos:Concept ;
+    dct:isReplacedBy p8_2:dls ;
     dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.2 «Posizione del corpo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
     skos:definition "Posizione dello scheletro — Decubito laterale sinistro"@it ;
     skos:inScheme p8_2: ;
     skos:notation "DEC" ;
-    skos:prefLabel "Decubito laterale sinistro"@it ;
-    skos:topConceptOf p8_2: .
-
-p8_2:non a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.2 «Posizione del corpo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Posizione dello scheletro — Non determinabile"@it ;
-    skos:inScheme p8_2: ;
-    skos:notation "NON" ;
-    skos:prefLabel "Non determinabile"@it ;
-    skos:topConceptOf p8_2: .
-
-p8_2:pro a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.2 «Posizione del corpo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Posizione dello scheletro — Prono"@it ;
-    skos:inScheme p8_2: ;
-    skos:notation "PRO" ;
-    skos:prefLabel "Prono"@it ;
-    skos:topConceptOf p8_2: .
-
-p8_2:ran a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.2 «Posizione del corpo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Posizione dello scheletro — Rannicchiato"@it ;
-    skos:inScheme p8_2: ;
-    skos:notation "RAN" ;
-    skos:prefLabel "Rannicchiato"@it ;
-    skos:topConceptOf p8_2: .
-
-p8_2:sed a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.2 «Posizione del corpo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Posizione dello scheletro — Seduto"@it ;
-    skos:inScheme p8_2: ;
-    skos:notation "SED" ;
-    skos:prefLabel "Seduto"@it ;
-    skos:topConceptOf p8_2: .
-
-p8_2:sup a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.2 «Posizione del corpo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Posizione dello scheletro — Supino"@it ;
-    skos:inScheme p8_2: ;
-    skos:notation "SUP" ;
-    skos:prefLabel "Supino"@it ;
-    skos:topConceptOf p8_2: .
-
-p8_3:e-w a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.3 «Orientamento», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Orientamento dell'asse — E-W"@it ;
-    skos:inScheme p8_3: ;
-    skos:notation "E-W" ;
-    skos:prefLabel "E-W"@it ;
-    skos:topConceptOf p8_3: .
-
-p8_3:n-s a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.3 «Orientamento», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Orientamento dell'asse — N-S"@it ;
-    skos:inScheme p8_3: ;
-    skos:notation "N-S" ;
-    skos:prefLabel "N-S"@it ;
-    skos:topConceptOf p8_3: .
-
-p8_3:ne a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.3 «Orientamento», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Orientamento dell'asse — NE-SW"@it ;
-    skos:inScheme p8_3: ;
-    skos:notation "NE-" ;
-    skos:prefLabel "NE-SW"@it ;
-    skos:topConceptOf p8_3: .
-
-p8_3:non a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.3 «Orientamento», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Orientamento dell'asse — Non determinabile"@it ;
-    skos:inScheme p8_3: ;
-    skos:notation "NON" ;
-    skos:prefLabel "Non determinabile"@it ;
-    skos:topConceptOf p8_3: .
-
-p8_3:nw a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.3 «Orientamento», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Orientamento dell'asse — NW-SE"@it ;
-    skos:inScheme p8_3: ;
-    skos:notation "NW-" ;
-    skos:prefLabel "NW-SE"@it ;
-    skos:topConceptOf p8_3: .
-
-p8_3:s-n a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.3 «Orientamento», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Orientamento dell'asse — S-N"@it ;
-    skos:inScheme p8_3: ;
-    skos:notation "S-N" ;
-    skos:prefLabel "S-N"@it ;
-    skos:topConceptOf p8_3: .
-
-p8_3:se a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.3 «Orientamento», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Orientamento dell'asse — SE-NW"@it ;
-    skos:inScheme p8_3: ;
-    skos:notation "SE-" ;
-    skos:prefLabel "SE-NW"@it ;
-    skos:topConceptOf p8_3: .
-
-p8_3:sw a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.3 «Orientamento», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Orientamento dell'asse — SW-NE"@it ;
-    skos:inScheme p8_3: ;
-    skos:notation "SW-" ;
-    skos:prefLabel "SW-NE"@it ;
-    skos:topConceptOf p8_3: .
-
-p8_3:w-e a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.3 «Orientamento», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Orientamento dell'asse — W-E"@it ;
-    skos:inScheme p8_3: ;
-    skos:notation "W-E" ;
-    skos:prefLabel "W-E"@it ;
-    skos:topConceptOf p8_3: .
-
-p8_4:asi a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.4 «Posizione degli arti superiori», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Posizione degli arti superiori — Asimmetrici"@it ;
-    skos:inScheme p8_4: ;
-    skos:notation "ASI" ;
-    skos:prefLabel "Asimmetrici"@it ;
-    skos:topConceptOf p8_4: .
-
-p8_4:dis a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.4 «Posizione degli arti superiori», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Posizione degli arti superiori — Distesi lungo i fianchi"@it ;
-    skos:inScheme p8_4: ;
-    skos:notation "DIS" ;
-    skos:prefLabel "Distesi lungo i fianchi"@it ;
-    skos:topConceptOf p8_4: .
+    skos:prefLabel "Decubito laterale sinistro"@it .
 
 p8_4:fle-flessi-sul-bacino a skos:Concept ;
+    dct:isReplacedBy p8_4:fle ;
     dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.4 «Posizione degli arti superiori», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
     skos:definition "Posizione degli arti superiori — Flessi sul bacino"@it ;
     skos:inScheme p8_4: ;
     skos:notation "FLE" ;
-    skos:prefLabel "Flessi sul bacino"@it ;
-    skos:topConceptOf p8_4: .
+    skos:prefLabel "Flessi sul bacino"@it .
 
 p8_4:fle-flessi-sul-torace a skos:Concept ;
+    dct:isReplacedBy p8_4:flt ;
     dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.4 «Posizione degli arti superiori», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
     skos:definition "Posizione degli arti superiori — Flessi sul torace"@it ;
     skos:inScheme p8_4: ;
     skos:notation "FLE" ;
-    skos:prefLabel "Flessi sul torace"@it ;
-    skos:topConceptOf p8_4: .
+    skos:prefLabel "Flessi sul torace"@it .
 
 p8_4:inc-incrociati-sul-bacino a skos:Concept ;
+    dct:isReplacedBy p8_4:inc ;
     dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.4 «Posizione degli arti superiori», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
     skos:definition "Posizione degli arti superiori — Incrociati sul bacino"@it ;
     skos:inScheme p8_4: ;
     skos:notation "INC" ;
-    skos:prefLabel "Incrociati sul bacino"@it ;
-    skos:topConceptOf p8_4: .
+    skos:prefLabel "Incrociati sul bacino"@it .
 
 p8_4:inc-incrociati-sul-torace a skos:Concept ;
+    dct:isReplacedBy p8_4:ict ;
     dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.4 «Posizione degli arti superiori», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
     skos:definition "Posizione degli arti superiori — Incrociati sul torace"@it ;
     skos:inScheme p8_4: ;
     skos:notation "INC" ;
-    skos:prefLabel "Incrociati sul torace"@it ;
-    skos:topConceptOf p8_4: .
-
-p8_4:non a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.4 «Posizione degli arti superiori», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Posizione degli arti superiori — Non determinabile"@it ;
-    skos:inScheme p8_4: ;
-    skos:notation "NON" ;
-    skos:prefLabel "Non determinabile"@it ;
-    skos:topConceptOf p8_4: .
+    skos:prefLabel "Incrociati sul torace"@it .
 
 p8_5:dis-distesi-e-incrociati a skos:Concept ;
+    dct:isReplacedBy p8_5:dii ;
     dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.5 «Posizione degli arti inferiori», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
     skos:definition "Posizione degli arti inferiori — Distesi e incrociati"@it ;
     skos:inScheme p8_5: ;
     skos:notation "DIS" ;
-    skos:prefLabel "Distesi e incrociati"@it ;
-    skos:topConceptOf p8_5: .
+    skos:prefLabel "Distesi e incrociati"@it .
 
 p8_5:dis-distesi-e-paralleli a skos:Concept ;
+    dct:isReplacedBy p8_5:dis ;
     dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.5 «Posizione degli arti inferiori», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
     skos:definition "Posizione degli arti inferiori — Distesi e paralleli"@it ;
     skos:inScheme p8_5: ;
     skos:notation "DIS" ;
-    skos:prefLabel "Distesi e paralleli"@it ;
-    skos:topConceptOf p8_5: .
+    skos:prefLabel "Distesi e paralleli"@it .
 
 p8_5:fle-flessi-a-destra a skos:Concept ;
+    dct:isReplacedBy p8_5:fle ;
     dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.5 «Posizione degli arti inferiori», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
     skos:definition "Posizione degli arti inferiori — Flessi a destra"@it ;
     skos:inScheme p8_5: ;
     skos:notation "FLE" ;
-    skos:prefLabel "Flessi a destra"@it ;
-    skos:topConceptOf p8_5: .
+    skos:prefLabel "Flessi a destra"@it .
 
 p8_5:fle-flessi-a-sinistra a skos:Concept ;
+    dct:isReplacedBy p8_5:fls ;
     dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.5 «Posizione degli arti inferiori», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
     skos:definition "Posizione degli arti inferiori — Flessi a sinistra"@it ;
     skos:inScheme p8_5: ;
     skos:notation "FLE" ;
-    skos:prefLabel "Flessi a sinistra"@it ;
-    skos:topConceptOf p8_5: .
+    skos:prefLabel "Flessi a sinistra"@it .
+
+p8_1:ass a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.1 «Orientamento del cranio», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "وضعية الجمجمة — غائب"@ar,
+        "Posició del crani — Absent"@ca,
+        "Schädellage — Fehlend"@de,
+        "Θέση κρανίου — Απουσία"@el,
+        "Skull position — Absent"@en,
+        "Posición del cráneo — Ausente"@es,
+        "Position du crâne — Absent"@fr,
+        "Posizione del cranio — Assente"@it,
+        "Pozycja czaszki — Brak"@pl,
+        "Posição do crânio — Ausente"@pt,
+        "Poziția craniului — Absent"@ro ;
+    skos:inScheme p8_1: ;
+    skos:notation "ASS" ;
+    skos:prefLabel "غائب"@ar,
+        "Absent"@ca,
+        "Fehlend"@de,
+        "Απουσία"@el,
+        "Absent"@en,
+        "Ausente"@es,
+        "Absent"@fr,
+        "Assente"@it,
+        "Brak"@pl,
+        "Ausente"@pt,
+        "Absent"@ro ;
+    skos:topConceptOf p8_1: .
+
+p8_1:in a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.1 «Orientamento del cranio», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "وضعية الجمجمة — على المحور"@ar,
+        "Posició del crani — En eix"@ca,
+        "Schädellage — In Achslage"@de,
+        "Θέση κρανίου — Στον άξονα"@el,
+        "Skull position — Aligned with the axis"@en,
+        "Posición del cráneo — En el eje"@es,
+        "Position du crâne — Dans l'axe"@fr,
+        "Posizione del cranio — In asse"@it,
+        "Pozycja czaszki — W osi"@pl,
+        "Posição do crânio — No eixo"@pt,
+        "Poziția craniului — În ax"@ro ;
+    skos:inScheme p8_1: ;
+    skos:notation "IN" ;
+    skos:prefLabel "على المحور"@ar,
+        "En eix"@ca,
+        "In Achslage"@de,
+        "Στον άξονα"@el,
+        "Aligned with the axis"@en,
+        "En el eje"@es,
+        "Dans l'axe"@fr,
+        "In asse"@it,
+        "W osi"@pl,
+        "No eixo"@pt,
+        "În ax"@ro ;
+    skos:topConceptOf p8_1: .
+
+p8_1:non a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.1 «Orientamento del cranio», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "وضعية الجمجمة — غير قابل للتحديد"@ar,
+        "Posició del crani — No determinable"@ca,
+        "Schädellage — Nicht bestimmbar"@de,
+        "Θέση κρανίου — Μη προσδιορίσιμο"@el,
+        "Skull position — Not determinable"@en,
+        "Posición del cráneo — No determinable"@es,
+        "Position du crâne — Non déterminable"@fr,
+        "Posizione del cranio — Non determinabile"@it,
+        "Pozycja czaszki — Nie do określenia"@pl,
+        "Posição do crânio — Indeterminável"@pt,
+        "Poziția craniului — Nedeterminabil"@ro ;
+    skos:inScheme p8_1: ;
+    skos:notation "NON" ;
+    skos:prefLabel "غير قابل للتحديد"@ar,
+        "No determinable"@ca,
+        "Nicht bestimmbar"@de,
+        "Μη προσδιορίσιμο"@el,
+        "Not determinable"@en,
+        "No determinable"@es,
+        "Non déterminable"@fr,
+        "Non determinabile"@it,
+        "Nie do określenia"@pl,
+        "Indeterminável"@pt,
+        "Nedeterminabil"@ro ;
+    skos:topConceptOf p8_1: .
+
+p8_2:non a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.2 «Posizione del corpo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "وضعية الهيكل العظمي — غير قابل للتحديد"@ar,
+        "Posició de l'esquelet — No determinable"@ca,
+        "Skelettlage — Nicht bestimmbar"@de,
+        "Θέση σκελετού — Μη προσδιορίσιμο"@el,
+        "Skeleton position — Not determinable"@en,
+        "Posición del esqueleto — No determinable"@es,
+        "Position du squelette — Non déterminable"@fr,
+        "Posizione dello scheletro — Non determinabile"@it,
+        "Pozycja szkieletu — Nie do określenia"@pl,
+        "Posição do esqueleto — Indeterminável"@pt,
+        "Poziția scheletului — Nedeterminabil"@ro ;
+    skos:inScheme p8_2: ;
+    skos:notation "NON" ;
+    skos:prefLabel "غير قابل للتحديد"@ar,
+        "No determinable"@ca,
+        "Nicht bestimmbar"@de,
+        "Μη προσδιορίσιμο"@el,
+        "Not determinable"@en,
+        "No determinable"@es,
+        "Non déterminable"@fr,
+        "Non determinabile"@it,
+        "Nie do określenia"@pl,
+        "Indeterminável"@pt,
+        "Nedeterminabil"@ro ;
+    skos:topConceptOf p8_2: .
+
+p8_2:pro a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.2 «Posizione del corpo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "وضعية الهيكل العظمي — مستلقٍ على البطن"@ar,
+        "Posició de l'esquelet — Decúbit prono"@ca,
+        "Skelettlage — Bauchlage"@de,
+        "Θέση σκελετού — Πρηνής"@el,
+        "Skeleton position — Prone"@en,
+        "Posición del esqueleto — Prono"@es,
+        "Position du squelette — Sur le ventre"@fr,
+        "Posizione dello scheletro — Prono"@it,
+        "Pozycja szkieletu — Na brzuchu"@pl,
+        "Posição do esqueleto — Decúbito ventral"@pt,
+        "Poziția scheletului — Decubit ventral"@ro ;
+    skos:inScheme p8_2: ;
+    skos:notation "PRO" ;
+    skos:prefLabel "مستلقٍ على البطن"@ar,
+        "Decúbit prono"@ca,
+        "Bauchlage"@de,
+        "Πρηνής"@el,
+        "Prone"@en,
+        "Prono"@es,
+        "Sur le ventre"@fr,
+        "Prono"@it,
+        "Na brzuchu"@pl,
+        "Decúbito ventral"@pt,
+        "Decubit ventral"@ro ;
+    skos:topConceptOf p8_2: .
+
+p8_2:ran a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.2 «Posizione del corpo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "وضعية الهيكل العظمي — منثني (قرفصاء)"@ar,
+        "Posició de l'esquelet — Arraulit"@ca,
+        "Skelettlage — Hockerlage"@de,
+        "Θέση σκελετού — Συνεσταλμένη"@el,
+        "Skeleton position — Crouched"@en,
+        "Posición del esqueleto — Flexionado"@es,
+        "Position du squelette — Contracté"@fr,
+        "Posizione dello scheletro — Rannicchiato"@it,
+        "Pozycja szkieletu — Skurczony"@pl,
+        "Posição do esqueleto — Fletido"@pt,
+        "Poziția scheletului — Chircit"@ro ;
+    skos:inScheme p8_2: ;
+    skos:notation "RAN" ;
+    skos:prefLabel "منثني (قرفصاء)"@ar,
+        "Arraulit"@ca,
+        "Hockerlage"@de,
+        "Συνεσταλμένη"@el,
+        "Crouched"@en,
+        "Flexionado"@es,
+        "Contracté"@fr,
+        "Rannicchiato"@it,
+        "Skurczony"@pl,
+        "Fletido"@pt,
+        "Chircit"@ro ;
+    skos:topConceptOf p8_2: .
+
+p8_2:sed a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.2 «Posizione del corpo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "وضعية الهيكل العظمي — جالس"@ar,
+        "Posició de l'esquelet — Assegut"@ca,
+        "Skelettlage — Sitzende Haltung"@de,
+        "Θέση σκελετού — Καθιστή"@el,
+        "Skeleton position — Seated"@en,
+        "Posición del esqueleto — Sentado"@es,
+        "Position du squelette — Assis"@fr,
+        "Posizione dello scheletro — Seduto"@it,
+        "Pozycja szkieletu — Siedzący"@pl,
+        "Posição do esqueleto — Sentado"@pt,
+        "Poziția scheletului — Șezând"@ro ;
+    skos:inScheme p8_2: ;
+    skos:notation "SED" ;
+    skos:prefLabel "جالس"@ar,
+        "Assegut"@ca,
+        "Sitzende Haltung"@de,
+        "Καθιστή"@el,
+        "Seated"@en,
+        "Sentado"@es,
+        "Assis"@fr,
+        "Seduto"@it,
+        "Siedzący"@pl,
+        "Sentado"@pt,
+        "Șezând"@ro ;
+    skos:topConceptOf p8_2: .
+
+p8_2:sup a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.2 «Posizione del corpo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "وضعية الهيكل العظمي — مستلقٍ على الظهر"@ar,
+        "Posició de l'esquelet — Decúbit supí"@ca,
+        "Skelettlage — Rückenlage"@de,
+        "Θέση σκελετού — Ύπτια"@el,
+        "Skeleton position — Supine"@en,
+        "Posición del esqueleto — Supino"@es,
+        "Position du squelette — Sur le dos"@fr,
+        "Posizione dello scheletro — Supino"@it,
+        "Pozycja szkieletu — Na wznak"@pl,
+        "Posição do esqueleto — Decúbito dorsal"@pt,
+        "Poziția scheletului — Decubit dorsal"@ro ;
+    skos:inScheme p8_2: ;
+    skos:notation "SUP" ;
+    skos:prefLabel "مستلقٍ على الظهر"@ar,
+        "Decúbit supí"@ca,
+        "Rückenlage"@de,
+        "Ύπτια"@el,
+        "Supine"@en,
+        "Supino"@es,
+        "Sur le dos"@fr,
+        "Supino"@it,
+        "Na wznak"@pl,
+        "Decúbito dorsal"@pt,
+        "Decubit dorsal"@ro ;
+    skos:topConceptOf p8_2: .
+
+p8_3:e-w a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.3 «Orientamento», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "اتجاه المحور — شرق-غرب"@ar,
+        "Orientació de l'eix — E-O"@ca,
+        "Achsenausrichtung — O-W"@de,
+        "Προσανατολισμός άξονα — Α-Δ"@el,
+        "Axis orientation — E-W"@en,
+        "Orientación del eje — E-W"@es,
+        "Orientation de l'axe — E-W"@fr,
+        "Orientamento dell'asse — E-W"@it,
+        "Orientacja osi — E-W"@pl,
+        "Orientação do eixo — E-W"@pt,
+        "Orientarea axei — E-W"@ro ;
+    skos:inScheme p8_3: ;
+    skos:notation "E-W" ;
+    skos:prefLabel "شرق-غرب"@ar,
+        "E-O"@ca,
+        "O-W"@de,
+        "Α-Δ"@el,
+        "E-W"@en,
+        "E-W"@es,
+        "E-W"@fr,
+        "E-W"@it,
+        "E-W"@pl,
+        "E-W"@pt,
+        "E-W"@ro ;
+    skos:topConceptOf p8_3: .
+
+p8_3:n-s a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.3 «Orientamento», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "اتجاه المحور — شمال-جنوب"@ar,
+        "Orientació de l'eix — N-S"@ca,
+        "Achsenausrichtung — N-S"@de,
+        "Προσανατολισμός άξονα — Β-Ν"@el,
+        "Axis orientation — N-S"@en,
+        "Orientación del eje — N-S"@es,
+        "Orientation de l'axe — N-S"@fr,
+        "Orientamento dell'asse — N-S"@it,
+        "Orientacja osi — N-S"@pl,
+        "Orientação do eixo — N-S"@pt,
+        "Orientarea axei — N-S"@ro ;
+    skos:inScheme p8_3: ;
+    skos:notation "N-S" ;
+    skos:prefLabel "شمال-جنوب"@ar,
+        "N-S"@ca,
+        "N-S"@de,
+        "Β-Ν"@el,
+        "N-S"@en,
+        "N-S"@es,
+        "N-S"@fr,
+        "N-S"@it,
+        "N-S"@pl,
+        "N-S"@pt,
+        "N-S"@ro ;
+    skos:topConceptOf p8_3: .
+
+p8_3:ne a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.3 «Orientamento», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "اتجاه المحور — شمال شرق-جنوب غرب"@ar,
+        "Orientació de l'eix — NE-SO"@ca,
+        "Achsenausrichtung — NO-SW"@de,
+        "Προσανατολισμός άξονα — ΒΑ-ΝΔ"@el,
+        "Axis orientation — NE-SW"@en,
+        "Orientación del eje — NE-SW"@es,
+        "Orientation de l'axe — NE-SW"@fr,
+        "Orientamento dell'asse — NE-SW"@it,
+        "Orientacja osi — NE-SW"@pl,
+        "Orientação do eixo — NE-SW"@pt,
+        "Orientarea axei — NE-SW"@ro ;
+    skos:inScheme p8_3: ;
+    skos:notation "NE-" ;
+    skos:prefLabel "شمال شرق-جنوب غرب"@ar,
+        "NE-SO"@ca,
+        "NO-SW"@de,
+        "ΒΑ-ΝΔ"@el,
+        "NE-SW"@en,
+        "NE-SW"@es,
+        "NE-SW"@fr,
+        "NE-SW"@it,
+        "NE-SW"@pl,
+        "NE-SW"@pt,
+        "NE-SW"@ro ;
+    skos:topConceptOf p8_3: .
+
+p8_3:non a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.3 «Orientamento», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "اتجاه المحور — غير قابل للتحديد"@ar,
+        "Orientació de l'eix — No determinable"@ca,
+        "Achsenausrichtung — Nicht bestimmbar"@de,
+        "Προσανατολισμός άξονα — Μη προσδιορίσιμο"@el,
+        "Axis orientation — Not determinable"@en,
+        "Orientación del eje — No determinable"@es,
+        "Orientation de l'axe — Non déterminable"@fr,
+        "Orientamento dell'asse — Non determinabile"@it,
+        "Orientacja osi — Nie do określenia"@pl,
+        "Orientação do eixo — Indeterminável"@pt,
+        "Orientarea axei — Nedeterminabil"@ro ;
+    skos:inScheme p8_3: ;
+    skos:notation "NON" ;
+    skos:prefLabel "غير قابل للتحديد"@ar,
+        "No determinable"@ca,
+        "Nicht bestimmbar"@de,
+        "Μη προσδιορίσιμο"@el,
+        "Not determinable"@en,
+        "No determinable"@es,
+        "Non déterminable"@fr,
+        "Non determinabile"@it,
+        "Nie do określenia"@pl,
+        "Indeterminável"@pt,
+        "Nedeterminabil"@ro ;
+    skos:topConceptOf p8_3: .
+
+p8_3:nw a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.3 «Orientamento», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "اتجاه المحور — شمال غرب-جنوب شرق"@ar,
+        "Orientació de l'eix — NO-SE"@ca,
+        "Achsenausrichtung — NW-SO"@de,
+        "Προσανατολισμός άξονα — ΒΔ-ΝΑ"@el,
+        "Axis orientation — NW-SE"@en,
+        "Orientación del eje — NW-SE"@es,
+        "Orientation de l'axe — NW-SE"@fr,
+        "Orientamento dell'asse — NW-SE"@it,
+        "Orientacja osi — NW-SE"@pl,
+        "Orientação do eixo — NW-SE"@pt,
+        "Orientarea axei — NW-SE"@ro ;
+    skos:inScheme p8_3: ;
+    skos:notation "NW-" ;
+    skos:prefLabel "شمال غرب-جنوب شرق"@ar,
+        "NO-SE"@ca,
+        "NW-SO"@de,
+        "ΒΔ-ΝΑ"@el,
+        "NW-SE"@en,
+        "NW-SE"@es,
+        "NW-SE"@fr,
+        "NW-SE"@it,
+        "NW-SE"@pl,
+        "NW-SE"@pt,
+        "NW-SE"@ro ;
+    skos:topConceptOf p8_3: .
+
+p8_3:s-n a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.3 «Orientamento», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "اتجاه المحور — جنوب-شمال"@ar,
+        "Orientació de l'eix — S-N"@ca,
+        "Achsenausrichtung — S-N"@de,
+        "Προσανατολισμός άξονα — Ν-Β"@el,
+        "Axis orientation — S-N"@en,
+        "Orientación del eje — S-N"@es,
+        "Orientation de l'axe — S-N"@fr,
+        "Orientamento dell'asse — S-N"@it,
+        "Orientacja osi — S-N"@pl,
+        "Orientação do eixo — S-N"@pt,
+        "Orientarea axei — S-N"@ro ;
+    skos:inScheme p8_3: ;
+    skos:notation "S-N" ;
+    skos:prefLabel "جنوب-شمال"@ar,
+        "S-N"@ca,
+        "S-N"@de,
+        "Ν-Β"@el,
+        "S-N"@en,
+        "S-N"@es,
+        "S-N"@fr,
+        "S-N"@it,
+        "S-N"@pl,
+        "S-N"@pt,
+        "S-N"@ro ;
+    skos:topConceptOf p8_3: .
+
+p8_3:se a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.3 «Orientamento», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "اتجاه المحور — جنوب شرق-شمال غرب"@ar,
+        "Orientació de l'eix — SE-NO"@ca,
+        "Achsenausrichtung — SO-NW"@de,
+        "Προσανατολισμός άξονα — ΝΑ-ΒΔ"@el,
+        "Axis orientation — SE-NW"@en,
+        "Orientación del eje — SE-NW"@es,
+        "Orientation de l'axe — SE-NW"@fr,
+        "Orientamento dell'asse — SE-NW"@it,
+        "Orientacja osi — SE-NW"@pl,
+        "Orientação do eixo — SE-NW"@pt,
+        "Orientarea axei — SE-NW"@ro ;
+    skos:inScheme p8_3: ;
+    skos:notation "SE-" ;
+    skos:prefLabel "جنوب شرق-شمال غرب"@ar,
+        "SE-NO"@ca,
+        "SO-NW"@de,
+        "ΝΑ-ΒΔ"@el,
+        "SE-NW"@en,
+        "SE-NW"@es,
+        "SE-NW"@fr,
+        "SE-NW"@it,
+        "SE-NW"@pl,
+        "SE-NW"@pt,
+        "SE-NW"@ro ;
+    skos:topConceptOf p8_3: .
+
+p8_3:sw a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.3 «Orientamento», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "اتجاه المحور — جنوب غرب-شمال شرق"@ar,
+        "Orientació de l'eix — SO-NE"@ca,
+        "Achsenausrichtung — SW-NO"@de,
+        "Προσανατολισμός άξονα — ΝΔ-ΒΑ"@el,
+        "Axis orientation — SW-NE"@en,
+        "Orientación del eje — SW-NE"@es,
+        "Orientation de l'axe — SW-NE"@fr,
+        "Orientamento dell'asse — SW-NE"@it,
+        "Orientacja osi — SW-NE"@pl,
+        "Orientação do eixo — SW-NE"@pt,
+        "Orientarea axei — SW-NE"@ro ;
+    skos:inScheme p8_3: ;
+    skos:notation "SW-" ;
+    skos:prefLabel "جنوب غرب-شمال شرق"@ar,
+        "SO-NE"@ca,
+        "SW-NO"@de,
+        "ΝΔ-ΒΑ"@el,
+        "SW-NE"@en,
+        "SW-NE"@es,
+        "SW-NE"@fr,
+        "SW-NE"@it,
+        "SW-NE"@pl,
+        "SW-NE"@pt,
+        "SW-NE"@ro ;
+    skos:topConceptOf p8_3: .
+
+p8_3:w-e a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.3 «Orientamento», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "اتجاه المحور — غرب-شرق"@ar,
+        "Orientació de l'eix — O-E"@ca,
+        "Achsenausrichtung — W-O"@de,
+        "Προσανατολισμός άξονα — Δ-Α"@el,
+        "Axis orientation — W-E"@en,
+        "Orientación del eje — W-E"@es,
+        "Orientation de l'axe — W-E"@fr,
+        "Orientamento dell'asse — W-E"@it,
+        "Orientacja osi — W-E"@pl,
+        "Orientação do eixo — W-E"@pt,
+        "Orientarea axei — W-E"@ro ;
+    skos:inScheme p8_3: ;
+    skos:notation "W-E" ;
+    skos:prefLabel "غرب-شرق"@ar,
+        "O-E"@ca,
+        "W-O"@de,
+        "Δ-Α"@el,
+        "W-E"@en,
+        "W-E"@es,
+        "W-E"@fr,
+        "W-E"@it,
+        "W-E"@pl,
+        "W-E"@pt,
+        "W-E"@ro ;
+    skos:topConceptOf p8_3: .
+
+p8_4:asi a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.4 «Posizione degli arti superiori», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "وضعية الأطراف العلوية — غير متناظرة"@ar,
+        "Posició de les extremitats superiors — Asimètrics"@ca,
+        "Lage der oberen Extremitäten — Asymmetrisch"@de,
+        "Θέση άνω άκρων — Ασύμμετρα"@el,
+        "Upper limb position — Asymmetrical"@en,
+        "Posición de las extremidades superiores — Asimétricos"@es,
+        "Position des membres supérieurs — Asymétriques"@fr,
+        "Posizione degli arti superiori — Asimmetrici"@it,
+        "Ułożenie kończyn górnych — Asymetryczne"@pl,
+        "Posição dos membros superiores — Assimétricos"@pt,
+        "Poziția membrelor superioare — Asimetrice"@ro ;
+    skos:inScheme p8_4: ;
+    skos:notation "ASI" ;
+    skos:prefLabel "غير متناظرة"@ar,
+        "Asimètrics"@ca,
+        "Asymmetrisch"@de,
+        "Ασύμμετρα"@el,
+        "Asymmetrical"@en,
+        "Asimétricos"@es,
+        "Asymétriques"@fr,
+        "Asimmetrici"@it,
+        "Asymetryczne"@pl,
+        "Assimétricos"@pt,
+        "Asimetrice"@ro ;
+    skos:topConceptOf p8_4: .
+
+p8_4:dis a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.4 «Posizione degli arti superiori», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "وضعية الأطراف العلوية — ممدودة على الجانبين"@ar,
+        "Posició de les extremitats superiors — Estesos al llarg dels costats"@ca,
+        "Lage der oberen Extremitäten — Seitlich am Körper gestreckt"@de,
+        "Θέση άνω άκρων — Σε έκταση κατά μήκος του σώματος"@el,
+        "Upper limb position — Extended along the sides"@en,
+        "Posición de las extremidades superiores — Extendidos a lo largo de los costados"@es,
+        "Position des membres supérieurs — Allongés le long du corps"@fr,
+        "Posizione degli arti superiori — Distesi lungo i fianchi"@it,
+        "Ułożenie kończyn górnych — Wyprostowane wzdłuż boków"@pl,
+        "Posição dos membros superiores — Estendidos ao longo do corpo"@pt,
+        "Poziția membrelor superioare — Întinse de-a lungul corpului"@ro ;
+    skos:inScheme p8_4: ;
+    skos:notation "DIS" ;
+    skos:prefLabel "ممدودة على الجانبين"@ar,
+        "Estesos al llarg dels costats"@ca,
+        "Seitlich am Körper gestreckt"@de,
+        "Σε έκταση κατά μήκος του σώματος"@el,
+        "Extended along the sides"@en,
+        "Extendidos a lo largo de los costados"@es,
+        "Allongés le long du corps"@fr,
+        "Distesi lungo i fianchi"@it,
+        "Wyprostowane wzdłuż boków"@pl,
+        "Estendidos ao longo do corpo"@pt,
+        "Întinse de-a lungul corpului"@ro ;
+    skos:topConceptOf p8_4: .
+
+p8_4:non a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.4 «Posizione degli arti superiori», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "وضعية الأطراف العلوية — غير قابل للتحديد"@ar,
+        "Posició de les extremitats superiors — No determinable"@ca,
+        "Lage der oberen Extremitäten — Nicht bestimmbar"@de,
+        "Θέση άνω άκρων — Μη προσδιορίσιμο"@el,
+        "Upper limb position — Not determinable"@en,
+        "Posición de las extremidades superiores — No determinable"@es,
+        "Position des membres supérieurs — Non déterminable"@fr,
+        "Posizione degli arti superiori — Non determinabile"@it,
+        "Ułożenie kończyn górnych — Nie do określenia"@pl,
+        "Posição dos membros superiores — Indeterminável"@pt,
+        "Poziția membrelor superioare — Nedeterminabil"@ro ;
+    skos:inScheme p8_4: ;
+    skos:notation "NON" ;
+    skos:prefLabel "غير قابل للتحديد"@ar,
+        "No determinable"@ca,
+        "Nicht bestimmbar"@de,
+        "Μη προσδιορίσιμο"@el,
+        "Not determinable"@en,
+        "No determinable"@es,
+        "Non déterminable"@fr,
+        "Non determinabile"@it,
+        "Nie do określenia"@pl,
+        "Indeterminável"@pt,
+        "Nedeterminabil"@ro ;
+    skos:topConceptOf p8_4: .
 
 p8_5:ipe a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.5 «Posizione degli arti inferiori», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Posizione degli arti inferiori — Iperflessi"@it ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.5 «Posizione degli arti inferiori», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "وضعية الأطراف السفلية — مفرطة الانثناء"@ar,
+        "Posició de les extremitats inferiors — Hiperflexionats"@ca,
+        "Lage der unteren Extremitäten — Stark angehockt"@de,
+        "Θέση κάτω άκρων — Έντονα λυγισμένα"@el,
+        "Lower limb position — Hyperflexed"@en,
+        "Posición de las extremidades inferiores — Hiperflexionados"@es,
+        "Position des membres inférieurs — Hyperfléchis"@fr,
+        "Posizione degli arti inferiori — Iperflessi"@it,
+        "Ułożenie kończyn dolnych — Silnie zgięte"@pl,
+        "Posição dos membros inferiores — Hiperfletidos"@pt,
+        "Poziția membrelor inferioare — Hiperflexate"@ro ;
     skos:inScheme p8_5: ;
     skos:notation "IPE" ;
-    skos:prefLabel "Iperflessi"@it ;
+    skos:prefLabel "مفرطة الانثناء"@ar,
+        "Hiperflexionats"@ca,
+        "Stark angehockt"@de,
+        "Έντονα λυγισμένα"@el,
+        "Hyperflexed"@en,
+        "Hiperflexionados"@es,
+        "Hyperfléchis"@fr,
+        "Iperflessi"@it,
+        "Silnie zgięte"@pl,
+        "Hiperfletidos"@pt,
+        "Hiperflexate"@ro ;
     skos:topConceptOf p8_5: .
 
 p8_5:non a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.5 «Posizione degli arti inferiori», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Posizione degli arti inferiori — Non determinabile"@it ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.5 «Posizione degli arti inferiori», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "وضعية الأطراف السفلية — غير قابل للتحديد"@ar,
+        "Posició de les extremitats inferiors — No determinable"@ca,
+        "Lage der unteren Extremitäten — Nicht bestimmbar"@de,
+        "Θέση κάτω άκρων — Μη προσδιορίσιμο"@el,
+        "Lower limb position — Not determinable"@en,
+        "Posición de las extremidades inferiores — No determinable"@es,
+        "Position des membres inférieurs — Non déterminable"@fr,
+        "Posizione degli arti inferiori — Non determinabile"@it,
+        "Ułożenie kończyn dolnych — Nie do określenia"@pl,
+        "Posição dos membros inferiores — Indeterminável"@pt,
+        "Poziția membrelor inferioare — Nedeterminabil"@ro ;
     skos:inScheme p8_5: ;
     skos:notation "NON" ;
-    skos:prefLabel "Non determinabile"@it ;
+    skos:prefLabel "غير قابل للتحديد"@ar,
+        "No determinable"@ca,
+        "Nicht bestimmbar"@de,
+        "Μη προσδιορίσιμο"@el,
+        "Not determinable"@en,
+        "No determinable"@es,
+        "Non déterminable"@fr,
+        "Non determinabile"@it,
+        "Nie do określenia"@pl,
+        "Indeterminável"@pt,
+        "Nedeterminabil"@ro ;
     skos:topConceptOf p8_5: .
 
-p8_5: a skos:ConceptScheme ;
-    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
-    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.5 «Posizione degli arti inferiori», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.21.0-alpha" ;
-    skos:hasTopConcept p8_5:dis-distesi-e-incrociati,
-        p8_5:dis-distesi-e-paralleli,
-        p8_5:fle-flessi-a-destra,
-        p8_5:fle-flessi-a-sinistra,
-        p8_5:ipe,
-        p8_5:non ;
-    skos:prefLabel "pyArchInit — Scheda Individui, 8.5 Posizione degli arti inferiori"@it .
+p8_1:rec a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.1 «Orientamento del cranio», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "وضعية الجمجمة — مائل إلى الأمام"@ar,
+        "Posició del crani — Inclinat endavant"@ca,
+        "Schädellage — Nach vorn geneigt"@de,
+        "Θέση κρανίου — Γερμένο προς τα εμπρός"@el,
+        "Skull position — Tilted forward"@en,
+        "Posición del cráneo — Inclinado hacia delante"@es,
+        "Position du crâne — Incliné vers l'avant"@fr,
+        "Posizione del cranio — Reclinato in avanti"@it,
+        "Pozycja czaszki — Pochylona do przodu"@pl,
+        "Posição do crânio — Inclinado para a frente"@pt,
+        "Poziția craniului — Înclinat înainte"@ro ;
+    skos:inScheme p8_1: ;
+    skos:notation "REC" ;
+    skos:prefLabel "مائل إلى الأمام"@ar,
+        "Inclinat endavant"@ca,
+        "Nach vorn geneigt"@de,
+        "Γερμένο προς τα εμπρός"@el,
+        "Tilted forward"@en,
+        "Inclinado hacia delante"@es,
+        "Incliné vers l'avant"@fr,
+        "Reclinato in avanti"@it,
+        "Pochylona do przodu"@pl,
+        "Inclinado para a frente"@pt,
+        "Înclinat înainte"@ro ;
+    skos:topConceptOf p8_1: .
 
-p8_1: a skos:ConceptScheme ;
-    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
-    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.1 «Orientamento del cranio», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.21.0-alpha" ;
-    skos:hasTopConcept p8_1:ass,
-        p8_1:in,
-        p8_1:non,
-        p8_1:rec-reclinato-all-indietro,
-        p8_1:rec-reclinato-in-avanti,
-        p8_1:ruo-ruotato-a-destra,
-        p8_1:ruo-ruotato-a-sinistra ;
-    skos:prefLabel "pyArchInit — Scheda Individui, 8.1 Orientamento del cranio"@it .
+p8_1:rei a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.1 «Orientamento del cranio», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Posizione del cranio — Reclinato all'indietro"@it ;
+    skos:inScheme p8_1: ;
+    skos:notation "REI" ;
+    skos:prefLabel "مائل إلى الخلف"@ar,
+        "Inclinat cap enrere"@ca,
+        "Nach hinten geneigt"@de,
+        "Γερμένο προς τα πίσω"@el,
+        "Tilted backwards"@en,
+        "Inclinado hacia atrás"@es,
+        "Incliné vers l'arrière"@fr,
+        "Reclinato all'indietro"@it,
+        "Odchylony do tyłu"@pl,
+        "Inclinado para trás"@pt,
+        "Înclinat pe spate"@ro ;
+    skos:topConceptOf p8_1: .
+
+p8_1:ruo a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.1 «Orientamento del cranio», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "وضعية الجمجمة — مدار إلى اليمين"@ar,
+        "Posició del crani — Girat a la dreta"@ca,
+        "Schädellage — Nach rechts gedreht"@de,
+        "Θέση κρανίου — Στραμμένο δεξιά"@el,
+        "Skull position — Turned to the right"@en,
+        "Posición del cráneo — Girado a la derecha"@es,
+        "Position du crâne — Tourné vers la droite"@fr,
+        "Posizione del cranio — Ruotato a destra"@it,
+        "Pozycja czaszki — Obrócona w prawo"@pl,
+        "Posição do crânio — Rodado para a direita"@pt,
+        "Poziția craniului — Rotit spre dreapta"@ro ;
+    skos:inScheme p8_1: ;
+    skos:notation "RUO" ;
+    skos:prefLabel "مدار إلى اليمين"@ar,
+        "Girat a la dreta"@ca,
+        "Nach rechts gedreht"@de,
+        "Στραμμένο δεξιά"@el,
+        "Turned to the right"@en,
+        "Girado a la derecha"@es,
+        "Tourné vers la droite"@fr,
+        "Ruotato a destra"@it,
+        "Obrócona w prawo"@pl,
+        "Rodado para a direita"@pt,
+        "Rotit spre dreapta"@ro ;
+    skos:topConceptOf p8_1: .
+
+p8_1:rus a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.1 «Orientamento del cranio», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Posizione del cranio — Ruotato a sinistra"@it ;
+    skos:inScheme p8_1: ;
+    skos:notation "RUS" ;
+    skos:prefLabel "ملتفت إلى اليسار"@ar,
+        "Girat a l'esquerra"@ca,
+        "Nach links gedreht"@de,
+        "Στραμμένο αριστερά"@el,
+        "Rotated to the left"@en,
+        "Girado a la izquierda"@es,
+        "Tourné vers la gauche"@fr,
+        "Ruotato a sinistra"@it,
+        "Obrócony w lewo"@pl,
+        "Rodado para a esquerda"@pt,
+        "Rotit spre stânga"@ro ;
+    skos:topConceptOf p8_1: .
+
+p8_2:dec a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.2 «Posizione del corpo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "وضعية الهيكل العظمي — مستلقٍ على الجانب الأيمن"@ar,
+        "Posició de l'esquelet — Decúbit lateral dret"@ca,
+        "Skelettlage — Rechte Seitenlage"@de,
+        "Θέση σκελετού — Πλάγια στο δεξί πλευρό"@el,
+        "Skeleton position — Right lateral decubitus"@en,
+        "Posición del esqueleto — Decúbito lateral derecho"@es,
+        "Position du squelette — Décubitus latéral droit"@fr,
+        "Posizione dello scheletro — Decubito laterale destro"@it,
+        "Pozycja szkieletu — Na prawym boku"@pl,
+        "Posição do esqueleto — Decúbito lateral direito"@pt,
+        "Poziția scheletului — Decubit lateral drept"@ro ;
+    skos:inScheme p8_2: ;
+    skos:notation "DEC" ;
+    skos:prefLabel "مستلقٍ على الجانب الأيمن"@ar,
+        "Decúbit lateral dret"@ca,
+        "Rechte Seitenlage"@de,
+        "Πλάγια στο δεξί πλευρό"@el,
+        "Right lateral decubitus"@en,
+        "Decúbito lateral derecho"@es,
+        "Décubitus latéral droit"@fr,
+        "Decubito laterale destro"@it,
+        "Na prawym boku"@pl,
+        "Decúbito lateral direito"@pt,
+        "Decubit lateral drept"@ro ;
+    skos:topConceptOf p8_2: .
+
+p8_2:dls a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.2 «Posizione del corpo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Posizione dello scheletro — Decubito laterale sinistro"@it ;
+    skos:inScheme p8_2: ;
+    skos:notation "DLS" ;
+    skos:prefLabel "استلقاء على الجانب الأيسر"@ar,
+        "Decúbit lateral esquerre"@ca,
+        "Linke Seitenlage"@de,
+        "Αριστερή πλάγια θέση"@el,
+        "Left lateral decubitus"@en,
+        "Decúbito lateral izquierdo"@es,
+        "Décubitus latéral gauche"@fr,
+        "Decubito laterale sinistro"@it,
+        "Ułożenie na lewym boku"@pl,
+        "Decúbito lateral esquerdo"@pt,
+        "Decubit lateral stâng"@ro ;
+    skos:topConceptOf p8_2: .
+
+p8_4:fle a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.4 «Posizione degli arti superiori», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "وضعية الأطراف العلوية — مثنية على الحوض"@ar,
+        "Posició de les extremitats superiors — Flexionats sobre la pelvis"@ca,
+        "Lage der oberen Extremitäten — Auf dem Becken angewinkelt"@de,
+        "Θέση άνω άκρων — Λυγισμένα στη λεκάνη"@el,
+        "Upper limb position — Flexed over the pelvis"@en,
+        "Posición de las extremidades superiores — Flexionados sobre la pelvis"@es,
+        "Position des membres supérieurs — Fléchis sur le bassin"@fr,
+        "Posizione degli arti superiori — Flessi sul bacino"@it,
+        "Ułożenie kończyn górnych — Zgięte na miednicy"@pl,
+        "Posição dos membros superiores — Fletidos sobre a bacia"@pt,
+        "Poziția membrelor superioare — Flexate pe bazin"@ro ;
+    skos:inScheme p8_4: ;
+    skos:notation "FLE" ;
+    skos:prefLabel "مثنية على الحوض"@ar,
+        "Flexionats sobre la pelvis"@ca,
+        "Auf dem Becken angewinkelt"@de,
+        "Λυγισμένα στη λεκάνη"@el,
+        "Flexed over the pelvis"@en,
+        "Flexionados sobre la pelvis"@es,
+        "Fléchis sur le bassin"@fr,
+        "Flessi sul bacino"@it,
+        "Zgięte na miednicy"@pl,
+        "Fletidos sobre a bacia"@pt,
+        "Flexate pe bazin"@ro ;
+    skos:topConceptOf p8_4: .
+
+p8_4:flt a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.4 «Posizione degli arti superiori», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Posizione degli arti superiori — Flessi sul torace"@it ;
+    skos:inScheme p8_4: ;
+    skos:notation "FLT" ;
+    skos:prefLabel "مثنيان على الصدر"@ar,
+        "Flexionats sobre el tòrax"@ca,
+        "Auf der Brust angewinkelt"@de,
+        "Λυγισμένα πάνω στον θώρακα"@el,
+        "Flexed on the chest"@en,
+        "Flexionados sobre el tórax"@es,
+        "Fléchis sur le thorax"@fr,
+        "Flessi sul torace"@it,
+        "Zgięte na klatce piersiowej"@pl,
+        "Fletidos sobre o tórax"@pt,
+        "Flexate pe torace"@ro ;
+    skos:topConceptOf p8_4: .
+
+p8_4:ict a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.4 «Posizione degli arti superiori», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Posizione degli arti superiori — Incrociati sul torace"@it ;
+    skos:inScheme p8_4: ;
+    skos:notation "ICT" ;
+    skos:prefLabel "متقاطعان على الصدر"@ar,
+        "Encreuats sobre el tòrax"@ca,
+        "Auf der Brust gekreuzt"@de,
+        "Σταυρωμένα πάνω στον θώρακα"@el,
+        "Crossed on the chest"@en,
+        "Cruzados sobre el tórax"@es,
+        "Croisés sur le thorax"@fr,
+        "Incrociati sul torace"@it,
+        "Skrzyżowane na klatce piersiowej"@pl,
+        "Cruzados sobre o tórax"@pt,
+        "Încrucișate pe torace"@ro ;
+    skos:topConceptOf p8_4: .
+
+p8_4:inc a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.4 «Posizione degli arti superiori», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "وضعية الأطراف العلوية — متقاطعة على الحوض"@ar,
+        "Posició de les extremitats superiors — Creuats sobre la pelvis"@ca,
+        "Lage der oberen Extremitäten — Über dem Becken gekreuzt"@de,
+        "Θέση άνω άκρων — Σταυρωμένα στη λεκάνη"@el,
+        "Upper limb position — Crossed over the pelvis"@en,
+        "Posición de las extremidades superiores — Cruzados sobre la pelvis"@es,
+        "Position des membres supérieurs — Croisés sur le bassin"@fr,
+        "Posizione degli arti superiori — Incrociati sul bacino"@it,
+        "Ułożenie kończyn górnych — Skrzyżowane na miednicy"@pl,
+        "Posição dos membros superiores — Cruzados sobre a bacia"@pt,
+        "Poziția membrelor superioare — Încrucișate pe bazin"@ro ;
+    skos:inScheme p8_4: ;
+    skos:notation "INC" ;
+    skos:prefLabel "متقاطعة على الحوض"@ar,
+        "Creuats sobre la pelvis"@ca,
+        "Über dem Becken gekreuzt"@de,
+        "Σταυρωμένα στη λεκάνη"@el,
+        "Crossed over the pelvis"@en,
+        "Cruzados sobre la pelvis"@es,
+        "Croisés sur le bassin"@fr,
+        "Incrociati sul bacino"@it,
+        "Skrzyżowane na miednicy"@pl,
+        "Cruzados sobre a bacia"@pt,
+        "Încrucișate pe bazin"@ro ;
+    skos:topConceptOf p8_4: .
+
+p8_5:dii a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.5 «Posizione degli arti inferiori», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Posizione degli arti inferiori — Distesi e incrociati"@it ;
+    skos:inScheme p8_5: ;
+    skos:notation "DII" ;
+    skos:prefLabel "ممدودان ومتقاطعان"@ar,
+        "Estesos i encreuats"@ca,
+        "Gestreckt und gekreuzt"@de,
+        "Τεντωμένα και σταυρωμένα"@el,
+        "Extended and crossed"@en,
+        "Extendidos y cruzados"@es,
+        "Étendus et croisés"@fr,
+        "Distesi e incrociati"@it,
+        "Wyprostowane i skrzyżowane"@pl,
+        "Estendidos e cruzados"@pt,
+        "Întinse și încrucișate"@ro ;
+    skos:topConceptOf p8_5: .
+
+p8_5:dis a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.5 «Posizione degli arti inferiori», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "وضعية الأطراف السفلية — ممدودة ومتوازية"@ar,
+        "Posició de les extremitats inferiors — Estesos i paral·lels"@ca,
+        "Lage der unteren Extremitäten — Gestreckt und parallel"@de,
+        "Θέση κάτω άκρων — Σε έκταση και παράλληλα"@el,
+        "Lower limb position — Extended and parallel"@en,
+        "Posición de las extremidades inferiores — Extendidos y paralelos"@es,
+        "Position des membres inférieurs — Allongés et parallèles"@fr,
+        "Posizione degli arti inferiori — Distesi e paralleli"@it,
+        "Ułożenie kończyn dolnych — Wyprostowane i równoległe"@pl,
+        "Posição dos membros inferiores — Estendidos e paralelos"@pt,
+        "Poziția membrelor inferioare — Întinse și paralele"@ro ;
+    skos:inScheme p8_5: ;
+    skos:notation "DIS" ;
+    skos:prefLabel "ممدودة ومتوازية"@ar,
+        "Estesos i paral·lels"@ca,
+        "Gestreckt und parallel"@de,
+        "Σε έκταση και παράλληλα"@el,
+        "Extended and parallel"@en,
+        "Extendidos y paralelos"@es,
+        "Allongés et parallèles"@fr,
+        "Distesi e paralleli"@it,
+        "Wyprostowane i równoległe"@pl,
+        "Estendidos e paralelos"@pt,
+        "Întinse și paralele"@ro ;
+    skos:topConceptOf p8_5: .
+
+p8_5:fle a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.5 «Posizione degli arti inferiori», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "وضعية الأطراف السفلية — مثنية إلى اليمين"@ar,
+        "Posició de les extremitats inferiors — Flexionats a la dreta"@ca,
+        "Lage der unteren Extremitäten — Nach rechts angewinkelt"@de,
+        "Θέση κάτω άκρων — Λυγισμένα προς τα δεξιά"@el,
+        "Lower limb position — Flexed to the right"@en,
+        "Posición de las extremidades inferiores — Flexionados a la derecha"@es,
+        "Position des membres inférieurs — Fléchis vers la droite"@fr,
+        "Posizione degli arti inferiori — Flessi a destra"@it,
+        "Ułożenie kończyn dolnych — Zgięte w prawo"@pl,
+        "Posição dos membros inferiores — Fletidos para a direita"@pt,
+        "Poziția membrelor inferioare — Flexate spre dreapta"@ro ;
+    skos:inScheme p8_5: ;
+    skos:notation "FLE" ;
+    skos:prefLabel "مثنية إلى اليمين"@ar,
+        "Flexionats a la dreta"@ca,
+        "Nach rechts angewinkelt"@de,
+        "Λυγισμένα προς τα δεξιά"@el,
+        "Flexed to the right"@en,
+        "Flexionados a la derecha"@es,
+        "Fléchis vers la droite"@fr,
+        "Flessi a destra"@it,
+        "Zgięte w prawo"@pl,
+        "Fletidos para a direita"@pt,
+        "Flexate spre dreapta"@ro ;
+    skos:topConceptOf p8_5: .
+
+p8_5:fls a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.5 «Posizione degli arti inferiori», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Posizione degli arti inferiori — Flessi a sinistra"@it ;
+    skos:inScheme p8_5: ;
+    skos:notation "FLS" ;
+    skos:prefLabel "مثنيان إلى اليسار"@ar,
+        "Flexionats a l'esquerra"@ca,
+        "Nach links angewinkelt"@de,
+        "Λυγισμένα προς τα αριστερά"@el,
+        "Flexed to the left"@en,
+        "Flexionados a la izquierda"@es,
+        "Fléchis à gauche"@fr,
+        "Flessi a sinistra"@it,
+        "Zgięte w lewo"@pl,
+        "Fletidos para a esquerda"@pt,
+        "Flexate spre stânga"@ro ;
+    skos:topConceptOf p8_5: .
 
 p8_2: a skos:ConceptScheme ;
     dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
     dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.2 «Posizione del corpo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.21.0-alpha" ;
-    skos:hasTopConcept p8_2:dec-decubito-laterale-destro,
-        p8_2:dec-decubito-laterale-sinistro,
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.2 «Posizione del corpo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
+    skos:hasTopConcept p8_2:dec,
+        p8_2:dls,
         p8_2:non,
         p8_2:pro,
         p8_2:ran,
@@ -342,25 +1092,38 @@ p8_2: a skos:ConceptScheme ;
         p8_2:sup ;
     skos:prefLabel "pyArchInit — Scheda Individui, 8.2 Posizione del corpo"@it .
 
-p8_4: a skos:ConceptScheme ;
+p8_5: a skos:ConceptScheme ;
     dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
     dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.4 «Posizione degli arti superiori», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.21.0-alpha" ;
-    skos:hasTopConcept p8_4:asi,
-        p8_4:dis,
-        p8_4:fle-flessi-sul-bacino,
-        p8_4:fle-flessi-sul-torace,
-        p8_4:inc-incrociati-sul-bacino,
-        p8_4:inc-incrociati-sul-torace,
-        p8_4:non ;
-    skos:prefLabel "pyArchInit — Scheda Individui, 8.4 Posizione degli arti superiori"@it .
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.5 «Posizione degli arti inferiori», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
+    skos:hasTopConcept p8_5:dii,
+        p8_5:dis,
+        p8_5:fle,
+        p8_5:fls,
+        p8_5:ipe,
+        p8_5:non ;
+    skos:prefLabel "pyArchInit — Scheda Individui, 8.5 Posizione degli arti inferiori"@it .
+
+p8_1: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.1 «Orientamento del cranio», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
+    skos:hasTopConcept p8_1:ass,
+        p8_1:in,
+        p8_1:non,
+        p8_1:rec,
+        p8_1:rei,
+        p8_1:ruo,
+        p8_1:rus ;
+    skos:prefLabel "pyArchInit — Scheda Individui, 8.1 Orientamento del cranio"@it .
 
 p8_3: a skos:ConceptScheme ;
     dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
     dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.3 «Orientamento», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.21.0-alpha" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.3 «Orientamento», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
     skos:hasTopConcept p8_3:e-w,
         p8_3:n-s,
         p8_3:ne,
@@ -371,4 +1134,18 @@ p8_3: a skos:ConceptScheme ;
         p8_3:sw,
         p8_3:w-e ;
     skos:prefLabel "pyArchInit — Scheda Individui, 8.3 Orientamento"@it .
+
+p8_4: a skos:ConceptScheme ;
+    dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
+    dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), individui_table 8.4 «Posizione degli arti superiori», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
+    skos:hasTopConcept p8_4:asi,
+        p8_4:dis,
+        p8_4:fle,
+        p8_4:flt,
+        p8_4:ict,
+        p8_4:inc,
+        p8_4:non ;
+    skos:prefLabel "pyArchInit — Scheda Individui, 8.4 Posizione degli arti superiori"@it .
 

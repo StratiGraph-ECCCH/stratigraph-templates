@@ -1,0 +1,34 @@
+# GENERATO da tools/basilica_iulia_to_skos.py — non modificare a mano.
+scheme:
+  id: basilica-iulia-usm-malta-consistenza
+  authority: Basilica Iulia project (CNR-ISPC)
+  origin: external
+  version: 0.1.0
+  lifecycle: proposed
+  curators:
+  - '@zalmoxes-laran'
+  - Tommaso Ismaelli
+  labels:
+    it: Basilica Iulia — Schede USM, Malta, consistenza
+    en: Basilica Iulia — records of the masonry units (USM), list «Malta, consistenza»
+  status: resolvable
+  uri: https://w3id.org/extendedmatrix/vocab/basilica-iulia/usm/malta-consistenza/
+  license: CC BY 4.0
+  attribution: 'Basilica Iulia project (CNR-ISPC). I nomi degli autori di queste liste sono da indicare.
+    Portate in SKOS da Extended Matrix (CNR-ISPC) con tools/basilica_iulia_to_skos.py: termini come il
+    foglio li scrive, nessuna traduzione aggiunta.'
+  resolve:
+    kind: skos_file
+    path: vocabularies/skos/basilica-iulia-usm.ttl
+  basilica_iulia:
+    file: SCHEDE USM_11_11_26.xlsx
+    vocabulary_sheet: Vocabolario malta consistenza
+    sheet: Scheda_USM
+    columns:
+    - AL
+    - AS
+  note: 'Una lista del foglio «Vocabolario malta consistenza» (SCHEDE USM_11_11_26.xlsx): un concetto
+    = una voce, com''è scritta. Definizioni solo dove il foglio le dà; nessuna gerarchia, nessuna traduzione.
+    I termini vengono solo dai fogli del progetto. Il lessico dell''architettura classica sotto copyright
+    resta fuori: qui non ne sono copiati termini né definizioni, e una voce uguale resta una voce dei
+    fogli. Un eventuale legame sarà uno skos:closeMatch verso i suoi concetti.'

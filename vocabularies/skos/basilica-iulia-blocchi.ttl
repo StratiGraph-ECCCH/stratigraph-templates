@@ -1,0 +1,504 @@
+# Basilica Iulia — Catalogo dei blocchi: i vocabolari del progetto in SKOS.
+# GENERATO da tools/basilica_iulia_to_skos.py — non modificare a mano.
+# Autori: Tommaso Ismaelli e Sara Bozza. Licenza CC BY 4.0. Origin: external.
+# Termini come il foglio li scrive, in italiano; nessuna traduzione aggiunta.
+
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix definizione: <https://w3id.org/extendedmatrix/vocab/basilica-iulia/blocchi/definizione/> .
+@prefix materiale: <https://w3id.org/extendedmatrix/vocab/basilica-iulia/blocchi/materiale/> .
+@prefix morfologia: <https://w3id.org/extendedmatrix/vocab/basilica-iulia/blocchi/morfologia/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+definizione:antefissa a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 2" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Antefissa"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:architrave a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 3" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Architrave"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:balaustra a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 4" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Balaustra"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:basalto a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 5" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Basalto"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:base-di-colonna a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 6" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Base di colonna"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:base-di-lesena a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 7" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Base di lesena"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:base-di-lesena-con-pilastro a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 8" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Base di lesena con pilastro"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:base-di-pilastro a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 9" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Base di pilastro"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:base-di-semicolonna a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 10" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Base di semicolonna"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:base-di-semicolonna-con-lesena-e-pilastro a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 11" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Base di semicolonna con lesena e pilastro"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:base-di-semicolonna-con-pilastro a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 12" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Base di semicolonna con pilastro"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:base-di-semicolonna-e-di-lesena-con-pilastro a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 13" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Base di semicolonna e di lesena con pilastro"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:base-di-statua a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 14" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Base di statua"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:base-e-fusto-di-semicolonna-con-lesene-e-pilastro a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 15" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Base e fusto di semicolonna con lesene e pilastro"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:basolato a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 16" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Basolato"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:blocco a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 17" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Blocco"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:blocco-di-cantoniera a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 18" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Blocco di cantoniera"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:blocco-iscritto a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 19" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Blocco iscritto"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:blocco-strutturale a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 20" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Blocco strutturale"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:capitello-di-colonna a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 21" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Capitello di colonna"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:capitello-di-lesena a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 22" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Capitello di lesena"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:capitello-di-lesena-con-pilastro a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 23" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Capitello di lesena con pilastro"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:capitello-di-pilastro a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 24" ;
+    skos:editorialNote "Legenda scritta su questa riga del foglio: «Si intende il blocco che comprende solo la porzione di semicolonna». Sembra di un'altra voce: parla della porzione di semicolonna, che è la voce della riga 25. Da confermare dagli autori; fino ad allora non è una definizione."@it ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Capitello di pilastro"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:capitello-di-semicolonna a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 25" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Capitello di semicolonna"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:capitello-di-semicolonna-con-pilastro a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 26" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Capitello di semicolonna con pilastro"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:capitello-di-semicolonna-e-di-lesena-con-pilastro a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 27" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Capitello di semicolonna e di lesena con pilastro"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:cippo a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 28" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Cippo"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:concio a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 29" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Concio"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:coppo a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 30" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Coppo"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:cornice a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 31" ;
+    skos:editorialNote "Legenda scritta su questa riga del foglio: «Si intende il coronamento di piedistalli, altari, nicchie, podio, ecc.». Sembra di un'altra voce: parla del coronamento, che è la voce della riga 32. Da confermare dagli autori; fino ad allora non è una definizione."@it ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Cornice"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:coronamento a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 32" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Coronamento"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:coronamento-di-balaustra a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 33" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Coronamento di balaustra"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:elemento-di-ambone a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 34" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Elemento di ambone"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:elemento-scultoreo a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 35" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Elemento scultoreo"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:fregio a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 36" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Fregio"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:fregio-architrave a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 37" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Fregio-architrave"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:fusto-di-colonna a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 38" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Fusto di colonna"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:fusto-di-lesena a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 39" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Fusto di lesena"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:fusto-di-lesena-con-pilastro a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 40" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Fusto di lesena con pilastro"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:fusto-di-pilastro a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 41" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Fusto di pilastro"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:fusto-di-semicolonna a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 42" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Fusto di semicolonna"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:fusto-di-semicolonna-con-cantoniera a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 43" ;
+    skos:editorialNote "Legenda scritta su questa riga del foglio: «Si intendono i pilastri cruciformi con semicolonne della facciata». Sembra di un'altra voce: parla di pilastri con semicolonne, che sembrano la voce della riga 44. Da confermare dagli autori; fino ad allora non è una definizione."@it ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Fusto di semicolonna con cantoniera"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:fusto-di-semicolonna-con-lesene-e-pilastro a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 44" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Fusto di semicolonna con lesene e pilastro"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:fusto-di-semicolonna-con-pilastro a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 45" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Fusto di semicolonna con pilastro"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:gradino a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 46" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Gradino"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:lastra a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 47" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Lastra"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:lastra-parietale a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 48" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Lastra parietale"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:lastra-pavimentale a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 49" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Lastra pavimentale"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:pilastrino a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 50" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Pilastrino"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:sarcofago a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 51" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Sarcofago"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:sima a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 52" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Sima"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:soglia a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 53" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Soglia"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:stilobate a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 54" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Stilobate"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:tegola a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 55" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Tegola"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:zoccolatura a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 56" ;
+    skos:definition "Si intende una zoccolatura di parete, podio, ecc."@it ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Zoccolatura"@it ;
+    skos:topConceptOf definizione: .
+
+definizione:zoccolatura-di-balaustra a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione», riga 57" ;
+    skos:inScheme definizione: ;
+    skos:prefLabel "Zoccolatura di balaustra"@it ;
+    skos:topConceptOf definizione: .
+
+materiale:basalto a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Materiale», riga 13" ;
+    skos:inScheme materiale: ;
+    skos:prefLabel "Basalto"@it ;
+    skos:topConceptOf materiale: .
+
+materiale:breccia a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Materiale», riga 10" ;
+    skos:inScheme materiale: ;
+    skos:prefLabel "Breccia"@it ;
+    skos:topConceptOf materiale: .
+
+materiale:calcare a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Materiale», riga 9" ;
+    skos:inScheme materiale: ;
+    skos:prefLabel "Calcare"@it ;
+    skos:topConceptOf materiale: .
+
+materiale:cipollino a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Materiale», riga 4" ;
+    skos:inScheme materiale: ;
+    skos:prefLabel "Cipollino"@it ;
+    skos:topConceptOf materiale: .
+
+materiale:marmo-bianco a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Materiale», riga 2" ;
+    skos:inScheme materiale: ;
+    skos:prefLabel "Marmo bianco"@it ;
+    skos:topConceptOf materiale: .
+
+materiale:marmo-bianco-con-venature-grigie a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Materiale», riga 7" ;
+    skos:inScheme materiale: ;
+    skos:prefLabel "Marmo bianco con venature grigie"@it ;
+    skos:topConceptOf materiale: .
+
+materiale:marmo-grigio a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Materiale», riga 5" ;
+    skos:inScheme materiale: ;
+    skos:prefLabel "Marmo grigio"@it ;
+    skos:topConceptOf materiale: .
+
+materiale:marmo-grigio-con-venature-bianche a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Materiale», riga 6" ;
+    skos:inScheme materiale: ;
+    skos:prefLabel "Marmo grigio con venature bianche"@it ;
+    skos:topConceptOf materiale: .
+
+materiale:pavonazzetto a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Materiale», riga 3" ;
+    skos:inScheme materiale: ;
+    skos:prefLabel "Pavonazzetto"@it ;
+    skos:topConceptOf materiale: .
+
+materiale:travertino a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Materiale», riga 8" ;
+    skos:inScheme materiale: ;
+    skos:prefLabel "Travertino"@it ;
+    skos:topConceptOf materiale: .
+
+materiale:tufo a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Materiale», riga 11" ;
+    skos:inScheme materiale: ;
+    skos:prefLabel "Tufo"@it ;
+    skos:topConceptOf materiale: .
+
+materiale:tufo-rosso a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Materiale», riga 12" ;
+    skos:inScheme materiale: ;
+    skos:prefLabel "Tufo rosso"@it ;
+    skos:topConceptOf materiale: .
+
+morfologia:a-modiglioni a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Morfologia», riga 9" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "A modiglioni"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:attica-o a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Morfologia», riga 6" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Attica/o"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:composita-o a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Morfologia», riga 5" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Composita/o"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:corinzia-o a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Morfologia», riga 3" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Corinzia/o"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:dorica-o a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Morfologia», riga 2" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Dorica/o"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:ionica-o a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Morfologia», riga 4" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Ionica/o"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:liscia-o a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Morfologia», riga 7" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Liscia/o"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:scanalata-o a skos:Concept ;
+    dct:source "Basilica Iulia, CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Morfologia», riga 8" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Scanalata/o"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia: a skos:ConceptScheme ;
+    dct:creator "Sara Bozza",
+        "Tommaso Ismaelli" ;
+    dct:description "se rilevante, scegliere la morfologia specifica del pezzo (ad es. capitello corinzio, dorico, ionico, ecc.)"@it ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:publisher "Basilica Iulia project (CNR-ISPC)" ;
+    dct:source "CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Morfologia»" ;
+    dct:title "Basilica Iulia — catalogue of the blocks, list «Morfologia»"@en,
+        "Basilica Iulia — Catalogo dei blocchi, Morfologia"@it ;
+    owl:versionInfo "0.1.0" .
+
+materiale: a skos:ConceptScheme ;
+    dct:creator "Sara Bozza",
+        "Tommaso Ismaelli" ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:publisher "Basilica Iulia project (CNR-ISPC)" ;
+    dct:source "CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Materiale»" ;
+    dct:title "Basilica Iulia — catalogue of the blocks, list «Materiale»"@en,
+        "Basilica Iulia — Catalogo dei blocchi, Materiale"@it ;
+    owl:versionInfo "0.1.0" .
+
+definizione: a skos:ConceptScheme ;
+    dct:creator "Sara Bozza",
+        "Tommaso Ismaelli" ;
+    dct:description "indicare definizione del blocco architettonico da Vocabolario"@it ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:publisher "Basilica Iulia project (CNR-ISPC)" ;
+    dct:source "CATALOGUE_BLOCKS_11_11_26.xlsx, foglio «Vocabolario Definizione»" ;
+    dct:title "Basilica Iulia — catalogue of the blocks, list «Definizione»"@en,
+        "Basilica Iulia — Catalogo dei blocchi, Definizione"@it ;
+    owl:versionInfo "0.1.0" ;
+    skos:editorialNote "«Basalto» (riga 5) è un materiale fra le definizioni; la stessa voce è nella lista dei materiali."@it .

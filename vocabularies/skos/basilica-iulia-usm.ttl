@@ -1,0 +1,1591 @@
+# Basilica Iulia — Schede USM: i vocabolari del progetto in SKOS.
+# GENERATO da tools/basilica_iulia_to_skos.py — non modificare a mano.
+# Autori: Basilica Iulia project (CNR-ISPC). Licenza CC BY 4.0. Origin: external.
+# Termini come il foglio li scrive, in italiano; nessuna traduzione aggiunta.
+
+@prefix affidabilita: <https://w3id.org/extendedmatrix/vocab/basilica-iulia/usm/affidabilita/> .
+@prefix consistenza-laterizi: <https://w3id.org/extendedmatrix/vocab/basilica-iulia/usm/consistenza-laterizi/> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix finitura-giunti: <https://w3id.org/extendedmatrix/vocab/basilica-iulia/usm/finitura-giunti/> .
+@prefix forma: <https://w3id.org/extendedmatrix/vocab/basilica-iulia/usm/forma/> .
+@prefix impasto: <https://w3id.org/extendedmatrix/vocab/basilica-iulia/usm/impasto/> .
+@prefix lavorazione: <https://w3id.org/extendedmatrix/vocab/basilica-iulia/usm/lavorazione/> .
+@prefix malta-consistenza: <https://w3id.org/extendedmatrix/vocab/basilica-iulia/usm/malta-consistenza/> .
+@prefix malta-tipo: <https://w3id.org/extendedmatrix/vocab/basilica-iulia/usm/malta-tipo/> .
+@prefix morfologia: <https://w3id.org/extendedmatrix/vocab/basilica-iulia/usm/morfologia/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix posa-in-opera-fondazione: <https://w3id.org/extendedmatrix/vocab/basilica-iulia/usm/posa-in-opera-fondazione/> .
+@prefix posa-in-opera-nucleo: <https://w3id.org/extendedmatrix/vocab/basilica-iulia/usm/posa-in-opera-nucleo/> .
+@prefix posa-in-opera-paramento: <https://w3id.org/extendedmatrix/vocab/basilica-iulia/usm/posa-in-opera-paramento/> .
+@prefix posizione: <https://w3id.org/extendedmatrix/vocab/basilica-iulia/usm/posizione/> .
+@prefix provenienza: <https://w3id.org/extendedmatrix/vocab/basilica-iulia/usm/provenienza/> .
+@prefix sezione-muraria: <https://w3id.org/extendedmatrix/vocab/basilica-iulia/usm/sezione-muraria/> .
+@prefix sezione-muraria-specifiche: <https://w3id.org/extendedmatrix/vocab/basilica-iulia/usm/sezione-muraria-specifiche/> .
+@prefix sezione-muraria-tipo: <https://w3id.org/extendedmatrix/vocab/basilica-iulia/usm/sezione-muraria-tipo/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix taglio: <https://w3id.org/extendedmatrix/vocab/basilica-iulia/usm/taglio/> .
+@prefix tecnica-costruttiva: <https://w3id.org/extendedmatrix/vocab/basilica-iulia/usm/tecnica-costruttiva/> .
+
+affidabilita:buona a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario affidabilità», riga 2" ;
+    skos:inScheme affidabilita: ;
+    skos:prefLabel "Buona"@it ;
+    skos:topConceptOf affidabilita: .
+
+affidabilita:media a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario affidabilità», riga 3" ;
+    skos:inScheme affidabilita: ;
+    skos:prefLabel "Media"@it ;
+    skos:topConceptOf affidabilita: .
+
+affidabilita:non-affidabile a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario affidabilità», riga 5" ;
+    skos:inScheme affidabilita: ;
+    skos:prefLabel "Non affidabile"@it ;
+    skos:topConceptOf affidabilita: .
+
+affidabilita:scarsa a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario affidabilità», riga 4" ;
+    skos:inScheme affidabilita: ;
+    skos:prefLabel "Scarsa"@it ;
+    skos:topConceptOf affidabilita: .
+
+consistenza-laterizi:dura a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario consistenza (later)», riga 2" ;
+    skos:inScheme consistenza-laterizi: ;
+    skos:prefLabel "Dura"@it ;
+    skos:topConceptOf consistenza-laterizi: .
+
+consistenza-laterizi:molto-dura a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario consistenza (later)», riga 3" ;
+    skos:inScheme consistenza-laterizi: ;
+    skos:prefLabel "Molto dura"@it ;
+    skos:topConceptOf consistenza-laterizi: .
+
+consistenza-laterizi:non-class a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario consistenza (later)», riga 5" ;
+    skos:inScheme consistenza-laterizi: ;
+    skos:prefLabel "Non class."@it ;
+    skos:topConceptOf consistenza-laterizi: .
+
+consistenza-laterizi:tenera a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario consistenza (later)», riga 4" ;
+    skos:inScheme consistenza-laterizi: ;
+    skos:prefLabel "Tenera"@it ;
+    skos:topConceptOf consistenza-laterizi: .
+
+finitura-giunti:a-filo a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario finitura giunti», riga 3" ;
+    skos:inScheme finitura-giunti: ;
+    skos:prefLabel "A filo"@it ;
+    skos:topConceptOf finitura-giunti: .
+
+finitura-giunti:arretrata a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario finitura giunti», riga 4" ;
+    skos:inScheme finitura-giunti: ;
+    skos:prefLabel "Arretrata"@it ;
+    skos:topConceptOf finitura-giunti: .
+
+finitura-giunti:coprente a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario finitura giunti», riga 5" ;
+    skos:inScheme finitura-giunti: ;
+    skos:prefLabel "Coprente"@it ;
+    skos:topConceptOf finitura-giunti: .
+
+finitura-giunti:lisciatura-a-scivolo a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario finitura giunti», riga 7" ;
+    skos:inScheme finitura-giunti: ;
+    skos:prefLabel "Lisciatura a scivolo"@it ;
+    skos:topConceptOf finitura-giunti: .
+
+finitura-giunti:lisciatura-concava a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario finitura giunti», riga 8" ;
+    skos:inScheme finitura-giunti: ;
+    skos:prefLabel "Lisciatura concava"@it ;
+    skos:topConceptOf finitura-giunti: .
+
+finitura-giunti:lisciatura-piana a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario finitura giunti», riga 6" ;
+    skos:inScheme finitura-giunti: ;
+    skos:prefLabel "Lisciatura piana"@it ;
+    skos:topConceptOf finitura-giunti: .
+
+finitura-giunti:non-class a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario finitura giunti», riga 13" ;
+    skos:inScheme finitura-giunti: ;
+    skos:prefLabel "Non class."@it ;
+    skos:topConceptOf finitura-giunti: .
+
+finitura-giunti:riempiti a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario finitura giunti», riga 9" ;
+    skos:inScheme finitura-giunti: ;
+    skos:prefLabel "Riempiti"@it ;
+    skos:topConceptOf finitura-giunti: .
+
+finitura-giunti:ripassati-a-punta a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario finitura giunti», riga 10" ;
+    skos:inScheme finitura-giunti: ;
+    skos:prefLabel "Ripassati a punta"@it ;
+    skos:topConceptOf finitura-giunti: .
+
+finitura-giunti:sagomati a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario finitura giunti», riga 2" ;
+    skos:inScheme finitura-giunti: ;
+    skos:prefLabel "Sagomati"@it ;
+    skos:topConceptOf finitura-giunti: .
+
+finitura-giunti:stilatura a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario finitura giunti», riga 11" ;
+    skos:inScheme finitura-giunti: ;
+    skos:prefLabel "Stilatura"@it ;
+    skos:topConceptOf finitura-giunti: .
+
+finitura-giunti:stilatura-doppia a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario finitura giunti», riga 12" ;
+    skos:inScheme finitura-giunti: ;
+    skos:prefLabel "Stilatura doppia"@it ;
+    skos:topConceptOf finitura-giunti: .
+
+forma:a-quarto-di-cerchio a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario forma», riga 2" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "A quarto di cerchio"@it ;
+    skos:topConceptOf forma: .
+
+forma:ciottoli a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario forma», riga 3" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Ciottoli"@it ;
+    skos:topConceptOf forma: .
+
+forma:circolari a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario forma», riga 4" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Circolari"@it ;
+    skos:topConceptOf forma: .
+
+forma:cruciforme-i a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario forma», riga 5" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Cruciforme/i"@it ;
+    skos:topConceptOf forma: .
+
+forma:cubico-i a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario forma», riga 6" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Cubico/i"@it ;
+    skos:topConceptOf forma: .
+
+forma:esagonali a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario forma», riga 7" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Esagonali"@it ;
+    skos:topConceptOf forma: .
+
+forma:irregolare-i a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario forma», riga 8" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Irregolare/i"@it ;
+    skos:topConceptOf forma: .
+
+forma:non-class a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario forma», riga 37" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Non class."@it ;
+    skos:topConceptOf forma: .
+
+forma:parallelepipedo-i a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario forma», riga 9" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Parallelepipedo/i"@it ;
+    skos:topConceptOf forma: .
+
+forma:poligonale-i a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario forma», riga 10" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Poligonale/i"@it ;
+    skos:topConceptOf forma: .
+
+forma:quadrangolare-i a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario forma», riga 11" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Quadrangolare/i"@it ;
+    skos:topConceptOf forma: .
+
+forma:quadrato-i a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario forma», riga 12" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Quadrato/i"@it ;
+    skos:topConceptOf forma: .
+
+forma:rettangolare-i a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario forma», riga 13" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Rettangolare/i"@it ;
+    skos:topConceptOf forma: .
+
+forma:rettangolari a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario forma», riga 15" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Rettangolari"@it ;
+    skos:topConceptOf forma: .
+
+forma:rettangolari-e-parallelepipedi a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario forma», riga 26" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Rettangolari e parallelepipedi"@it ;
+    skos:topConceptOf forma: .
+
+forma:rettangolari-e-spezzoni a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario forma», riga 14" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Rettangolari e spezzoni"@it ;
+    skos:topConceptOf forma: .
+
+forma:rettangolari-e-spezzoni-e-parallelepipedi a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario forma», riga 31" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Rettangolari e spezzoni e parallelepipedi"@it ;
+    skos:topConceptOf forma: .
+
+forma:rettangolari-e-spezzoni-e-sagomati a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario forma», riga 35" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Rettangolari e spezzoni e sagomati"@it ;
+    skos:topConceptOf forma: .
+
+forma:sagomato-i a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario forma», riga 16" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Sagomato/i"@it ;
+    skos:topConceptOf forma: .
+
+forma:spezzoni a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario forma», riga 17" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Spezzoni"@it ;
+    skos:topConceptOf forma: .
+
+forma:spezzoni-e-irregolare-i a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario forma», riga 28" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Spezzoni e irregolare/i"@it ;
+    skos:topConceptOf forma: .
+
+forma:spezzoni-e-parallelepipedi a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario forma», riga 27" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Spezzoni e parallelepipedi"@it ;
+    skos:topConceptOf forma: .
+
+forma:tasselli a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario forma», riga 18" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Tasselli"@it ;
+    skos:topConceptOf forma: .
+
+forma:triangolari a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario forma», riga 19" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Triangolari"@it ;
+    skos:topConceptOf forma: .
+
+forma:triangolari-e-parallelepipedi a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario forma», riga 24" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Triangolari e parallelepipedi"@it ;
+    skos:topConceptOf forma: .
+
+forma:triangolari-e-rettangolari a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario forma», riga 21" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Triangolari e rettangolari"@it ;
+    skos:topConceptOf forma: .
+
+forma:triangolari-e-rettangolari-e-parallelepipedi a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario forma», riga 29" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Triangolari e rettangolari e parallelepipedi"@it ;
+    skos:topConceptOf forma: .
+
+forma:triangolari-e-rettangolari-e-sagomati a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario forma», riga 33" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Triangolari e rettangolari e sagomati"@it ;
+    skos:topConceptOf forma: .
+
+forma:triangolari-e-spezzoni a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario forma», riga 20" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Triangolari e spezzoni"@it ;
+    skos:topConceptOf forma: .
+
+forma:triangolari-e-spezzoni-e-parallelepipedi a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario forma», riga 30" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Triangolari e spezzoni e parallelepipedi"@it ;
+    skos:topConceptOf forma: .
+
+forma:triangolari-e-spezzoni-e-sagomati a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario forma», riga 34" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Triangolari e spezzoni e sagomati"@it ;
+    skos:topConceptOf forma: .
+
+forma:triangolari-rettangolari-e-spezzoni a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario forma», riga 22" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Triangolari, rettangolari e spezzoni"@it ;
+    skos:topConceptOf forma: .
+
+forma:triangolari-rettangolari-spezzoni-e-parallelepipedi a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario forma», riga 32" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Triangolari, rettangolari, spezzoni e parallelepipedi"@it ;
+    skos:topConceptOf forma: .
+
+forma:triangolari-rettangolari-spezzoni-e-sagomati a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario forma», riga 36" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Triangolari, rettangolari, spezzoni e sagomati"@it ;
+    skos:topConceptOf forma: .
+
+forma:troncopiramidali a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario forma», riga 23" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Troncopiramidali"@it ;
+    skos:topConceptOf forma: .
+
+forma:tubuli-e-fistule-addutrici a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario forma», riga 25" ;
+    skos:inScheme forma: ;
+    skos:prefLabel "Tubuli e fistule addutrici"@it ;
+    skos:topConceptOf forma: .
+
+impasto:a-maggioranza-depurato a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario impasto», riga 2" ;
+    skos:inScheme impasto: ;
+    skos:prefLabel "A maggioranza depurato"@it ;
+    skos:topConceptOf impasto: .
+
+impasto:a-maggioranza-non-depurato a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario impasto», riga 3" ;
+    skos:inScheme impasto: ;
+    skos:prefLabel "A maggioranza non depurato"@it ;
+    skos:topConceptOf impasto: .
+
+impasto:depurato a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario impasto», riga 5" ;
+    skos:inScheme impasto: ;
+    skos:prefLabel "Depurato"@it ;
+    skos:topConceptOf impasto: .
+
+impasto:misto a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario impasto», riga 4" ;
+    skos:inScheme impasto: ;
+    skos:prefLabel "Misto"@it ;
+    skos:topConceptOf impasto: .
+
+impasto:molto-depurato a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario impasto», riga 6" ;
+    skos:inScheme impasto: ;
+    skos:prefLabel "Molto depurato"@it ;
+    skos:topConceptOf impasto: .
+
+impasto:non-class a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario impasto», riga 8" ;
+    skos:inScheme impasto: ;
+    skos:prefLabel "Non class."@it ;
+    skos:topConceptOf impasto: .
+
+impasto:poco-depurato a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario impasto», riga 7" ;
+    skos:inScheme impasto: ;
+    skos:prefLabel "Poco depurato"@it ;
+    skos:topConceptOf impasto: .
+
+lavorazione:bugnato-i a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario lavorazione», riga 2" ;
+    skos:inScheme lavorazione: ;
+    skos:prefLabel "Bugnato/i"@it ;
+    skos:topConceptOf lavorazione: .
+
+lavorazione:cotti a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario lavorazione», riga 3" ;
+    skos:inScheme lavorazione: ;
+    skos:prefLabel "Cotti"@it ;
+    skos:topConceptOf lavorazione: .
+
+lavorazione:cotti-al-sole a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario lavorazione», riga 4" ;
+    skos:inScheme lavorazione: ;
+    skos:prefLabel "Cotti al sole"@it ;
+    skos:topConceptOf lavorazione: .
+
+lavorazione:cotti-e-modanato-i a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario lavorazione», riga 5" ;
+    skos:inScheme lavorazione: ;
+    skos:prefLabel "Cotti e modanato/i"@it ;
+    skos:topConceptOf lavorazione: .
+
+lavorazione:cotti-e-spaccato-i a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario lavorazione», riga 7" ;
+    skos:inScheme lavorazione: ;
+    skos:prefLabel "Cotti e spaccato/i"@it ;
+    skos:topConceptOf lavorazione: .
+
+lavorazione:cotti-e-squadrato-i a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario lavorazione», riga 6" ;
+    skos:inScheme lavorazione: ;
+    skos:prefLabel "Cotti e squadrato/i"@it ;
+    skos:topConceptOf lavorazione: .
+
+lavorazione:crudi a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario lavorazione», riga 8" ;
+    skos:inScheme lavorazione: ;
+    skos:prefLabel "Crudi"@it ;
+    skos:topConceptOf lavorazione: .
+
+lavorazione:modanato-i a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario lavorazione», riga 9" ;
+    skos:inScheme lavorazione: ;
+    skos:prefLabel "Modanato/i"@it ;
+    skos:topConceptOf lavorazione: .
+
+lavorazione:non-class a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario lavorazione», riga 10" ;
+    skos:inScheme lavorazione: ;
+    skos:prefLabel "Non class."@it ;
+    skos:topConceptOf lavorazione: .
+
+lavorazione:non-lavorato-i a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario lavorazione», riga 11" ;
+    skos:inScheme lavorazione: ;
+    skos:prefLabel "Non lavorato/i"@it ;
+    skos:topConceptOf lavorazione: .
+
+lavorazione:profilato-i a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario lavorazione», riga 12" ;
+    skos:inScheme lavorazione: ;
+    skos:prefLabel "Profilato/i"@it ;
+    skos:topConceptOf lavorazione: .
+
+lavorazione:sbozzato-i a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario lavorazione», riga 13" ;
+    skos:inScheme lavorazione: ;
+    skos:prefLabel "Sbozzato/i"@it ;
+    skos:topConceptOf lavorazione: .
+
+lavorazione:semifusi a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario lavorazione», riga 14" ;
+    skos:inScheme lavorazione: ;
+    skos:prefLabel "Semifusi"@it ;
+    skos:topConceptOf lavorazione: .
+
+lavorazione:sfaldato-i a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario lavorazione», riga 15" ;
+    skos:inScheme lavorazione: ;
+    skos:prefLabel "Sfaldato/i"@it ;
+    skos:topConceptOf lavorazione: .
+
+lavorazione:spaccato-i a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario lavorazione», riga 16" ;
+    skos:inScheme lavorazione: ;
+    skos:prefLabel "Spaccato/i"@it ;
+    skos:topConceptOf lavorazione: .
+
+lavorazione:spianato-i a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario lavorazione», riga 17" ;
+    skos:inScheme lavorazione: ;
+    skos:prefLabel "Spianato/i"@it ;
+    skos:topConceptOf lavorazione: .
+
+lavorazione:squadrato-i a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario lavorazione», riga 18" ;
+    skos:inScheme lavorazione: ;
+    skos:prefLabel "Squadrato/i"@it ;
+    skos:topConceptOf lavorazione: .
+
+lavorazione:squadrato-i-e-modanato-i a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario lavorazione», riga 19" ;
+    skos:inScheme lavorazione: ;
+    skos:prefLabel "Squadrato/i e modanato/i"@it ;
+    skos:topConceptOf lavorazione: .
+
+malta-consistenza:coesa a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario malta consistenza», riga 2" ;
+    skos:inScheme malta-consistenza: ;
+    skos:prefLabel "Coesa"@it ;
+    skos:topConceptOf malta-consistenza: .
+
+malta-consistenza:friabile a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario malta consistenza», riga 3" ;
+    skos:inScheme malta-consistenza: ;
+    skos:prefLabel "Friabile"@it ;
+    skos:topConceptOf malta-consistenza: .
+
+malta-consistenza:non-class a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario malta consistenza», riga 6" ;
+    skos:inScheme malta-consistenza: ;
+    skos:prefLabel "Non class."@it ;
+    skos:topConceptOf malta-consistenza: .
+
+malta-consistenza:sabbiosa a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario malta consistenza», riga 4" ;
+    skos:inScheme malta-consistenza: ;
+    skos:prefLabel "Sabbiosa"@it ;
+    skos:topConceptOf malta-consistenza: .
+
+malta-consistenza:tenace a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario malta consistenza», riga 5" ;
+    skos:inScheme malta-consistenza: ;
+    skos:prefLabel "Tenace"@it ;
+    skos:topConceptOf malta-consistenza: .
+
+malta-tipo:malta-cementizia a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario malta tipo», riga 5" ;
+    skos:inScheme malta-tipo: ;
+    skos:prefLabel "Malta cementizia"@it ;
+    skos:topConceptOf malta-tipo: .
+
+malta-tipo:malta-di-calce a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario malta tipo», riga 3" ;
+    skos:inScheme malta-tipo: ;
+    skos:prefLabel "Malta di calce"@it ;
+    skos:topConceptOf malta-tipo: .
+
+malta-tipo:malta-di-terra a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario malta tipo», riga 2" ;
+    skos:inScheme malta-tipo: ;
+    skos:prefLabel "Malta di terra"@it ;
+    skos:topConceptOf malta-tipo: .
+
+malta-tipo:malta-idraulica a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario malta tipo», riga 4" ;
+    skos:inScheme malta-tipo: ;
+    skos:prefLabel "Malta idraulica"@it ;
+    skos:topConceptOf malta-tipo: .
+
+malta-tipo:non-class a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario malta tipo», riga 6" ;
+    skos:inScheme malta-tipo: ;
+    skos:prefLabel "Non class."@it ;
+    skos:topConceptOf malta-tipo: .
+
+morfologia:allestimento-espositivo a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 2" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Allestimento espositivo"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:apertura a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 3" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Apertura"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:architrave a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 4" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Architrave"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:arco a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 5" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Arco"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:arco-di-scarico a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 6" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Arco di scarico"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:barbacane a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 7" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Barbacane"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:colonna a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 8" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Colonna"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:contrafforte-ad-archi-di-contrasto a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 9" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Contrafforte ad archi di contrasto"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:contrafforte-ad-arco a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 10" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Contrafforte ad arco"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:contrafforte-ad-arco-rampante a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 11" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Contrafforte ad arco rampante"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:contrafforte-semplice a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 12" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Contrafforte semplice"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:copertura-a-cupola a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 13" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Copertura a cupola"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:copertura-a-falda-doppia a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 14" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Copertura a falda doppia"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:copertura-a-falda-multipla a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 15" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Copertura a falda multipla"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:copertura-a-falda-singola a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 16" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Copertura a falda singola"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:copertura-a-semicupola a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 17" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Copertura a semicupola"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:discendente a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 18" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Discendente"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:elemento-di-carpenteria a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 19" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Elemento di carpenteria"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:finestra a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 20" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Finestra"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:fondazione-a-cassoni a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 21" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Fondazione a cassoni"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:fondazione-a-cassoni-con-copertura-massiva a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 22" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Fondazione a cassoni con copertura massiva"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:fondazione-a-platea-compatta a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 23" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Fondazione a platea compatta"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:fondazione-discontinua a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 24" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Fondazione discontinua"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:fondazione-lineare-con-raccordi a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 25" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Fondazione lineare con raccordi"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:fondazione-lineare-rafforzata a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 26" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Fondazione lineare rafforzata"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:fondazione-lineare-semplice a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 27" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Fondazione lineare semplice"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:fondazione-rastremata-a-riseghe-su-due-lati a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 29" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Fondazione rastremata a riseghe su due lati"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:fondazione-rastremata-a-riseghe-su-un-lato a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 28" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Fondazione rastremata a riseghe su un lato"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:gradino-i a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 30" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Gradino/i"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:incassi-per-rivestimento-parietale a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 32" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Incassi per rivestimento parietale"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:incavo a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 31" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Incavo"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:lunetta a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 33" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Lunetta"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:misura-riparativa a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 34" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Misura riparativa"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:muro-a-contrafforti a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 40" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Muro a contrafforti"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:muro-a-facce-non-parallele a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 38" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Muro a facce non parallele"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:muro-a-facce-parallele a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 37" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Muro a facce parallele"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:muro-a-nicchie a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 39" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Muro a nicchie"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:muro-a-pilastri a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 42" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Muro a pilastri"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:muro-a-semicolonne a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 41" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Muro a semicolonne"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:muro-curvilineo a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 43" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Muro curvilineo"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:muro-lineare-continuo a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 35" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Muro lineare continuo"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:muro-lineare-spezzato a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 36" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Muro lineare spezzato"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:muro-mistilineo a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 44" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Muro mistilineo"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:muro-rastremato-a-riseghe-su-due-lati a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 48" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Muro rastremato a riseghe su due lati"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:muro-rastremato-a-riseghe-su-un-lato a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 47" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Muro rastremato a riseghe su un lato"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:muro-rastremato-su-due-lati a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 46" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Muro rastremato su due lati"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:muro-rastremato-su-un-lato a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 45" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Muro rastremato su un lato"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:nervatura a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 49" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Nervatura"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:piattabanda a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 50" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Piattabanda"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:piedritto-pilone a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 51" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Piedritto/pilone"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:pilastro a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 52" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Pilastro"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:porta a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 53" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Porta"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:scala a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 54" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Scala"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:scalinata a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 55" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Scalinata"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:scasso-asportazione a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 56" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Scasso/asportazione"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:sostruzione-a-terrazza a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 57" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Sostruzione a terrazza"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:sostruzione-ad-anterides a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 58" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Sostruzione ad anterides"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:sostruzione-ad-arconi a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 59" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Sostruzione ad arconi"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:sostruzione-cava a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 60" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Sostruzione cava"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:sperone a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 61" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Sperone"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:stipite a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 62" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Stipite"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:tamponatura a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 63" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Tamponatura"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:volta-a-botte a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 64" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Volta a botte"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:volta-a-crociera a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 65" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Volta a crociera"@it ;
+    skos:topConceptOf morfologia: .
+
+morfologia:volta-a-padiglione a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia», riga 66" ;
+    skos:inScheme morfologia: ;
+    skos:prefLabel "Volta a padiglione"@it ;
+    skos:topConceptOf morfologia: .
+
+posa-in-opera-fondazione:a-cavo-armato a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posa in opera (fon)», riga 2" ;
+    skos:inScheme posa-in-opera-fondazione: ;
+    skos:prefLabel "A cavo armato"@it ;
+    skos:topConceptOf posa-in-opera-fondazione: .
+
+posa-in-opera-fondazione:a-cavo-libero a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posa in opera (fon)», riga 3" ;
+    skos:inScheme posa-in-opera-fondazione: ;
+    skos:prefLabel "A cavo libero"@it ;
+    skos:topConceptOf posa-in-opera-fondazione: .
+
+posa-in-opera-fondazione:con-cortina-a-faccia-vista a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posa in opera (fon)», riga 4" ;
+    skos:inScheme posa-in-opera-fondazione: ;
+    skos:prefLabel "Con cortina a faccia vista"@it ;
+    skos:topConceptOf posa-in-opera-fondazione: .
+
+posa-in-opera-fondazione:non-class a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posa in opera (fon)», riga 5" ;
+    skos:inScheme posa-in-opera-fondazione: ;
+    skos:prefLabel "Non class."@it ;
+    skos:topConceptOf posa-in-opera-fondazione: .
+
+posa-in-opera-nucleo:con-calcestruzzo-allettato-a-strati a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posa in opera (inc)», riga 2" ;
+    skos:inScheme posa-in-opera-nucleo: ;
+    skos:prefLabel "Con calcestruzzo allettato a strati"@it ;
+    skos:topConceptOf posa-in-opera-nucleo: .
+
+posa-in-opera-nucleo:con-calcestruzzo-gettato a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posa in opera (inc)», riga 3" ;
+    skos:inScheme posa-in-opera-nucleo: ;
+    skos:prefLabel "Con calcestruzzo gettato"@it ;
+    skos:topConceptOf posa-in-opera-nucleo: .
+
+posa-in-opera-nucleo:con-inclusi-allettati a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posa in opera (inc)», riga 4" ;
+    skos:inScheme posa-in-opera-nucleo: ;
+    skos:prefLabel "Con inclusi allettati"@it ;
+    skos:topConceptOf posa-in-opera-nucleo: .
+
+posa-in-opera-nucleo:con-inclusi-allettati-e-calcestruzzo-allettato-a-strati a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posa in opera (inc)», riga 6" ;
+    skos:inScheme posa-in-opera-nucleo: ;
+    skos:prefLabel "Con inclusi allettati e calcestruzzo allettato a strati"@it ;
+    skos:topConceptOf posa-in-opera-nucleo: .
+
+posa-in-opera-nucleo:con-inclusi-allettati-e-calcestruzzo-gettato a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posa in opera (inc)», riga 7" ;
+    skos:inScheme posa-in-opera-nucleo: ;
+    skos:prefLabel "Con inclusi allettati e calcestruzzo gettato"@it ;
+    skos:topConceptOf posa-in-opera-nucleo: .
+
+posa-in-opera-nucleo:con-inclusi-gettati a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posa in opera (inc)», riga 5" ;
+    skos:inScheme posa-in-opera-nucleo: ;
+    skos:prefLabel "Con inclusi gettati"@it ;
+    skos:topConceptOf posa-in-opera-nucleo: .
+
+posa-in-opera-nucleo:con-inclusi-gettati-e-calcestruzzo-allettato-a-strati a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posa in opera (inc)», riga 8" ;
+    skos:inScheme posa-in-opera-nucleo: ;
+    skos:prefLabel "Con inclusi gettati e calcestruzzo allettato a strati"@it ;
+    skos:topConceptOf posa-in-opera-nucleo: .
+
+posa-in-opera-nucleo:con-inclusi-gettati-e-calcestruzzo-gettato a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posa in opera (inc)», riga 9" ;
+    skos:inScheme posa-in-opera-nucleo: ;
+    skos:prefLabel "Con inclusi gettati e calcestruzzo gettato"@it ;
+    skos:topConceptOf posa-in-opera-nucleo: .
+
+posa-in-opera-nucleo:non-class a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posa in opera (inc)», riga 10" ;
+    skos:inScheme posa-in-opera-nucleo: ;
+    skos:prefLabel "Non class."@it ;
+    skos:topConceptOf posa-in-opera-nucleo: .
+
+posa-in-opera-paramento:a-45 a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posa in opera (par)», riga 2" ;
+    skos:inScheme posa-in-opera-paramento: ;
+    skos:prefLabel "A 45°"@it ;
+    skos:topConceptOf posa-in-opera-paramento: .
+
+posa-in-opera-paramento:a-raggiera a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posa in opera (par)», riga 3" ;
+    skos:inScheme posa-in-opera-paramento: ;
+    skos:prefLabel "A raggiera"@it ;
+    skos:topConceptOf posa-in-opera-paramento: .
+
+posa-in-opera-paramento:a-scacchiera a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posa in opera (par)», riga 4" ;
+    skos:inScheme posa-in-opera-paramento: ;
+    skos:prefLabel "A scacchiera"@it ;
+    skos:topConceptOf posa-in-opera-paramento: .
+
+posa-in-opera-paramento:a-spina-di-pesce a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posa in opera (par)», riga 5" ;
+    skos:inScheme posa-in-opera-paramento: ;
+    skos:prefLabel "A spina di pesce"@it ;
+    skos:topConceptOf posa-in-opera-paramento: .
+
+posa-in-opera-paramento:a-strati-allettati a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posa in opera (par)», riga 6" ;
+    skos:inScheme posa-in-opera-paramento: ;
+    skos:prefLabel "A strati allettati"@it ;
+    skos:topConceptOf posa-in-opera-paramento: .
+
+posa-in-opera-paramento:alternati a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posa in opera (par)», riga 7" ;
+    skos:inScheme posa-in-opera-paramento: ;
+    skos:prefLabel "Alternati"@it ;
+    skos:topConceptOf posa-in-opera-paramento: .
+
+posa-in-opera-paramento:corsi-concavi a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posa in opera (par)», riga 8" ;
+    skos:inScheme posa-in-opera-paramento: ;
+    skos:prefLabel "Corsi concavi"@it ;
+    skos:topConceptOf posa-in-opera-paramento: .
+
+posa-in-opera-paramento:corsi-inclinati a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posa in opera (par)», riga 9" ;
+    skos:inScheme posa-in-opera-paramento: ;
+    skos:prefLabel "Corsi inclinati"@it ;
+    skos:topConceptOf posa-in-opera-paramento: .
+
+posa-in-opera-paramento:corsi-ondulati a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posa in opera (par)», riga 10" ;
+    skos:inScheme posa-in-opera-paramento: ;
+    skos:prefLabel "Corsi ondulati"@it ;
+    skos:topConceptOf posa-in-opera-paramento: .
+
+posa-in-opera-paramento:corsi-orizzontali-e-a-spina-di-pesce a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posa in opera (par)», riga 13" ;
+    skos:inScheme posa-in-opera-paramento: ;
+    skos:prefLabel "Corsi orizzontali e a spina di pesce"@it ;
+    skos:topConceptOf posa-in-opera-paramento: .
+
+posa-in-opera-paramento:corsi-orizzontali-irregolari a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posa in opera (par)», riga 11" ;
+    skos:inScheme posa-in-opera-paramento: ;
+    skos:prefLabel "Corsi orizzontali irregolari"@it ;
+    skos:topConceptOf posa-in-opera-paramento: .
+
+posa-in-opera-paramento:corsi-orizzontali-regolari a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posa in opera (par)», riga 12" ;
+    skos:inScheme posa-in-opera-paramento: ;
+    skos:prefLabel "Corsi orizzontali regolari"@it ;
+    skos:topConceptOf posa-in-opera-paramento: .
+
+posa-in-opera-paramento:filari-alternati a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posa in opera (par)», riga 14" ;
+    skos:inScheme posa-in-opera-paramento: ;
+    skos:prefLabel "Filari alternati"@it ;
+    skos:topConceptOf posa-in-opera-paramento: .
+
+posa-in-opera-paramento:filari-irregolari a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posa in opera (par)», riga 15" ;
+    skos:inScheme posa-in-opera-paramento: ;
+    skos:prefLabel "Filari irregolari"@it ;
+    skos:topConceptOf posa-in-opera-paramento: .
+
+posa-in-opera-paramento:filari-regolari a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posa in opera (par)», riga 16" ;
+    skos:inScheme posa-in-opera-paramento: ;
+    skos:prefLabel "Filari regolari"@it ;
+    skos:topConceptOf posa-in-opera-paramento: .
+
+posa-in-opera-paramento:filari-regolari-alternati-con-ortostati-e-diatoni a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posa in opera (par)», riga 20" ;
+    skos:inScheme posa-in-opera-paramento: ;
+    skos:prefLabel "Filari regolari alternati con ortostati e diatoni"@it ;
+    skos:topConceptOf posa-in-opera-paramento: .
+
+posa-in-opera-paramento:filari-regolari-con-ortostati-e-diatoni a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posa in opera (par)», riga 19" ;
+    skos:inScheme posa-in-opera-paramento: ;
+    skos:prefLabel "Filari regolari con ortostati e diatoni"@it ;
+    skos:topConceptOf posa-in-opera-paramento: .
+
+posa-in-opera-paramento:filari-regolari-isodomi a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posa in opera (par)», riga 17" ;
+    skos:inScheme posa-in-opera-paramento: ;
+    skos:prefLabel "Filari regolari isodomi"@it ;
+    skos:topConceptOf posa-in-opera-paramento: .
+
+posa-in-opera-paramento:filari-regolari-pseudoisodomi a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posa in opera (par)», riga 18" ;
+    skos:inScheme posa-in-opera-paramento: ;
+    skos:prefLabel "Filari regolari pseudoisodomi"@it ;
+    skos:topConceptOf posa-in-opera-paramento: .
+
+posa-in-opera-paramento:non-class a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posa in opera (par)», riga 22" ;
+    skos:inScheme posa-in-opera-paramento: ;
+    skos:prefLabel "Non class."@it ;
+    skos:topConceptOf posa-in-opera-paramento: .
+
+posa-in-opera-paramento:sparsi a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posa in opera (par)», riga 21" ;
+    skos:inScheme posa-in-opera-paramento: ;
+    skos:prefLabel "Sparsi"@it ;
+    skos:topConceptOf posa-in-opera-paramento: .
+
+posizione:copertura a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posizione», riga 2" ;
+    skos:inScheme posizione: ;
+    skos:prefLabel "Copertura"@it ;
+    skos:topConceptOf posizione: .
+
+posizione:elevato a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posizione», riga 3" ;
+    skos:inScheme posizione: ;
+    skos:prefLabel "Elevato"@it ;
+    skos:topConceptOf posizione: .
+
+posizione:fondazione a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posizione», riga 4" ;
+    skos:inScheme posizione: ;
+    skos:prefLabel "Fondazione"@it ;
+    skos:topConceptOf posizione: .
+
+provenienza:misti a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario provenienza», riga 4" ;
+    skos:inScheme provenienza: ;
+    skos:prefLabel "Misti"@it ;
+    skos:topConceptOf provenienza: .
+
+provenienza:non-class a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario provenienza», riga 5" ;
+    skos:inScheme provenienza: ;
+    skos:prefLabel "Non class."@it ;
+    skos:topConceptOf provenienza: .
+
+provenienza:riutilizzo a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario provenienza», riga 2" ;
+    skos:inScheme provenienza: ;
+    skos:prefLabel "Riutilizzo"@it ;
+    skos:topConceptOf provenienza: .
+
+provenienza:uso-primario a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario provenienza», riga 3" ;
+    skos:inScheme provenienza: ;
+    skos:prefLabel "Uso primario"@it ;
+    skos:topConceptOf provenienza: .
+
+sezione-muraria-specifiche:inserti-lignei a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario sezione muraria spe», riga 2" ;
+    skos:inScheme sezione-muraria-specifiche: ;
+    skos:prefLabel "Inserti lignei"@it ;
+    skos:topConceptOf sezione-muraria-specifiche: .
+
+sezione-muraria-specifiche:inserti-metallici a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario sezione muraria spe», riga 3" ;
+    skos:inScheme sezione-muraria-specifiche: ;
+    skos:prefLabel "Inserti metallici"@it ;
+    skos:topConceptOf sezione-muraria-specifiche: .
+
+sezione-muraria-specifiche:non-class a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario sezione muraria spe», riga 4" ;
+    skos:inScheme sezione-muraria-specifiche: ;
+    skos:prefLabel "Non class."@it ;
+    skos:topConceptOf sezione-muraria-specifiche: .
+
+sezione-muraria-tipo:non-class a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario sezione muraria tip», riga 6" ;
+    skos:inScheme sezione-muraria-tipo: ;
+    skos:prefLabel "Non class."@it ;
+    skos:topConceptOf sezione-muraria-tipo: .
+
+sezione-muraria-tipo:struttura-a-paramenti-con-nucleo a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario sezione muraria tip», riga 3" ;
+    skos:inScheme sezione-muraria-tipo: ;
+    skos:prefLabel "Struttura a paramenti con nucleo"@it ;
+    skos:topConceptOf sezione-muraria-tipo: .
+
+sezione-muraria-tipo:struttura-a-paramenti-senza-nucleo a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario sezione muraria tip», riga 4" ;
+    skos:inScheme sezione-muraria-tipo: ;
+    skos:prefLabel "Struttura a paramenti senza nucleo"@it ;
+    skos:topConceptOf sezione-muraria-tipo: .
+
+sezione-muraria-tipo:struttura-a-singolo-paramento-senza-nucleo a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario sezione muraria tip», riga 5" ;
+    skos:inScheme sezione-muraria-tipo: ;
+    skos:prefLabel "Struttura a singolo paramento senza nucleo"@it ;
+    skos:topConceptOf sezione-muraria-tipo: .
+
+sezione-muraria-tipo:struttura-piena a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario sezione muraria tip», riga 2" ;
+    skos:inScheme sezione-muraria-tipo: ;
+    skos:prefLabel "Struttura piena"@it ;
+    skos:topConceptOf sezione-muraria-tipo: .
+
+sezione-muraria:non-visibile a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario sezione muraria», riga 2" ;
+    skos:inScheme sezione-muraria: ;
+    skos:prefLabel "Non visibile"@it ;
+    skos:topConceptOf sezione-muraria: .
+
+sezione-muraria:visibile a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario sezione muraria», riga 3" ;
+    skos:inScheme sezione-muraria: ;
+    skos:prefLabel "Visibile"@it ;
+    skos:topConceptOf sezione-muraria: .
+
+taglio:abrasivi a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario taglio», riga 2" ;
+    skos:inScheme taglio: ;
+    skos:prefLabel "Abrasivi"@it ;
+    skos:topConceptOf taglio: .
+
+taglio:gradina a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario taglio», riga 3" ;
+    skos:inScheme taglio: ;
+    skos:prefLabel "Gradina"@it ;
+    skos:topConceptOf taglio: .
+
+taglio:martellina a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario taglio», riga 4" ;
+    skos:inScheme taglio: ;
+    skos:prefLabel "Martellina"@it ;
+    skos:topConceptOf taglio: .
+
+taglio:raspa a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario taglio», riga 5" ;
+    skos:inScheme taglio: ;
+    skos:prefLabel "Raspa"@it ;
+    skos:topConceptOf taglio: .
+
+taglio:scalpello-piatto a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario taglio», riga 6" ;
+    skos:inScheme taglio: ;
+    skos:prefLabel "Scalpello piatto"@it ;
+    skos:topConceptOf taglio: .
+
+taglio:sega a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario taglio», riga 7" ;
+    skos:inScheme taglio: ;
+    skos:prefLabel "Sega"@it ;
+    skos:topConceptOf taglio: .
+
+taglio:subbia a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario taglio», riga 8" ;
+    skos:inScheme taglio: ;
+    skos:prefLabel "Subbia"@it ;
+    skos:topConceptOf taglio: .
+
+taglio:trapano a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario taglio», riga 9" ;
+    skos:inScheme taglio: ;
+    skos:prefLabel "Trapano"@it ;
+    skos:topConceptOf taglio: .
+
+taglio:ugnetto a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario taglio», riga 10" ;
+    skos:inScheme taglio: ;
+    skos:prefLabel "Ugnetto"@it ;
+    skos:topConceptOf taglio: .
+
+tecnica-costruttiva:cemento a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario tecnica costruttiva», riga 2" ;
+    skos:inScheme tecnica-costruttiva: ;
+    skos:prefLabel "Cemento"@it ;
+    skos:topConceptOf tecnica-costruttiva: .
+
+tecnica-costruttiva:elemento-lapideo-monolitico a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario tecnica costruttiva», riga 3" ;
+    skos:inScheme tecnica-costruttiva: ;
+    skos:prefLabel "Elemento lapideo monolitico"@it ;
+    skos:topConceptOf tecnica-costruttiva: .
+
+tecnica-costruttiva:opera-a-blocchi-lapidei-composita a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario tecnica costruttiva», riga 4" ;
+    skos:inScheme tecnica-costruttiva: ;
+    skos:prefLabel "Opera a blocchi lapidei composita"@it ;
+    skos:topConceptOf tecnica-costruttiva: .
+
+tecnica-costruttiva:opera-a-ciottoli-pietrame-irregolare a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario tecnica costruttiva», riga 5" ;
+    skos:inScheme tecnica-costruttiva: ;
+    skos:prefLabel "Opera a ciottoli/pietrame irregolare"@it ;
+    skos:topConceptOf tecnica-costruttiva: .
+
+tecnica-costruttiva:opera-a-telaio a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario tecnica costruttiva», riga 6" ;
+    skos:inScheme tecnica-costruttiva: ;
+    skos:prefLabel "Opera a telaio"@it ;
+    skos:topConceptOf tecnica-costruttiva: .
+
+tecnica-costruttiva:opera-cementizia a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario tecnica costruttiva», riga 7" ;
+    skos:inScheme tecnica-costruttiva: ;
+    skos:prefLabel "Opera cementizia"@it ;
+    skos:topConceptOf tecnica-costruttiva: .
+
+tecnica-costruttiva:opera-eterogenea a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario tecnica costruttiva», riga 8" ;
+    skos:inScheme tecnica-costruttiva: ;
+    skos:prefLabel "Opera eterogenea"@it ;
+    skos:topConceptOf tecnica-costruttiva: .
+
+tecnica-costruttiva:opera-incerta a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario tecnica costruttiva», riga 9" ;
+    skos:inScheme tecnica-costruttiva: ;
+    skos:prefLabel "Opera incerta"@it ;
+    skos:topConceptOf tecnica-costruttiva: .
+
+tecnica-costruttiva:opera-laterizia a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario tecnica costruttiva», riga 10" ;
+    skos:inScheme tecnica-costruttiva: ;
+    skos:prefLabel "Opera laterizia"@it ;
+    skos:topConceptOf tecnica-costruttiva: .
+
+tecnica-costruttiva:opera-poligonale a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario tecnica costruttiva», riga 11" ;
+    skos:inScheme tecnica-costruttiva: ;
+    skos:prefLabel "Opera poligonale"@it ;
+    skos:topConceptOf tecnica-costruttiva: .
+
+tecnica-costruttiva:opera-quadrata a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario tecnica costruttiva», riga 12" ;
+    skos:inScheme tecnica-costruttiva: ;
+    skos:prefLabel "Opera quadrata"@it ;
+    skos:topConceptOf tecnica-costruttiva: .
+
+tecnica-costruttiva:opera-quasi-reticolata a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario tecnica costruttiva», riga 13" ;
+    skos:inScheme tecnica-costruttiva: ;
+    skos:prefLabel "Opera quasi reticolata"@it ;
+    skos:topConceptOf tecnica-costruttiva: .
+
+tecnica-costruttiva:opera-reticolata a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario tecnica costruttiva», riga 14" ;
+    skos:inScheme tecnica-costruttiva: ;
+    skos:prefLabel "Opera reticolata"@it ;
+    skos:topConceptOf tecnica-costruttiva: .
+
+tecnica-costruttiva:opera-vittata a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario tecnica costruttiva», riga 15" ;
+    skos:inScheme tecnica-costruttiva: ;
+    skos:prefLabel "Opera vittata"@it ;
+    skos:topConceptOf tecnica-costruttiva: .
+
+tecnica-costruttiva:opera-vittata-mista a skos:Concept ;
+    dct:source "Basilica Iulia, SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario tecnica costruttiva», riga 16" ;
+    skos:inScheme tecnica-costruttiva: ;
+    skos:prefLabel "Opera vittata mista"@it ;
+    skos:topConceptOf tecnica-costruttiva: .
+
+sezione-muraria: a skos:ConceptScheme ;
+    dct:creator "Basilica Iulia project (CNR-ISPC)" ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:publisher "Basilica Iulia project (CNR-ISPC)" ;
+    dct:source "SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario sezione muraria»" ;
+    dct:title "Basilica Iulia — records of the masonry units (USM), list «Sezione muraria»"@en,
+        "Basilica Iulia — Schede USM, Sezione muraria"@it ;
+    owl:versionInfo "0.1.0" .
+
+posizione: a skos:ConceptScheme ;
+    dct:creator "Basilica Iulia project (CNR-ISPC)" ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:publisher "Basilica Iulia project (CNR-ISPC)" ;
+    dct:source "SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posizione»" ;
+    dct:title "Basilica Iulia — records of the masonry units (USM), list «Posizione strutturale»"@en,
+        "Basilica Iulia — Schede USM, Posizione strutturale"@it ;
+    owl:versionInfo "0.1.0" .
+
+sezione-muraria-specifiche: a skos:ConceptScheme ;
+    dct:creator "Basilica Iulia project (CNR-ISPC)" ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:publisher "Basilica Iulia project (CNR-ISPC)" ;
+    dct:source "SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario sezione muraria spe»" ;
+    dct:title "Basilica Iulia — records of the masonry units (USM), list «Sezione muraria, specifiche»"@en,
+        "Basilica Iulia — Schede USM, Sezione muraria, specifiche"@it ;
+    owl:versionInfo "0.1.0" .
+
+affidabilita: a skos:ConceptScheme ;
+    dct:creator "Basilica Iulia project (CNR-ISPC)" ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:publisher "Basilica Iulia project (CNR-ISPC)" ;
+    dct:source "SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario affidabilità»" ;
+    dct:title "Basilica Iulia — records of the masonry units (USM), list «Affidabilità stratigrafica»"@en,
+        "Basilica Iulia — Schede USM, Affidabilità stratigrafica"@it ;
+    owl:versionInfo "0.1.0" .
+
+consistenza-laterizi: a skos:ConceptScheme ;
+    dct:creator "Basilica Iulia project (CNR-ISPC)" ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:publisher "Basilica Iulia project (CNR-ISPC)" ;
+    dct:source "SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario consistenza (later)»" ;
+    dct:title "Basilica Iulia — records of the masonry units (USM), list «Consistenza (laterizi)»"@en,
+        "Basilica Iulia — Schede USM, Consistenza (laterizi)"@it ;
+    owl:versionInfo "0.1.0" .
+
+posa-in-opera-fondazione: a skos:ConceptScheme ;
+    dct:creator "Basilica Iulia project (CNR-ISPC)" ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:publisher "Basilica Iulia project (CNR-ISPC)" ;
+    dct:source "SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posa in opera (fon)»" ;
+    dct:title "Basilica Iulia — records of the masonry units (USM), list «Posa in opera (fondazione)»"@en,
+        "Basilica Iulia — Schede USM, Posa in opera (fondazione)"@it ;
+    owl:versionInfo "0.1.0" .
+
+provenienza: a skos:ConceptScheme ;
+    dct:creator "Basilica Iulia project (CNR-ISPC)" ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:publisher "Basilica Iulia project (CNR-ISPC)" ;
+    dct:source "SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario provenienza»" ;
+    dct:title "Basilica Iulia — records of the masonry units (USM), list «Provenienza»"@en,
+        "Basilica Iulia — Schede USM, Provenienza"@it ;
+    owl:versionInfo "0.1.0" .
+
+malta-consistenza: a skos:ConceptScheme ;
+    dct:creator "Basilica Iulia project (CNR-ISPC)" ;
+    dct:description "Con malta si traduce il termine legante della scheda ICCD"@it ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:publisher "Basilica Iulia project (CNR-ISPC)" ;
+    dct:source "SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario malta consistenza»" ;
+    dct:title "Basilica Iulia — records of the masonry units (USM), list «Malta, consistenza»"@en,
+        "Basilica Iulia — Schede USM, Malta, consistenza"@it ;
+    owl:versionInfo "0.1.0" .
+
+malta-tipo: a skos:ConceptScheme ;
+    dct:creator "Basilica Iulia project (CNR-ISPC)" ;
+    dct:description "Con malta si traduce il termine legante della scheda ICCD"@it ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:publisher "Basilica Iulia project (CNR-ISPC)" ;
+    dct:source "SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario malta tipo»" ;
+    dct:title "Basilica Iulia — records of the masonry units (USM), list «Malta, tipo»"@en,
+        "Basilica Iulia — Schede USM, Malta, tipo"@it ;
+    owl:versionInfo "0.1.0" .
+
+sezione-muraria-tipo: a skos:ConceptScheme ;
+    dct:creator "Basilica Iulia project (CNR-ISPC)" ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:publisher "Basilica Iulia project (CNR-ISPC)" ;
+    dct:source "SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario sezione muraria tip»" ;
+    dct:title "Basilica Iulia — records of the masonry units (USM), list «Sezione muraria, tipo»"@en,
+        "Basilica Iulia — Schede USM, Sezione muraria, tipo"@it ;
+    owl:versionInfo "0.1.0" .
+
+impasto: a skos:ConceptScheme ;
+    dct:creator "Basilica Iulia project (CNR-ISPC)" ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:publisher "Basilica Iulia project (CNR-ISPC)" ;
+    dct:source "SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario impasto»" ;
+    dct:title "Basilica Iulia — records of the masonry units (USM), list «Impasto»"@en,
+        "Basilica Iulia — Schede USM, Impasto"@it ;
+    owl:versionInfo "0.1.0" .
+
+posa-in-opera-nucleo: a skos:ConceptScheme ;
+    dct:creator "Basilica Iulia project (CNR-ISPC)" ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:publisher "Basilica Iulia project (CNR-ISPC)" ;
+    dct:source "SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posa in opera (inc)»" ;
+    dct:title "Basilica Iulia — records of the masonry units (USM), list «Posa in opera (nucleo)»"@en,
+        "Basilica Iulia — Schede USM, Posa in opera (nucleo)"@it ;
+    owl:versionInfo "0.1.0" .
+
+taglio: a skos:ConceptScheme ;
+    dct:creator "Basilica Iulia project (CNR-ISPC)" ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:publisher "Basilica Iulia project (CNR-ISPC)" ;
+    dct:source "SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario taglio»" ;
+    dct:title "Basilica Iulia — records of the masonry units (USM), list «Taglio»"@en,
+        "Basilica Iulia — Schede USM, Taglio"@it ;
+    owl:versionInfo "0.1.0" .
+
+finitura-giunti: a skos:ConceptScheme ;
+    dct:creator "Basilica Iulia project (CNR-ISPC)" ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:publisher "Basilica Iulia project (CNR-ISPC)" ;
+    dct:source "SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario finitura giunti»" ;
+    dct:title "Basilica Iulia — records of the masonry units (USM), list «Finitura dei giunti»"@en,
+        "Basilica Iulia — Schede USM, Finitura dei giunti"@it ;
+    owl:versionInfo "0.1.0" ;
+    skos:editorialNote "Voci al plurale maschile («Sagomati») e al singolare femminile («Arretrata») nella stessa lista."@it .
+
+tecnica-costruttiva: a skos:ConceptScheme ;
+    dct:creator "Basilica Iulia project (CNR-ISPC)" ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:publisher "Basilica Iulia project (CNR-ISPC)" ;
+    dct:source "SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario tecnica costruttiva»" ;
+    dct:title "Basilica Iulia — records of the masonry units (USM), list «Tecnica costruttiva»"@en,
+        "Basilica Iulia — Schede USM, Tecnica costruttiva"@it ;
+    owl:versionInfo "0.1.0" ;
+    skos:editorialNote "Ci sono sia «Cemento» sia «Opera cementizia»: la differenza non è scritta."@it .
+
+lavorazione: a skos:ConceptScheme ;
+    dct:creator "Basilica Iulia project (CNR-ISPC)" ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:publisher "Basilica Iulia project (CNR-ISPC)" ;
+    dct:source "SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario lavorazione»" ;
+    dct:title "Basilica Iulia — records of the masonry units (USM), list «Lavorazione»"@en,
+        "Basilica Iulia — Schede USM, Lavorazione"@it ;
+    owl:versionInfo "0.1.0" ;
+    skos:editorialNote "Alcune voci uniscono due valori («Cotti e squadrato/i») e il numero non concorda."@it .
+
+posa-in-opera-paramento: a skos:ConceptScheme ;
+    dct:creator "Basilica Iulia project (CNR-ISPC)" ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:publisher "Basilica Iulia project (CNR-ISPC)" ;
+    dct:source "SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario posa in opera (par)»" ;
+    dct:title "Basilica Iulia — records of the masonry units (USM), list «Posa in opera (paramento)»"@en,
+        "Basilica Iulia — Schede USM, Posa in opera (paramento)"@it ;
+    owl:versionInfo "0.1.0" .
+
+forma: a skos:ConceptScheme ;
+    dct:creator "Basilica Iulia project (CNR-ISPC)" ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:publisher "Basilica Iulia project (CNR-ISPC)" ;
+    dct:source "SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario forma»" ;
+    dct:title "Basilica Iulia — records of the masonry units (USM), list «Forma»"@en,
+        "Basilica Iulia — Schede USM, Forma"@it ;
+    owl:versionInfo "0.1.0" ;
+    skos:editorialNote "Quasi doppioni: «Rettangolare/i» (riga 13) e «Rettangolari» (riga 15)."@it,
+        "Sedici voci sono combinazioni di altre voci della lista (righe 14, 20-22, 24, 26-36); «Ciottoli», «Spezzoni», «Tasselli» e «Tubuli e fistule addutrici» sono elementi e non forme."@it .
+
+morfologia: a skos:ConceptScheme ;
+    dct:creator "Basilica Iulia project (CNR-ISPC)" ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:publisher "Basilica Iulia project (CNR-ISPC)" ;
+    dct:source "SCHEDE USM_11_11_26.xlsx, foglio «Vocabolario morfologia»" ;
+    dct:title "Basilica Iulia — records of the masonry units (USM), list «Funzione statica e morfologia»"@en,
+        "Basilica Iulia — Schede USM, Funzione statica e morfologia"@it ;
+    owl:versionInfo "0.1.0" .

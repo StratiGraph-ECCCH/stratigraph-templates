@@ -12,6 +12,15 @@ alignments:
   note: il concetto EM è nato da questa voce di pyArchInit (2.3 «Definizione stratigrafica»)
 - source:
     scheme: pyarchinit-us-2.3
+    concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.3/cro
+  match: exactMatch
+  target:
+    scheme: em-us-definizione
+    concept: https://w3id.org/extendedmatrix/vocab/us-definizione/strato-di-crollo
+  status: proposed
+  note: il concetto EM è nato da questa voce di pyArchInit (2.3 «Definizione stratigrafica»)
+- source:
+    scheme: pyarchinit-us-2.3
     concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.3/de
   match: exactMatch
   target:
@@ -22,15 +31,6 @@ alignments:
 - source:
     scheme: pyarchinit-us-2.3
     concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.3/ri
-  match: exactMatch
-  target:
-    scheme: em-us-definizione
-    concept: https://w3id.org/extendedmatrix/vocab/us-definizione/riempimento
-  status: proposed
-  note: il concetto EM è nato da questa voce di pyArchInit (2.3 «Definizione stratigrafica»)
-- source:
-    scheme: pyarchinit-us-2.3
-    concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.3/rie
   match: exactMatch
   target:
     scheme: em-us-definizione
@@ -66,11 +66,38 @@ alignments:
   note: il concetto EM è nato da questa voce di pyArchInit (2.3 «Definizione stratigrafica»)
 - source:
     scheme: pyarchinit-us-2.3
+    concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.3/scar
+  match: exactMatch
+  target:
+    scheme: em-us-definizione
+    concept: https://w3id.org/extendedmatrix/vocab/us-definizione/strato-di-carbone
+  status: proposed
+  note: il concetto EM è nato da questa voce di pyArchInit (2.3 «Definizione stratigrafica»)
+- source:
+    scheme: pyarchinit-us-2.3
     concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.3/scc
   match: exactMatch
   target:
     scheme: em-us-definizione
     concept: https://w3id.org/extendedmatrix/vocab/us-definizione/strato-di-carbone-e-cenere
+  status: proposed
+  note: il concetto EM è nato da questa voce di pyArchInit (2.3 «Definizione stratigrafica»)
+- source:
+    scheme: pyarchinit-us-2.3
+    concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.3/sce
+  match: exactMatch
+  target:
+    scheme: em-us-definizione
+    concept: https://w3id.org/extendedmatrix/vocab/us-definizione/strato-di-cenere
+  status: proposed
+  note: il concetto EM è nato da questa voce di pyArchInit (2.3 «Definizione stratigrafica»)
+- source:
+    scheme: pyarchinit-us-2.3
+    concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.3/sla
+  match: exactMatch
+  target:
+    scheme: em-us-definizione
+    concept: https://w3id.org/extendedmatrix/vocab/us-definizione/strato-di-laterizi
   status: proposed
   note: il concetto EM è nato da questa voce di pyArchInit (2.3 «Definizione stratigrafica»)
 - source:
@@ -84,11 +111,11 @@ alignments:
   note: il concetto EM è nato da questa voce di pyArchInit (2.3 «Definizione stratigrafica»)
 - source:
     scheme: pyarchinit-us-2.3
-    concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.3/sm
+    concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.3/sma
   match: exactMatch
   target:
     scheme: em-us-definizione
-    concept: https://w3id.org/extendedmatrix/vocab/us-definizione/struttura-in-muratura
+    concept: https://w3id.org/extendedmatrix/vocab/us-definizione/strato-di-malta
   status: proposed
   note: il concetto EM è nato da questa voce di pyArchInit (2.3 «Definizione stratigrafica»)
 - source:
@@ -102,6 +129,15 @@ alignments:
   note: il concetto EM è nato da questa voce di pyArchInit (2.3 «Definizione stratigrafica»)
 - source:
     scheme: pyarchinit-us-2.3
+    concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.3/spi
+  match: exactMatch
+  target:
+    scheme: em-us-definizione
+    concept: https://w3id.org/extendedmatrix/vocab/us-definizione/strato-di-pietra
+  status: proposed
+  note: il concetto EM è nato da questa voce di pyArchInit (2.3 «Definizione stratigrafica»)
+- source:
+    scheme: pyarchinit-us-2.3
     concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.3/ss
   match: exactMatch
   target:
@@ -111,7 +147,7 @@ alignments:
   note: il concetto EM è nato da questa voce di pyArchInit (2.3 «Definizione stratigrafica»)
 - source:
     scheme: pyarchinit-us-2.3
-    concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.3/ssc-strato-di-sabbia-concotta
+    concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.3/ssc
   match: exactMatch
   target:
     scheme: em-us-definizione
@@ -129,43 +165,7 @@ alignments:
   note: il concetto EM è nato da questa voce di pyArchInit (2.3 «Definizione stratigrafica»)
 - source:
     scheme: pyarchinit-us-2.3
-    concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.3/sta-strato-di-argilla
-  match: exactMatch
-  target:
-    scheme: em-us-definizione
-    concept: https://w3id.org/extendedmatrix/vocab/us-definizione/strato-di-argilla
-  status: proposed
-  note: il concetto EM è nato da questa voce di pyArchInit (2.3 «Definizione stratigrafica»)
-- source:
-    scheme: pyarchinit-us-2.3
-    concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.3/stc-strato-di-carbone
-  match: exactMatch
-  target:
-    scheme: em-us-definizione
-    concept: https://w3id.org/extendedmatrix/vocab/us-definizione/strato-di-carbone
-  status: proposed
-  note: il concetto EM è nato da questa voce di pyArchInit (2.3 «Definizione stratigrafica»)
-- source:
-    scheme: pyarchinit-us-2.3
-    concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.3/stc-strato-di-cenere
-  match: exactMatch
-  target:
-    scheme: em-us-definizione
-    concept: https://w3id.org/extendedmatrix/vocab/us-definizione/strato-di-cenere
-  status: proposed
-  note: il concetto EM è nato da questa voce di pyArchInit (2.3 «Definizione stratigrafica»)
-- source:
-    scheme: pyarchinit-us-2.3
-    concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.3/stc-strato-di-ciottoli
-  match: exactMatch
-  target:
-    scheme: em-us-definizione
-    concept: https://w3id.org/extendedmatrix/vocab/us-definizione/strato-di-ciottoli
-  status: proposed
-  note: il concetto EM è nato da questa voce di pyArchInit (2.3 «Definizione stratigrafica»)
-- source:
-    scheme: pyarchinit-us-2.3
-    concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.3/stc-strato-di-terreno-concottato
+    concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.3/stco
   match: exactMatch
   target:
     scheme: em-us-definizione
@@ -192,74 +192,11 @@ alignments:
   note: il concetto EM è nato da questa voce di pyArchInit (2.3 «Definizione stratigrafica»)
 - source:
     scheme: pyarchinit-us-2.3
-    concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.3/stl-strato-di-laterizi
-  match: exactMatch
-  target:
-    scheme: em-us-definizione
-    concept: https://w3id.org/extendedmatrix/vocab/us-definizione/strato-di-laterizi
-  status: proposed
-  note: il concetto EM è nato da questa voce di pyArchInit (2.3 «Definizione stratigrafica»)
-- source:
-    scheme: pyarchinit-us-2.3
-    concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.3/stm-strato-di-macerie
-  match: exactMatch
-  target:
-    scheme: em-us-definizione
-    concept: https://w3id.org/extendedmatrix/vocab/us-definizione/strato-di-macerie
-  status: proposed
-  note: il concetto EM è nato da questa voce di pyArchInit (2.3 «Definizione stratigrafica»)
-- source:
-    scheme: pyarchinit-us-2.3
-    concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.3/stm-strato-di-malta
-  match: exactMatch
-  target:
-    scheme: em-us-definizione
-    concept: https://w3id.org/extendedmatrix/vocab/us-definizione/strato-di-malta
-  status: proposed
-  note: il concetto EM è nato da questa voce di pyArchInit (2.3 «Definizione stratigrafica»)
-- source:
-    scheme: pyarchinit-us-2.3
-    concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.3/stp-strato-di-pietra
-  match: exactMatch
-  target:
-    scheme: em-us-definizione
-    concept: https://w3id.org/extendedmatrix/vocab/us-definizione/strato-di-pietra
-  status: proposed
-  note: il concetto EM è nato da questa voce di pyArchInit (2.3 «Definizione stratigrafica»)
-- source:
-    scheme: pyarchinit-us-2.3
-    concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.3/stp-strato-di-pietrisco
+    concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.3/stp
   match: exactMatch
   target:
     scheme: em-us-definizione
     concept: https://w3id.org/extendedmatrix/vocab/us-definizione/strato-di-pietrisco
-  status: proposed
-  note: il concetto EM è nato da questa voce di pyArchInit (2.3 «Definizione stratigrafica»)
-- source:
-    scheme: pyarchinit-us-2.3
-    concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.3/str
-  match: exactMatch
-  target:
-    scheme: em-us-definizione
-    concept: https://w3id.org/extendedmatrix/vocab/us-definizione/struttura-in-muratura
-  status: proposed
-  note: il concetto EM è nato da questa voce di pyArchInit (2.3 «Definizione stratigrafica»)
-- source:
-    scheme: pyarchinit-us-2.3
-    concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.3/sts
-  match: exactMatch
-  target:
-    scheme: em-us-definizione
-    concept: https://w3id.org/extendedmatrix/vocab/us-definizione/strato-di-sabbia
-  status: proposed
-  note: il concetto EM è nato da questa voce di pyArchInit (2.3 «Definizione stratigrafica»)
-- source:
-    scheme: pyarchinit-us-2.3
-    concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.3/stt
-  match: exactMatch
-  target:
-    scheme: em-us-definizione
-    concept: https://w3id.org/extendedmatrix/vocab/us-definizione/strato-di-terra
   status: proposed
   note: il concetto EM è nato da questa voce di pyArchInit (2.3 «Definizione stratigrafica»)
 - source:
@@ -271,24 +208,6 @@ alignments:
     concept: https://w3id.org/extendedmatrix/vocab/us-definizione/taglio
   status: proposed
   note: il concetto EM è nato da questa voce di pyArchInit (2.3 «Definizione stratigrafica»)
-- source:
-    scheme: pyarchinit-us-2.3
-    concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.3/tag
-  match: exactMatch
-  target:
-    scheme: em-us-definizione
-    concept: https://w3id.org/extendedmatrix/vocab/us-definizione/taglio
-  status: proposed
-  note: il concetto EM è nato da questa voce di pyArchInit (2.3 «Definizione stratigrafica»)
-- source:
-    scheme: pyarchinit-us-2.4
-    concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.4/cr
-  match: exactMatch
-  target:
-    scheme: em-us-definizione
-    concept: https://w3id.org/extendedmatrix/vocab/us-definizione/strato-di-crollo
-  status: proposed
-  note: il concetto EM è nato da questa voce di pyArchInit (2.4 «Definizione interpretata»)
 - source:
     scheme: pyarchinit-us-2.4
     concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.4/fon
@@ -345,11 +264,29 @@ alignments:
   note: il concetto EM è nato da questa voce di pyArchInit (2.4 «Definizione interpretata»)
 - source:
     scheme: pyarchinit-us-2.4
+    concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.4/sm
+  match: exactMatch
+  target:
+    scheme: em-us-definizione
+    concept: https://w3id.org/extendedmatrix/vocab/us-definizione/struttura-in-muratura
+  status: proposed
+  note: il concetto EM è nato da questa voce di pyArchInit (2.4 «Definizione interpretata»)
+- source:
+    scheme: pyarchinit-us-2.4
     concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.4/sp
   match: exactMatch
   target:
     scheme: em-us-definizione
     concept: https://w3id.org/extendedmatrix/vocab/us-definizione/spoliazione
+  status: proposed
+  note: il concetto EM è nato da questa voce di pyArchInit (2.4 «Definizione interpretata»)
+- source:
+    scheme: pyarchinit-us-2.4
+    concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.4/stm
+  match: exactMatch
+  target:
+    scheme: em-us-definizione
+    concept: https://w3id.org/extendedmatrix/vocab/us-definizione/strato-di-macerie
   status: proposed
   note: il concetto EM è nato da questa voce di pyArchInit (2.4 «Definizione interpretata»)
 - source:
@@ -408,15 +345,6 @@ alignments:
   note: il concetto EM è nato da questa voce di pyArchInit (2.11 «Consistenza»)
 - source:
     scheme: pyarchinit-us-2.12
-    concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.12/buo
-  match: exactMatch
-  target:
-    scheme: em-us-stato-conservazione
-    concept: https://w3id.org/extendedmatrix/vocab/us-stato-conservazione/buono
-  status: proposed
-  note: il concetto EM è nato da questa voce di pyArchInit (2.12 «Stato di conservazione»)
-- source:
-    scheme: pyarchinit-us-2.12
     concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.12/cb
   match: exactMatch
   target:
@@ -470,24 +398,6 @@ alignments:
   status: proposed
   note: il concetto EM è nato da questa voce di pyArchInit (2.12 «Stato di conservazione»)
 - source:
-    scheme: pyarchinit-us-2.12
-    concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.12/ott
-  match: exactMatch
-  target:
-    scheme: em-us-stato-conservazione
-    concept: https://w3id.org/extendedmatrix/vocab/us-stato-conservazione/ottimo
-  status: proposed
-  note: il concetto EM è nato da questa voce di pyArchInit (2.12 «Stato di conservazione»)
-- source:
-    scheme: pyarchinit-us-2.12
-    concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/2.12/sca
-  match: exactMatch
-  target:
-    scheme: em-us-stato-conservazione
-    concept: https://w3id.org/extendedmatrix/vocab/us-stato-conservazione/scarso
-  status: proposed
-  note: il concetto EM è nato da questa voce di pyArchInit (2.12 «Stato di conservazione»)
-- source:
     scheme: pyarchinit-us-201.201
     concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/201.201/ara
   match: exactMatch
@@ -512,6 +422,15 @@ alignments:
   target:
     scheme: em-us-colore
     concept: https://w3id.org/extendedmatrix/vocab/us-colore/bianco
+  status: proposed
+  note: il concetto EM è nato da questa voce di pyArchInit (201.201 «Colore»)
+- source:
+    scheme: pyarchinit-us-201.201
+    concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/201.201/blu
+  match: exactMatch
+  target:
+    scheme: em-us-colore
+    concept: https://w3id.org/extendedmatrix/vocab/us-colore/blu
   status: proposed
   note: il concetto EM è nato da questa voce di pyArchInit (201.201 «Colore»)
 - source:
@@ -633,20 +552,20 @@ alignments:
   note: il concetto EM è nato da questa voce di pyArchInit (201.201 «Colore»)
 - source:
     scheme: pyarchinit-us-201.201
-    concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/201.201/ros-rosato
-  match: exactMatch
-  target:
-    scheme: em-us-colore
-    concept: https://w3id.org/extendedmatrix/vocab/us-colore/rosato
-  status: proposed
-  note: il concetto EM è nato da questa voce di pyArchInit (201.201 «Colore»)
-- source:
-    scheme: pyarchinit-us-201.201
-    concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/201.201/ros-rosso
+    concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/201.201/ros
   match: exactMatch
   target:
     scheme: em-us-colore
     concept: https://w3id.org/extendedmatrix/vocab/us-colore/rosso
+  status: proposed
+  note: il concetto EM è nato da questa voce di pyArchInit (201.201 «Colore»)
+- source:
+    scheme: pyarchinit-us-201.201
+    concept: https://w3id.org/extendedmatrix/vocab/pyarchinit/us/201.201/rsa
+  match: exactMatch
+  target:
+    scheme: em-us-colore
+    concept: https://w3id.org/extendedmatrix/vocab/us-colore/rosato
   status: proposed
   note: il concetto EM è nato da questa voce di pyArchInit (201.201 «Colore»)
 - source:

@@ -1,0 +1,33 @@
+# GENERATO da tools/basilica_iulia_to_skos.py — non modificare a mano.
+scheme:
+  id: basilica-iulia-us-positiva-negativa
+  authority: Basilica Iulia project (CNR-ISPC)
+  origin: external
+  version: 0.1.0
+  lifecycle: proposed
+  curators:
+  - '@zalmoxes-laran'
+  - Tommaso Ismaelli
+  labels:
+    it: Basilica Iulia — Catalogo delle US, Positiva/Negativa
+    en: Basilica Iulia — catalogue of the stratigraphic units (US), list «Positiva/Negativa»
+  status: resolvable
+  uri: https://w3id.org/extendedmatrix/vocab/basilica-iulia/us/positiva-negativa/
+  license: CC BY 4.0
+  attribution: 'Basilica Iulia project (CNR-ISPC). I nomi degli autori di queste liste sono da indicare.
+    Portate in SKOS da Extended Matrix (CNR-ISPC) con tools/basilica_iulia_to_skos.py: termini come il
+    foglio li scrive, nessuna traduzione aggiunta.'
+  resolve:
+    kind: skos_file
+    path: vocabularies/skos/basilica-iulia-us.ttl
+  basilica_iulia:
+    file: CATALOGUE_US.xlsx
+    vocabulary_sheet: Vocabolario PositivaNegativa
+    sheet: Scheda_US
+    columns:
+    - N
+  note: 'Una lista del foglio «Vocabolario PositivaNegativa» (CATALOGUE_US.xlsx): un concetto = una voce,
+    com''è scritta. Definizioni solo dove il foglio le dà; nessuna gerarchia, nessuna traduzione. I termini
+    vengono solo dai fogli del progetto. Il lessico dell''architettura classica sotto copyright resta
+    fuori: qui non ne sono copiati termini né definizioni, e una voce uguale resta una voce dei fogli.
+    Un eventuale legame sarà uno skos:closeMatch verso i suoi concetti.'

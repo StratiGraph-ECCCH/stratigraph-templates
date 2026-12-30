@@ -1,0 +1,33 @@
+# GENERATO da tools/basilica_iulia_to_skos.py — non modificare a mano.
+scheme:
+  id: basilica-iulia-blocchi-morfologia
+  authority: Basilica Iulia project (CNR-ISPC)
+  origin: external
+  version: 0.1.0
+  lifecycle: proposed
+  curators:
+  - '@zalmoxes-laran'
+  - Tommaso Ismaelli
+  labels:
+    it: Basilica Iulia — Catalogo dei blocchi, Morfologia
+    en: Basilica Iulia — catalogue of the blocks, list «Morfologia»
+  status: resolvable
+  uri: https://w3id.org/extendedmatrix/vocab/basilica-iulia/blocchi/morfologia/
+  license: CC BY 4.0
+  attribution: 'Autori delle liste: Tommaso Ismaelli e Sara Bozza, Basilica Iulia project (CNR-ISPC).
+    Portate in SKOS da Extended Matrix (CNR-ISPC) con tools/basilica_iulia_to_skos.py: termini come il
+    foglio li scrive, nessuna traduzione aggiunta.'
+  resolve:
+    kind: skos_file
+    path: vocabularies/skos/basilica-iulia-blocchi.ttl
+  basilica_iulia:
+    file: CATALOGUE_BLOCKS_11_11_26.xlsx
+    vocabulary_sheet: Vocabolario Morfologia
+    sheet: Scheda Blocco
+    columns:
+    - C
+  note: 'Una lista del foglio «Vocabolario Morfologia» (CATALOGUE_BLOCKS_11_11_26.xlsx): un concetto =
+    una voce, com''è scritta. Definizioni solo dove il foglio le dà; nessuna gerarchia, nessuna traduzione.
+    I termini vengono solo dai fogli del progetto. Il lessico dell''architettura classica sotto copyright
+    resta fuori: qui non ne sono copiati termini né definizioni, e una voce uguale resta una voce dei
+    fogli. Un eventuale legame sarà uno skos:closeMatch verso i suoi concetti.'

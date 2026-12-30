@@ -1,5 +1,5 @@
 # pyArchInit — Scheda Fauna: le liste di base del thesaurus in SKOS.
-# GENERATO da tools/pyarchinit_thesaurus_to_skos.py (pyArchInit 5.21.0-alpha); non modificare a mano:
+# GENERATO da tools/pyarchinit_thesaurus_to_skos.py (pyArchInit 5.33.5-alpha); non modificare a mano:
 # si rigenera dal database di pyArchInit.
 # Termini: pyArchInit, di Enzo Cocca e dei contributori, licenza GPL-2.0-or-later (vedi LICENSING.md).
 # Origin: external. I termini sono come pyArchInit li scrive; nessuna traduzione aggiunta.
@@ -20,697 +20,1914 @@
 @prefix p13_8: <https://w3id.org/extendedmatrix/vocab/pyarchinit/fauna/13.8/> .
 @prefix p13_9: <https://w3id.org/extendedmatrix/vocab/pyarchinit/fauna/13.9/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 p13_1:ctx1 a skos:Concept ;
     dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.1 «Contesto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
     skos:inScheme p13_1: ;
     skos:notation "CTX1" ;
-    skos:prefLabel "Primary deposit"@en ;
-    skos:topConceptOf p13_1: .
+    skos:prefLabel "Primary deposit"@en .
 
 p13_1:ctx2 a skos:Concept ;
     dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.1 «Contesto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
     skos:inScheme p13_1: ;
     skos:notation "CTX2" ;
-    skos:prefLabel "Secondary deposit"@en ;
-    skos:topConceptOf p13_1: .
-
-p13_1:domestico a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.1 «Contesto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Contesto residenziale/abitativo"@it ;
-    skos:inScheme p13_1: ;
-    skos:notation "DOMESTICO" ;
-    skos:prefLabel "Contesto domestico"@it ;
-    skos:topConceptOf p13_1: .
-
-p13_1:funerario a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.1 «Contesto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Contesto sepolcrale/funerario"@it ;
-    skos:inScheme p13_1: ;
-    skos:notation "FUNERARIO" ;
-    skos:prefLabel "Contesto funerario"@it ;
-    skos:topConceptOf p13_1: .
-
-p13_1:produttivo a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.1 «Contesto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Contesto artigianale/industriale"@it ;
-    skos:inScheme p13_1: ;
-    skos:notation "PRODUTTIVO" ;
-    skos:prefLabel "Contesto produttivo"@it ;
-    skos:topConceptOf p13_1: .
-
-p13_1:rifiuti a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.1 «Contesto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Scarico/deposito di rifiuti"@it ;
-    skos:inScheme p13_1: ;
-    skos:notation "RIFIUTI" ;
-    skos:prefLabel "Deposito rifiuti"@it ;
-    skos:topConceptOf p13_1: .
-
-p13_1:rituale a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.1 «Contesto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Contesto cerimoniale/rituale"@it ;
-    skos:inScheme p13_1: ;
-    skos:notation "RITUALE" ;
-    skos:prefLabel "Contesto rituale"@it ;
-    skos:topConceptOf p13_1: .
+    skos:prefLabel "Secondary deposit"@en .
 
 p13_10:anc1 a skos:Concept ;
+    dct:isReplacedBy p13_10:si ;
     dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.10 «Connessione anatomica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
     skos:inScheme p13_10: ;
     skos:notation "ANC1" ;
-    skos:prefLabel "In connection"@en ;
-    skos:topConceptOf p13_10: .
+    skos:prefLabel "In connection"@en .
 
 p13_10:anc2 a skos:Concept ;
+    dct:isReplacedBy p13_10:no ;
     dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.10 «Connessione anatomica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
     skos:inScheme p13_10: ;
     skos:notation "ANC2" ;
-    skos:prefLabel "Disarticulated"@en ;
-    skos:topConceptOf p13_10: .
-
-p13_10:no a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.10 «Connessione anatomica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Ossa disarticolate"@it ;
-    skos:inScheme p13_10: ;
-    skos:notation "NO" ;
-    skos:prefLabel "Non in connessione"@it ;
-    skos:topConceptOf p13_10: .
-
-p13_10:parziale a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.10 «Connessione anatomica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Connessione anatomica parziale"@it ;
-    skos:inScheme p13_10: ;
-    skos:notation "PARZIALE" ;
-    skos:prefLabel "Parziale"@it ;
-    skos:topConceptOf p13_10: .
-
-p13_10:si a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.10 «Connessione anatomica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Ossa in connessione anatomica"@it ;
-    skos:inScheme p13_10: ;
-    skos:notation "SI" ;
-    skos:prefLabel "In connessione"@it ;
-    skos:topConceptOf p13_10: .
-
-p13_11:bos-taurus a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.11 «Specie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Bovino domestico"@it ;
-    skos:inScheme p13_11: ;
-    skos:notation "BOS_TAURUS" ;
-    skos:prefLabel "Bos taurus"@it ;
-    skos:topConceptOf p13_11: .
+    skos:prefLabel "Disarticulated"@en .
 
 p13_11:bt a skos:Concept ;
+    dct:isReplacedBy p13_11:bos-taurus ;
     dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.11 «Specie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
     skos:inScheme p13_11: ;
     skos:notation "BT" ;
-    skos:prefLabel "Bos taurus"@en ;
-    skos:topConceptOf p13_11: .
-
-p13_11:canis-familiaris a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.11 «Specie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Cane domestico"@it ;
-    skos:inScheme p13_11: ;
-    skos:notation "CANIS_FAMILIARIS" ;
-    skos:prefLabel "Canis familiaris"@it ;
-    skos:topConceptOf p13_11: .
-
-p13_11:capra-hircus a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.11 «Specie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Capra domestica"@it ;
-    skos:inScheme p13_11: ;
-    skos:notation "CAPRA_HIRCUS" ;
-    skos:prefLabel "Capra hircus"@it ;
-    skos:topConceptOf p13_11: .
-
-p13_11:cervus-elaphus a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.11 «Specie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Cervo"@it ;
-    skos:inScheme p13_11: ;
-    skos:notation "CERVUS_ELAPHUS" ;
-    skos:prefLabel "Cervus elaphus"@it ;
-    skos:topConceptOf p13_11: .
-
-p13_11:equus-caballus a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.11 «Specie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Cavallo"@it ;
-    skos:inScheme p13_11: ;
-    skos:notation "EQUUS_CABALLUS" ;
-    skos:prefLabel "Equus caballus"@it ;
-    skos:topConceptOf p13_11: .
-
-p13_11:indet a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.11 «Specie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Specie indeterminata"@it ;
-    skos:inScheme p13_11: ;
-    skos:notation "INDET" ;
-    skos:prefLabel "Indeterminato"@it ;
-    skos:topConceptOf p13_11: .
+    skos:prefLabel "Bos taurus"@en .
 
 p13_11:oa a skos:Concept ;
+    dct:isReplacedBy p13_11:ovis-aries ;
     dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.11 «Specie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
     skos:inScheme p13_11: ;
     skos:notation "OA" ;
-    skos:prefLabel "Ovis aries"@en ;
-    skos:topConceptOf p13_11: .
-
-p13_11:ovis-aries a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.11 «Specie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Pecora domestica"@it ;
-    skos:inScheme p13_11: ;
-    skos:notation "OVIS_ARIES" ;
-    skos:prefLabel "Ovis aries"@it ;
-    skos:topConceptOf p13_11: .
-
-p13_11:ovis-capra a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.11 «Specie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Ovicaprino indeterminato"@it ;
-    skos:inScheme p13_11: ;
-    skos:notation "OVIS_CAPRA" ;
-    skos:prefLabel "Ovis/Capra"@it ;
-    skos:topConceptOf p13_11: .
-
-p13_11:sus-domesticus a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.11 «Specie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Maiale domestico"@it ;
-    skos:inScheme p13_11: ;
-    skos:notation "SUS_DOMESTICUS" ;
-    skos:prefLabel "Sus domesticus"@it ;
-    skos:topConceptOf p13_11: .
-
-p13_12:coste a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.12 «Parti scheletriche (PSI)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Costole"@it ;
-    skos:inScheme p13_12: ;
-    skos:notation "COSTE" ;
-    skos:prefLabel "Coste"@it ;
-    skos:topConceptOf p13_12: .
-
-p13_12:cranio a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.12 «Parti scheletriche (PSI)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Cranio/elementi craniali"@it ;
-    skos:inScheme p13_12: ;
-    skos:notation "CRANIO" ;
-    skos:prefLabel "Cranio"@it ;
-    skos:topConceptOf p13_12: .
-
-p13_12:falangi a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.12 «Parti scheletriche (PSI)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:inScheme p13_12: ;
-    skos:notation "FALANGI" ;
-    skos:prefLabel "Falangi"@it ;
-    skos:topConceptOf p13_12: .
-
-p13_12:femore a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.12 «Parti scheletriche (PSI)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:inScheme p13_12: ;
-    skos:notation "FEMORE" ;
-    skos:prefLabel "Femore"@it ;
-    skos:topConceptOf p13_12: .
-
-p13_12:mandibola a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.12 «Parti scheletriche (PSI)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Mandibola/mascella"@it ;
-    skos:inScheme p13_12: ;
-    skos:notation "MANDIBOLA" ;
-    skos:prefLabel "Mandibola"@it ;
-    skos:topConceptOf p13_12: .
-
-p13_12:metapodio a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.12 «Parti scheletriche (PSI)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Metacarpo/Metatarso"@it ;
-    skos:inScheme p13_12: ;
-    skos:notation "METAPODIO" ;
-    skos:prefLabel "Metapodio"@it ;
-    skos:topConceptOf p13_12: .
-
-p13_12:omero a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.12 «Parti scheletriche (PSI)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:inScheme p13_12: ;
-    skos:notation "OMERO" ;
-    skos:prefLabel "Omero"@it ;
-    skos:topConceptOf p13_12: .
-
-p13_12:pelvi a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.12 «Parti scheletriche (PSI)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Bacino"@it ;
-    skos:inScheme p13_12: ;
-    skos:notation "PELVI" ;
-    skos:prefLabel "Pelvi"@it ;
-    skos:topConceptOf p13_12: .
+    skos:prefLabel "Ovis aries"@en .
 
 p13_12:psi1 a skos:Concept ;
     dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.12 «Parti scheletriche (PSI)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
     skos:inScheme p13_12: ;
     skos:notation "PSI1" ;
-    skos:prefLabel "Adult"@en ;
-    skos:topConceptOf p13_12: .
+    skos:prefLabel "Adult"@en .
 
 p13_12:psi2 a skos:Concept ;
     dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.12 «Parti scheletriche (PSI)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
     skos:inScheme p13_12: ;
     skos:notation "PSI2" ;
-    skos:prefLabel "Juvenile"@en ;
+    skos:prefLabel "Juvenile"@en .
+
+p13_2:mth1 a skos:Concept ;
+    dct:isReplacedBy p13_2:manuale ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.2 «Metodologia recupero», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:inScheme p13_2: ;
+    skos:notation "MTH1" ;
+    skos:prefLabel "Manual collection"@en .
+
+p13_2:mth2 a skos:Concept ;
+    dct:isReplacedBy p13_2:setaccio ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.2 «Metodologia recupero», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:inScheme p13_2: ;
+    skos:notation "MTH2" ;
+    skos:prefLabel "Sieving"@en .
+
+p13_3:acc1 a skos:Concept ;
+    dct:isReplacedBy p13_3:naturale ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.3 «Tipologia accumulo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:inScheme p13_3: ;
+    skos:notation "ACC1" ;
+    skos:prefLabel "Natural accumulation"@en .
+
+p13_3:acc2 a skos:Concept ;
+    dct:isReplacedBy p13_3:antropico ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.3 «Tipologia accumulo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:inScheme p13_3: ;
+    skos:notation "ACC2" ;
+    skos:prefLabel "Anthropic accumulation"@en .
+
+p13_4:dep1 a skos:Concept ;
+    dct:isReplacedBy p13_4:primaria ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.4 «Deposizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:inScheme p13_4: ;
+    skos:notation "DEP1" ;
+    skos:prefLabel "Primary deposition"@en .
+
+p13_4:dep2 a skos:Concept ;
+    dct:isReplacedBy p13_4:secondaria ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.4 «Deposizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:inScheme p13_4: ;
+    skos:notation "DEP2" ;
+    skos:prefLabel "Secondary deposition"@en .
+
+p13_5:frg1 a skos:Concept ;
+    dct:isReplacedBy p13_5:integro ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.5 «Stato frammentazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:inScheme p13_5: ;
+    skos:notation "FRG1" ;
+    skos:prefLabel "Complete"@en .
+
+p13_5:frg2 a skos:Concept ;
+    dct:isReplacedBy p13_5:frammentato ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.5 «Stato frammentazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:inScheme p13_5: ;
+    skos:notation "FRG2" ;
+    skos:prefLabel "Fragmented"@en .
+
+p13_6:con1 a skos:Concept ;
+    dct:isReplacedBy p13_6:buono ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.6 «Stato conservazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:inScheme p13_6: ;
+    skos:notation "CON1" ;
+    skos:prefLabel "Good"@en .
+
+p13_6:con2 a skos:Concept ;
+    dct:isReplacedBy p13_6:cattivo ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.6 «Stato conservazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:inScheme p13_6: ;
+    skos:notation "CON2" ;
+    skos:prefLabel "Poor"@en .
+
+p13_7:rel1 a skos:Concept ;
+    dct:isReplacedBy p13_7:alta ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.7 «Affidabilità stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:inScheme p13_7: ;
+    skos:notation "REL1" ;
+    skos:prefLabel "High reliability"@en .
+
+p13_7:rel2 a skos:Concept ;
+    dct:isReplacedBy p13_7:bassa ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.7 «Affidabilità stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:inScheme p13_7: ;
+    skos:notation "REL2" ;
+    skos:prefLabel "Low reliability"@en .
+
+p13_8:cmb1 a skos:Concept ;
+    dct:isReplacedBy p13_8:presenti ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.8 «Tracce combustione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:inScheme p13_8: ;
+    skos:notation "CMB1" ;
+    skos:prefLabel "Present"@en .
+
+p13_8:cmb2 a skos:Concept ;
+    dct:isReplacedBy p13_8:assenti ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.8 «Tracce combustione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:inScheme p13_8: ;
+    skos:notation "CMB2" ;
+    skos:prefLabel "Absent"@en .
+
+p13_9:tcm1 a skos:Concept ;
+    dct:isReplacedBy p13_9:carbonizzazione ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.9 «Tipo combustione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:inScheme p13_9: ;
+    skos:notation "TCM1" ;
+    skos:prefLabel "Carbonized"@en .
+
+p13_9:tcm2 a skos:Concept ;
+    dct:isReplacedBy p13_9:calcinazione ;
+    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.9 «Tipo combustione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:deprecated true ;
+    skos:inScheme p13_9: ;
+    skos:notation "TCM2" ;
+    skos:prefLabel "Calcined"@en .
+
+p13_1:domestico a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.1 «Contesto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "سياق سكني/منزلي"@ar,
+        "Context residencial/d'habitatge"@ca,
+        "Wohn-/Haushaltskontext"@de,
+        "Οικιστικό/οικιακό πλαίσιο"@el,
+        "Domestic/residential context"@en,
+        "Contexto residencial/habitacional"@es,
+        "Contexte résidentiel/d'habitat"@fr,
+        "Contesto residenziale/abitativo"@it,
+        "Kontekst mieszkalny/domowy"@pl,
+        "Contexto residencial/doméstico"@pt,
+        "Context rezidențial/domestic"@ro ;
+    skos:inScheme p13_1: ;
+    skos:notation "DOMESTICO" ;
+    skos:prefLabel "سياق منزلي"@ar,
+        "Context domèstic"@ca,
+        "Haushaltskontext"@de,
+        "Οικιακό πλαίσιο"@el,
+        "Domestic context"@en,
+        "Contexto doméstico"@es,
+        "Contexte domestique"@fr,
+        "Contesto domestico"@it,
+        "Kontekst domowy"@pl,
+        "Contexto doméstico"@pt,
+        "Context domestic"@ro ;
+    skos:topConceptOf p13_1: .
+
+p13_1:funerario a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.1 «Contesto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "سياق دفن/جنائزي"@ar,
+        "Context sepulcral/funerari"@ca,
+        "Bestattungs-/Grabkontext"@de,
+        "Ταφικό/νεκρικό πλαίσιο"@el,
+        "Burial/funerary context"@en,
+        "Contexto sepulcral/funerario"@es,
+        "Contexte sépulcral/funéraire"@fr,
+        "Contesto sepolcrale/funerario"@it,
+        "Kontekst sepulkralny/grobowy"@pl,
+        "Contexto sepulcral/funerário"@pt,
+        "Context sepulcral/funerar"@ro ;
+    skos:inScheme p13_1: ;
+    skos:notation "FUNERARIO" ;
+    skos:prefLabel "سياق جنائزي"@ar,
+        "Context funerari"@ca,
+        "Grabkontext"@de,
+        "Ταφικό πλαίσιο"@el,
+        "Funerary context"@en,
+        "Contexto funerario"@es,
+        "Contexte funéraire"@fr,
+        "Contesto funerario"@it,
+        "Kontekst grobowy"@pl,
+        "Contexto funerário"@pt,
+        "Context funerar"@ro ;
+    skos:topConceptOf p13_1: .
+
+p13_1:produttivo a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.1 «Contesto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "سياق صناعي/حرفي"@ar,
+        "Context artesanal/industrial"@ca,
+        "Industrieller/Werkstattkontext"@de,
+        "Βιοτεχνικό/εργαστηριακό πλαίσιο"@el,
+        "Industrial/workshop context"@en,
+        "Contexto artesanal/industrial"@es,
+        "Contexte artisanal/industriel"@fr,
+        "Contesto artigianale/industriale"@it,
+        "Kontekst rzemieślniczy/przemysłowy"@pl,
+        "Contexto artesanal/industrial"@pt,
+        "Context meșteșugăresc/industrial"@ro ;
+    skos:inScheme p13_1: ;
+    skos:notation "PRODUTTIVO" ;
+    skos:prefLabel "سياق إنتاجي"@ar,
+        "Context productiu"@ca,
+        "Werkstattkontext"@de,
+        "Παραγωγικό πλαίσιο"@el,
+        "Industrial context"@en,
+        "Contexto productivo"@es,
+        "Contexte de production"@fr,
+        "Contesto produttivo"@it,
+        "Kontekst produkcyjny"@pl,
+        "Contexto produtivo"@pt,
+        "Context productiv"@ro ;
+    skos:topConceptOf p13_1: .
+
+p13_1:rifiuti a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.1 «Contesto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "ترسب نفايات/مخلفات"@ar,
+        "Abocament/dipòsit de deixalles"@ca,
+        "Abfall-/Müllablagerung"@de,
+        "Απόθεση απορριμμάτων/λυμάτων"@el,
+        "Waste/refuse deposit"@en,
+        "Vertedero/depósito de desechos"@es,
+        "Dépotoir/dépôt de déchets"@fr,
+        "Scarico/deposito di rifiuti"@it,
+        "Wysypisko/depozyt odpadków"@pl,
+        "Depósito de detritos/lixo"@pt,
+        "Depunere de deșeuri/resturi"@ro ;
+    skos:inScheme p13_1: ;
+    skos:notation "RIFIUTI" ;
+    skos:prefLabel "ترسب نفايات"@ar,
+        "Dipòsit de deixalles"@ca,
+        "Abfallablagerung"@de,
+        "Απόθεση απορριμμάτων"@el,
+        "Refuse deposit"@en,
+        "Depósito de desechos"@es,
+        "Dépôt de déchets"@fr,
+        "Deposito rifiuti"@it,
+        "Depozyt odpadków"@pl,
+        "Depósito de lixo"@pt,
+        "Depozit de deșeuri"@ro ;
+    skos:topConceptOf p13_1: .
+
+p13_1:rituale a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.1 «Contesto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "سياق احتفالي/طقسي"@ar,
+        "Context cerimonial/ritual"@ca,
+        "Zeremonieller/ritueller Kontext"@de,
+        "Τελετουργικό/λατρευτικό πλαίσιο"@el,
+        "Ritual/ceremonial context"@en,
+        "Contexto ceremonial/ritual"@es,
+        "Contexte cérémoniel/rituel"@fr,
+        "Contesto cerimoniale/rituale"@it,
+        "Kontekst obrzędowy/rytualny"@pl,
+        "Contexto cerimonial/ritual"@pt,
+        "Context ceremonial/ritual"@ro ;
+    skos:inScheme p13_1: ;
+    skos:notation "RITUALE" ;
+    skos:prefLabel "سياق طقسي"@ar,
+        "Context ritual"@ca,
+        "Ritueller Kontext"@de,
+        "Τελετουργικό πλαίσιο"@el,
+        "Ritual context"@en,
+        "Contexto ritual"@es,
+        "Contexte rituel"@fr,
+        "Contesto rituale"@it,
+        "Kontekst rytualny"@pl,
+        "Contexto ritual"@pt,
+        "Context ritual"@ro ;
+    skos:topConceptOf p13_1: .
+
+p13_10:parziale a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.10 «Connessione anatomica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "اتصال تشريحي جزئي"@ar,
+        "Connexió anatòmica parcial"@ca,
+        "Teilweiser anatomischer Verband"@de,
+        "Μερική ανατομική σύνδεση"@el,
+        "Partial anatomical articulation"@en,
+        "Conexión anatómica parcial"@es,
+        "Connexion anatomique partielle"@fr,
+        "Connessione anatomica parziale"@it,
+        "Częściowy układ anatomiczny"@pl,
+        "Conexão anatómica parcial"@pt,
+        "Conexiune anatomică parțială"@ro ;
+    skos:inScheme p13_10: ;
+    skos:notation "PARZIALE" ;
+    skos:prefLabel "جزئي"@ar,
+        "Parcial"@ca,
+        "Teilweise"@de,
+        "Μερική σύνδεση"@el,
+        "Partial"@en,
+        "Parcial"@es,
+        "Partielle"@fr,
+        "Parziale"@it,
+        "Częściowo w układzie"@pl,
+        "Parcial"@pt,
+        "Parțială"@ro ;
+    skos:topConceptOf p13_10: .
+
+p13_11:canis-familiaris a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.11 «Specie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "كلب منزلي"@ar,
+        "Gos domèstic"@ca,
+        "Haushund"@de,
+        "Κατοικίδιος σκύλος"@el,
+        "Domestic dog"@en,
+        "Perro doméstico"@es,
+        "Chien domestique"@fr,
+        "Cane domestico"@it,
+        "Pies domowy"@pl,
+        "Cão doméstico"@pt,
+        "Câine domestic"@ro ;
+    skos:inScheme p13_11: ;
+    skos:notation "CANIS_FAMILIARIS" ;
+    skos:prefLabel "Canis familiaris"@ar,
+        "Canis familiaris"@ca,
+        "Canis familiaris"@de,
+        "Canis familiaris"@el,
+        "Canis familiaris"@en,
+        "Canis familiaris"@es,
+        "Canis familiaris"@fr,
+        "Canis familiaris"@it,
+        "Canis familiaris"@pl,
+        "Canis familiaris"@pt,
+        "Canis familiaris"@ro ;
+    skos:topConceptOf p13_11: .
+
+p13_11:capra-hircus a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.11 «Specie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "ماعز منزلي"@ar,
+        "Cabra domèstica"@ca,
+        "Hausziege"@de,
+        "Κατοικίδια αίγα"@el,
+        "Domestic goat"@en,
+        "Cabra doméstica"@es,
+        "Chèvre domestique"@fr,
+        "Capra domestica"@it,
+        "Koza domowa"@pl,
+        "Cabra doméstica"@pt,
+        "Capră domestică"@ro ;
+    skos:inScheme p13_11: ;
+    skos:notation "CAPRA_HIRCUS" ;
+    skos:prefLabel "Capra hircus"@ar,
+        "Capra hircus"@ca,
+        "Capra hircus"@de,
+        "Capra hircus"@el,
+        "Capra hircus"@en,
+        "Capra hircus"@es,
+        "Capra hircus"@fr,
+        "Capra hircus"@it,
+        "Capra hircus"@pl,
+        "Capra hircus"@pt,
+        "Capra hircus"@ro ;
+    skos:topConceptOf p13_11: .
+
+p13_11:cervus-elaphus a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.11 «Specie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "أيل"@ar,
+        "Cérvol"@ca,
+        "Rothirsch"@de,
+        "Ελάφι"@el,
+        "Red deer"@en,
+        "Ciervo"@es,
+        "Cerf élaphe"@fr,
+        "Cervo"@it,
+        "Jeleń szlachetny"@pl,
+        "Veado"@pt,
+        "Cerb"@ro ;
+    skos:inScheme p13_11: ;
+    skos:notation "CERVUS_ELAPHUS" ;
+    skos:prefLabel "Cervus elaphus"@ar,
+        "Cervus elaphus"@ca,
+        "Cervus elaphus"@de,
+        "Cervus elaphus"@el,
+        "Cervus elaphus"@en,
+        "Cervus elaphus"@es,
+        "Cervus elaphus"@fr,
+        "Cervus elaphus"@it,
+        "Cervus elaphus"@pl,
+        "Cervus elaphus"@pt,
+        "Cervus elaphus"@ro ;
+    skos:topConceptOf p13_11: .
+
+p13_11:equus-caballus a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.11 «Specie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "حصان"@ar,
+        "Cavall"@ca,
+        "Pferd"@de,
+        "Άλογο"@el,
+        "Horse"@en,
+        "Caballo"@es,
+        "Cheval"@fr,
+        "Cavallo"@it,
+        "Koń"@pl,
+        "Cavalo"@pt,
+        "Cal"@ro ;
+    skos:inScheme p13_11: ;
+    skos:notation "EQUUS_CABALLUS" ;
+    skos:prefLabel "Equus caballus"@ar,
+        "Equus caballus"@ca,
+        "Equus caballus"@de,
+        "Equus caballus"@el,
+        "Equus caballus"@en,
+        "Equus caballus"@es,
+        "Equus caballus"@fr,
+        "Equus caballus"@it,
+        "Equus caballus"@pl,
+        "Equus caballus"@pt,
+        "Equus caballus"@ro ;
+    skos:topConceptOf p13_11: .
+
+p13_11:indet a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.11 «Specie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "نوع غير محدد"@ar,
+        "Espècie indeterminada"@ca,
+        "Unbestimmte Art"@de,
+        "Απροσδιόριστο είδος"@el,
+        "Undetermined species"@en,
+        "Especie indeterminada"@es,
+        "Espèce indéterminée"@fr,
+        "Specie indeterminata"@it,
+        "Gatunek nieoznaczony"@pl,
+        "Espécie indeterminada"@pt,
+        "Specie nedeterminată"@ro ;
+    skos:inScheme p13_11: ;
+    skos:notation "INDET" ;
+    skos:prefLabel "غير محدد"@ar,
+        "Indeterminat"@ca,
+        "Unbestimmt"@de,
+        "Απροσδιόριστο"@el,
+        "Indeterminate"@en,
+        "Indeterminado"@es,
+        "Indéterminé"@fr,
+        "Indeterminato"@it,
+        "Nieoznaczony"@pl,
+        "Indeterminado"@pt,
+        "Nedeterminat"@ro ;
+    skos:topConceptOf p13_11: .
+
+p13_11:ovis-capra a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.11 «Specie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "أغنام/ماعز غير محددة"@ar,
+        "Ovicaprí indeterminat"@ca,
+        "Schaf/Ziege unbestimmt"@de,
+        "Αιγοπρόβατο απροσδιόριστο"@el,
+        "Sheep/Goat undetermined"@en,
+        "Ovicaprino indeterminado"@es,
+        "Capriné indéterminé"@fr,
+        "Ovicaprino indeterminato"@it,
+        "Owca/koza nieoznaczona"@pl,
+        "Ovelha/cabra indeterminada"@pt,
+        "Oaie/capră nedeterminată"@ro ;
+    skos:inScheme p13_11: ;
+    skos:notation "OVIS_CAPRA" ;
+    skos:prefLabel "Ovis/Capra"@ar,
+        "Ovis/Capra"@ca,
+        "Ovis/Capra"@de,
+        "Ovis/Capra"@el,
+        "Ovis/Capra"@en,
+        "Ovis/Capra"@es,
+        "Ovis/Capra"@fr,
+        "Ovis/Capra"@it,
+        "Ovis/Capra"@pl,
+        "Ovis/Capra"@pt,
+        "Ovis/Capra"@ro ;
+    skos:topConceptOf p13_11: .
+
+p13_11:sus-domesticus a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.11 «Specie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "خنزير منزلي"@ar,
+        "Porc domèstic"@ca,
+        "Hausschwein"@de,
+        "Κατοικίδιος χοίρος"@el,
+        "Domestic pig"@en,
+        "Cerdo doméstico"@es,
+        "Porc domestique"@fr,
+        "Maiale domestico"@it,
+        "Świnia domowa"@pl,
+        "Porco doméstico"@pt,
+        "Porc domestic"@ro ;
+    skos:inScheme p13_11: ;
+    skos:notation "SUS_DOMESTICUS" ;
+    skos:prefLabel "Sus domesticus"@ar,
+        "Sus domesticus"@ca,
+        "Sus domesticus"@de,
+        "Sus domesticus"@el,
+        "Sus domesticus"@en,
+        "Sus domesticus"@es,
+        "Sus domesticus"@fr,
+        "Sus domesticus"@it,
+        "Sus domesticus"@pl,
+        "Sus domesticus"@pt,
+        "Sus domesticus"@ro ;
+    skos:topConceptOf p13_11: .
+
+p13_12:coste a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.12 «Parti scheletriche (PSI)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "Costole"@it ;
+    skos:inScheme p13_12: ;
+    skos:notation "COSTE" ;
+    skos:prefLabel "أضلاع"@ar,
+        "Costelles"@ca,
+        "Rippen"@de,
+        "Πλευρές"@el,
+        "Ribs"@en,
+        "Costillas"@es,
+        "Côtes"@fr,
+        "Coste"@it,
+        "Żebra"@pl,
+        "Costelas"@pt,
+        "Coaste"@ro ;
+    skos:topConceptOf p13_12: .
+
+p13_12:cranio a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.12 «Parti scheletriche (PSI)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "جمجمة/عناصر قحفية"@ar,
+        "Crani/elements cranials"@ca,
+        "Schädel/kraniale Elemente"@de,
+        "Κρανίο/κρανιακά στοιχεία"@el,
+        "Skull/cranial elements"@en,
+        "Cráneo/elementos craneales"@es,
+        "Crâne/éléments crâniens"@fr,
+        "Cranio/elementi craniali"@it,
+        "Czaszka/elementy czaszki"@pl,
+        "Crânio/elementos cranianos"@pt,
+        "Craniu/elemente craniene"@ro ;
+    skos:inScheme p13_12: ;
+    skos:notation "CRANIO" ;
+    skos:prefLabel "جمجمة"@ar,
+        "Crani"@ca,
+        "Schädel"@de,
+        "Κρανίο"@el,
+        "Skull"@en,
+        "Cráneo"@es,
+        "Crâne"@fr,
+        "Cranio"@it,
+        "Czaszka"@pl,
+        "Crânio"@pt,
+        "Craniu"@ro ;
+    skos:topConceptOf p13_12: .
+
+p13_12:falangi a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.12 «Parti scheletriche (PSI)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p13_12: ;
+    skos:notation "FALANGI" ;
+    skos:prefLabel "سلاميات"@ar,
+        "Falanges"@ca,
+        "Phalangen"@de,
+        "Φάλαγγες"@el,
+        "Phalanges"@en,
+        "Falanges"@es,
+        "Phalanges"@fr,
+        "Falangi"@it,
+        "Paliczki"@pl,
+        "Falanges"@pt,
+        "Falange"@ro ;
+    skos:topConceptOf p13_12: .
+
+p13_12:femore a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.12 «Parti scheletriche (PSI)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p13_12: ;
+    skos:notation "FEMORE" ;
+    skos:prefLabel "عظم الفخذ"@ar,
+        "Fèmur"@ca,
+        "Femur"@de,
+        "Μηριαίο"@el,
+        "Femur"@en,
+        "Fémur"@es,
+        "Fémur"@fr,
+        "Femore"@it,
+        "Kość udowa"@pl,
+        "Fémur"@pt,
+        "Femur"@ro ;
+    skos:topConceptOf p13_12: .
+
+p13_12:mandibola a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.12 «Parti scheletriche (PSI)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "فك سفلي/فك علوي"@ar,
+        "Mandíbula/maxil·la"@ca,
+        "Unterkiefer/Oberkiefer"@de,
+        "Κάτω γνάθος/άνω γνάθος"@el,
+        "Mandible/maxilla"@en,
+        "Mandíbula/maxilar"@es,
+        "Mandibule/maxillaire"@fr,
+        "Mandibola/mascella"@it,
+        "Żuchwa/szczęka"@pl,
+        "Mandíbula/maxila"@pt,
+        "Mandibulă/maxilar"@ro ;
+    skos:inScheme p13_12: ;
+    skos:notation "MANDIBOLA" ;
+    skos:prefLabel "فك سفلي"@ar,
+        "Mandíbula"@ca,
+        "Unterkiefer"@de,
+        "Κάτω γνάθος"@el,
+        "Mandible"@en,
+        "Mandíbula"@es,
+        "Mandibule"@fr,
+        "Mandibola"@it,
+        "Żuchwa"@pl,
+        "Mandíbula"@pt,
+        "Mandibulă"@ro ;
+    skos:topConceptOf p13_12: .
+
+p13_12:metapodio a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.12 «Parti scheletriche (PSI)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "مشط اليد/مشط القدم"@ar,
+        "Metacarp/Metatars"@ca,
+        "Metacarpus/Metatarsus"@de,
+        "Μετακάρπιο/Μετατάρσιο"@el,
+        "Metacarpus/Metatarsus"@en,
+        "Metacarpo/metatarso"@es,
+        "Métacarpe/métatarse"@fr,
+        "Metacarpo/Metatarso"@it,
+        "Kość śródręcza/śródstopia"@pl,
+        "Metacarpo/Metatarso"@pt,
+        "Metacarp/Metatars"@ro ;
+    skos:inScheme p13_12: ;
+    skos:notation "METAPODIO" ;
+    skos:prefLabel "عظم مشطي"@ar,
+        "Metàpode"@ca,
+        "Metapodium"@de,
+        "Μεταπόδιο"@el,
+        "Metapodial"@en,
+        "Metápodo"@es,
+        "Métapode"@fr,
+        "Metapodio"@it,
+        "Kości śródręcza/śródstopia"@pl,
+        "Metápode"@pt,
+        "Metapod"@ro ;
+    skos:topConceptOf p13_12: .
+
+p13_12:omero a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.12 «Parti scheletriche (PSI)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:inScheme p13_12: ;
+    skos:notation "OMERO" ;
+    skos:prefLabel "عظم العضد"@ar,
+        "Húmer"@ca,
+        "Humerus"@de,
+        "Βραχιόνιο"@el,
+        "Humerus"@en,
+        "Húmero"@es,
+        "Humérus"@fr,
+        "Omero"@it,
+        "Kość ramienna"@pl,
+        "Úmero"@pt,
+        "Humerus"@ro ;
+    skos:topConceptOf p13_12: .
+
+p13_12:pelvi a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.12 «Parti scheletriche (PSI)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "عظم الحوض"@ar,
+        "Coxal"@ca,
+        "Becken"@de,
+        "Hip bone"@en,
+        "Bacino"@it,
+        "Bacia"@pt ;
+    skos:inScheme p13_12: ;
+    skos:notation "PELVI" ;
+    skos:prefLabel "حوض"@ar,
+        "Pelvis"@ca,
+        "Pelvis"@de,
+        "Λεκάνη"@el,
+        "Pelvis"@en,
+        "Pelvis"@es,
+        "Bassin"@fr,
+        "Pelvi"@it,
+        "Miednica"@pl,
+        "Pélvis"@pt,
+        "Bazin"@ro ;
     skos:topConceptOf p13_12: .
 
 p13_12:radio a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.12 «Parti scheletriche (PSI)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.12 «Parti scheletriche (PSI)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p13_12: ;
     skos:notation "RADIO" ;
-    skos:prefLabel "Radio"@it ;
+    skos:prefLabel "عظم الكعبرة"@ar,
+        "Radi"@ca,
+        "Radius"@de,
+        "Κερκίδα"@el,
+        "Radius"@en,
+        "Radio"@es,
+        "Radius"@fr,
+        "Radio"@it,
+        "Kość promieniowa"@pl,
+        "Rádio"@pt,
+        "Radius"@ro ;
     skos:topConceptOf p13_12: .
 
 p13_12:scapola a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.12 «Parti scheletriche (PSI)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.12 «Parti scheletriche (PSI)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p13_12: ;
     skos:notation "SCAPOLA" ;
-    skos:prefLabel "Scapola"@it ;
+    skos:prefLabel "لوح الكتف"@ar,
+        "Escàpula"@ca,
+        "Scapula"@de,
+        "Ωμοπλάτη"@el,
+        "Scapula"@en,
+        "Escápula"@es,
+        "Scapula"@fr,
+        "Scapola"@it,
+        "Łopatka"@pl,
+        "Escápula"@pt,
+        "Scapulă"@ro ;
     skos:topConceptOf p13_12: .
 
 p13_12:tibia a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.12 «Parti scheletriche (PSI)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.12 «Parti scheletriche (PSI)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p13_12: ;
     skos:notation "TIBIA" ;
-    skos:prefLabel "Tibia"@it ;
+    skos:prefLabel "عظم الظنبوب"@ar,
+        "Tíbia"@ca,
+        "Tibia"@de,
+        "Κνήμη"@el,
+        "Tibia"@en,
+        "Tibia"@es,
+        "Tibia"@fr,
+        "Tibia"@it,
+        "Piszczel"@pl,
+        "Tíbia"@pt,
+        "Tibie"@ro ;
     skos:topConceptOf p13_12: .
 
 p13_12:ulna a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.12 «Parti scheletriche (PSI)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.12 «Parti scheletriche (PSI)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p13_12: ;
     skos:notation "ULNA" ;
-    skos:prefLabel "Ulna"@it ;
+    skos:prefLabel "عظم الزند"@ar,
+        "Ulna"@ca,
+        "Ulna"@de,
+        "Ωλένη"@el,
+        "Ulna"@en,
+        "Ulna"@es,
+        "Ulna"@fr,
+        "Ulna"@it,
+        "Kość łokciowa"@pl,
+        "Ulna"@pt,
+        "Ulnă"@ro ;
     skos:topConceptOf p13_12: .
 
 p13_12:vertebre a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.12 «Parti scheletriche (PSI)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Elementi vertebrali"@it ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.12 «Parti scheletriche (PSI)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "عناصر فقرية"@ar,
+        "Elements vertebrals"@ca,
+        "Wirbelelemente"@de,
+        "Σπονδυλικά στοιχεία"@el,
+        "Vertebral elements"@en,
+        "Elementos vertebrales"@es,
+        "Éléments vertébraux"@fr,
+        "Elementi vertebrali"@it,
+        "Elementy kręgosłupa"@pl,
+        "Elementos vertebrais"@pt,
+        "Elemente vertebrale"@ro ;
     skos:inScheme p13_12: ;
     skos:notation "VERTEBRE" ;
-    skos:prefLabel "Vertebre"@it ;
+    skos:prefLabel "فقرات"@ar,
+        "Vèrtebres"@ca,
+        "Wirbel"@de,
+        "Σπόνδυλοι"@el,
+        "Vertebrae"@en,
+        "Vértebras"@es,
+        "Vertèbres"@fr,
+        "Vertebre"@it,
+        "Kręgi"@pl,
+        "Vértebras"@pt,
+        "Vertebre"@ro ;
     skos:topConceptOf p13_12: .
 
 p13_13:ast a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.13 «Elemento anatomico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Astragalo"@it ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.13 «Elemento anatomico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "عظم الكاحل"@ar,
+        "Astràgal"@ca,
+        "Sprungbein"@de,
+        "Αστράγαλος"@el,
+        "Ankle bone (talus)"@en,
+        "Astrágalo"@es,
+        "Astragale"@fr,
+        "Astragalo"@it,
+        "Kość skokowa"@pl,
+        "Astrágalo"@pt,
+        "Astragal"@ro ;
     skos:inScheme p13_13: ;
     skos:notation "AST" ;
-    skos:prefLabel "Astragalus"@it ;
+    skos:prefLabel "Astragalus"@ar,
+        "Astragalus"@ca,
+        "Astragalus"@de,
+        "Astragalus"@el,
+        "Astragalus"@en,
+        "Astragalus"@es,
+        "Astragalus"@fr,
+        "Astragalus"@it,
+        "Astragalus"@pl,
+        "Astragalus"@pt,
+        "Astragalus"@ro ;
     skos:topConceptOf p13_13: .
 
 p13_13:cal a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.13 «Elemento anatomico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Calcagno"@it ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.13 «Elemento anatomico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "عظم العقب"@ar,
+        "Calcani"@ca,
+        "Fersenbein"@de,
+        "Πτέρνα"@el,
+        "Heel bone"@en,
+        "Calcáneo"@es,
+        "Calcanéum"@fr,
+        "Calcagno"@it,
+        "Kość piętowa"@pl,
+        "Calcâneo"@pt,
+        "Calcaneu"@ro ;
     skos:inScheme p13_13: ;
     skos:notation "CAL" ;
-    skos:prefLabel "Calcaneus"@it ;
+    skos:prefLabel "Calcaneus"@ar,
+        "Calcaneus"@ca,
+        "Calcaneus"@de,
+        "Calcaneus"@el,
+        "Calcaneus"@en,
+        "Calcaneus"@es,
+        "Calcaneus"@fr,
+        "Calcaneus"@it,
+        "Calcaneus"@pl,
+        "Calcaneus"@pt,
+        "Calcaneus"@ro ;
     skos:topConceptOf p13_13: .
 
 p13_13:fem a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.13 «Elemento anatomico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Femore"@it ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.13 «Elemento anatomico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "عظم الفخذ"@ar,
+        "Fèmur"@ca,
+        "Oberschenkelknochen"@de,
+        "Μηριαίο"@el,
+        "Thigh bone"@en,
+        "Fémur"@es,
+        "Fémur"@fr,
+        "Femore"@it,
+        "Kość udowa"@pl,
+        "Fémur"@pt ;
     skos:inScheme p13_13: ;
     skos:notation "FEM" ;
-    skos:prefLabel "Femur"@en,
-        "Femur"@it ;
+    skos:prefLabel "Femur"@ar,
+        "Femur"@ca,
+        "Femur"@de,
+        "Femur"@el,
+        "Femur"@en,
+        "Femur"@es,
+        "Femur"@fr,
+        "Femur"@it,
+        "Femur"@pl,
+        "Femur"@pt,
+        "Femur"@ro ;
     skos:topConceptOf p13_13: .
 
 p13_13:hum a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.13 «Elemento anatomico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Omero"@it ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.13 «Elemento anatomico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "عظم العضد"@ar,
+        "Húmer"@ca,
+        "Oberarmknochen"@de,
+        "Βραχιόνιο"@el,
+        "Upper arm bone"@en,
+        "Húmero"@es,
+        "Humérus"@fr,
+        "Omero"@it,
+        "Kość ramienna"@pl,
+        "Úmero"@pt ;
     skos:inScheme p13_13: ;
     skos:notation "HUM" ;
-    skos:prefLabel "Humerus"@en,
-        "Humerus"@it ;
+    skos:prefLabel "Humerus"@ar,
+        "Humerus"@ca,
+        "Humerus"@de,
+        "Humerus"@el,
+        "Humerus"@en,
+        "Humerus"@es,
+        "Humerus"@fr,
+        "Humerus"@it,
+        "Humerus"@pl,
+        "Humerus"@pt,
+        "Humerus"@ro ;
     skos:topConceptOf p13_13: .
 
 p13_13:mtc a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.13 «Elemento anatomico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Metacarpo"@it ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.13 «Elemento anatomico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "مشط اليد"@ar,
+        "Metacarp"@ca,
+        "Mittelhandknochen"@de,
+        "Μετακάρπιο"@el,
+        "Metacarpal bone"@en,
+        "Metacarpo"@es,
+        "Métacarpe"@fr,
+        "Metacarpo"@it,
+        "Kość śródręcza"@pl,
+        "Metacarpo"@pt,
+        "Metacarp"@ro ;
     skos:inScheme p13_13: ;
     skos:notation "MTC" ;
-    skos:prefLabel "Metacarpus"@it ;
+    skos:prefLabel "Metacarpus"@ar,
+        "Metacarpus"@ca,
+        "Metacarpus"@de,
+        "Metacarpus"@el,
+        "Metacarpus"@en,
+        "Metacarpus"@es,
+        "Metacarpus"@fr,
+        "Metacarpus"@it,
+        "Metacarpus"@pl,
+        "Metacarpus"@pt,
+        "Metacarpus"@ro ;
     skos:topConceptOf p13_13: .
 
 p13_13:mtt a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.13 «Elemento anatomico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Metatarso"@it ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.13 «Elemento anatomico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "مشط القدم"@ar,
+        "Metatars"@ca,
+        "Mittelfußknochen"@de,
+        "Μετατάρσιο"@el,
+        "Metatarsal bone"@en,
+        "Metatarso"@es,
+        "Métatarse"@fr,
+        "Metatarso"@it,
+        "Kość śródstopia"@pl,
+        "Metatarso"@pt,
+        "Metatars"@ro ;
     skos:inScheme p13_13: ;
     skos:notation "MTT" ;
-    skos:prefLabel "Metatarsus"@it ;
+    skos:prefLabel "Metatarsus"@ar,
+        "Metatarsus"@ca,
+        "Metatarsus"@de,
+        "Metatarsus"@el,
+        "Metatarsus"@en,
+        "Metatarsus"@es,
+        "Metatarsus"@fr,
+        "Metatarsus"@it,
+        "Metatarsus"@pl,
+        "Metatarsus"@pt,
+        "Metatarsus"@ro ;
     skos:topConceptOf p13_13: .
 
 p13_13:phi a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.13 «Elemento anatomico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Prima falange"@it ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.13 «Elemento anatomico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "السلامية الأولى"@ar,
+        "Primera falange"@ca,
+        "Erste Phalanx"@de,
+        "Πρώτη φάλαγγα"@el,
+        "First phalanx"@en,
+        "Primera falange"@es,
+        "Première phalange"@fr,
+        "Prima falange"@it,
+        "Paliczek bliższy"@pl,
+        "Primeira falange"@pt,
+        "Prima falangă"@ro ;
     skos:inScheme p13_13: ;
     skos:notation "PHI" ;
-    skos:prefLabel "Phalanx I"@it ;
+    skos:prefLabel "Phalanx I"@ar,
+        "Phalanx I"@ca,
+        "Phalanx I"@de,
+        "Phalanx I"@el,
+        "Phalanx I"@en,
+        "Phalanx I"@es,
+        "Phalanx I"@fr,
+        "Phalanx I"@it,
+        "Phalanx I"@pl,
+        "Phalanx I"@pt,
+        "Phalanx I"@ro ;
     skos:topConceptOf p13_13: .
 
 p13_13:phii a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.13 «Elemento anatomico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Seconda falange"@it ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.13 «Elemento anatomico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "السلامية الثانية"@ar,
+        "Segona falange"@ca,
+        "Zweite Phalanx"@de,
+        "Δεύτερη φάλαγγα"@el,
+        "Second phalanx"@en,
+        "Segunda falange"@es,
+        "Deuxième phalange"@fr,
+        "Seconda falange"@it,
+        "Paliczek środkowy"@pl,
+        "Segunda falange"@pt,
+        "A doua falangă"@ro ;
     skos:inScheme p13_13: ;
     skos:notation "PHII" ;
-    skos:prefLabel "Phalanx II"@it ;
+    skos:prefLabel "Phalanx II"@ar,
+        "Phalanx II"@ca,
+        "Phalanx II"@de,
+        "Phalanx II"@el,
+        "Phalanx II"@en,
+        "Phalanx II"@es,
+        "Phalanx II"@fr,
+        "Phalanx II"@it,
+        "Phalanx II"@pl,
+        "Phalanx II"@pt,
+        "Phalanx II"@ro ;
     skos:topConceptOf p13_13: .
 
 p13_13:phiii a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.13 «Elemento anatomico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Terza falange"@it ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.13 «Elemento anatomico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "السلامية الثالثة"@ar,
+        "Tercera falange"@ca,
+        "Dritte Phalanx"@de,
+        "Τρίτη φάλαγγα"@el,
+        "Third phalanx"@en,
+        "Tercera falange"@es,
+        "Troisième phalange"@fr,
+        "Terza falange"@it,
+        "Paliczek dalszy"@pl,
+        "Terceira falange"@pt,
+        "A treia falangă"@ro ;
     skos:inScheme p13_13: ;
     skos:notation "PHIII" ;
-    skos:prefLabel "Phalanx III"@it ;
+    skos:prefLabel "Phalanx III"@ar,
+        "Phalanx III"@ca,
+        "Phalanx III"@de,
+        "Phalanx III"@el,
+        "Phalanx III"@en,
+        "Phalanx III"@es,
+        "Phalanx III"@fr,
+        "Phalanx III"@it,
+        "Phalanx III"@pl,
+        "Phalanx III"@pt,
+        "Phalanx III"@ro ;
     skos:topConceptOf p13_13: .
 
 p13_13:rad a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.13 «Elemento anatomico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Radio"@it ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.13 «Elemento anatomico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "عظم الكعبرة"@ar,
+        "Radi"@ca,
+        "Speiche"@de,
+        "Κερκίδα"@el,
+        "Forearm bone (radius)"@en,
+        "Radio"@es,
+        "Radio"@it,
+        "Kość promieniowa"@pl,
+        "Rádio"@pt ;
     skos:inScheme p13_13: ;
     skos:notation "RAD" ;
-    skos:prefLabel "Radius"@it ;
+    skos:prefLabel "Radius"@ar,
+        "Radius"@ca,
+        "Radius"@de,
+        "Radius"@el,
+        "Radius"@en,
+        "Radius"@es,
+        "Radius"@fr,
+        "Radius"@it,
+        "Radius"@pl,
+        "Radius"@pt,
+        "Radius"@ro ;
     skos:topConceptOf p13_13: .
 
 p13_13:tib a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.13 «Elemento anatomico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.13 «Elemento anatomico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
     skos:inScheme p13_13: ;
     skos:notation "TIB" ;
-    skos:prefLabel "Tibia"@it ;
+    skos:prefLabel "عظم الظنبوب"@ar,
+        "Tíbia"@ca,
+        "Tibia"@de,
+        "Tibia"@el,
+        "Tibia"@en,
+        "Tibia"@es,
+        "Tibia"@fr,
+        "Tibia"@it,
+        "Tibia"@pl,
+        "Tíbia"@pt,
+        "Tibie"@ro ;
     skos:topConceptOf p13_13: .
 
 p13_2:flottazione a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.2 «Metodologia recupero», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Recupero mediante flottazione"@it ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.2 «Metodologia recupero», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "استرجاع بواسطة التعويم"@ar,
+        "Recuperació mitjançant flotació"@ca,
+        "Bergung durch Flotation"@de,
+        "Περισυλλογή με επίπλευση"@el,
+        "Recovery by flotation"@en,
+        "Recuperación mediante flotación"@es,
+        "Récupération par flottation"@fr,
+        "Recupero mediante flottazione"@it,
+        "Pozyskanie przez flotację"@pl,
+        "Recolha por flutuação"@pt,
+        "Recuperare prin flotație"@ro ;
     skos:inScheme p13_2: ;
     skos:notation "FLOTTAZIONE" ;
-    skos:prefLabel "Flottazione"@it ;
+    skos:prefLabel "تعويم"@ar,
+        "Flotació"@ca,
+        "Flotation"@de,
+        "Επίπλευση"@el,
+        "Flotation"@en,
+        "Flotación"@es,
+        "Flottation"@fr,
+        "Flottazione"@it,
+        "Flotacja"@pl,
+        "Flutuação"@pt,
+        "Flotație"@ro ;
     skos:topConceptOf p13_2: .
+
+p13_3:misto a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.3 «Tipologia accumulo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "تراكم ذو أصل مختلط"@ar,
+        "Acumulació d'origen mixt"@ca,
+        "Akkumulation gemischten Ursprungs"@de,
+        "Συσσώρευση μικτής προέλευσης"@el,
+        "Accumulation of mixed origin"@en,
+        "Acumulación de origen mixto"@es,
+        "Accumulation d'origine mixte"@fr,
+        "Accumulo di origine mista"@it,
+        "Nagromadzenie o mieszanym pochodzeniu"@pl,
+        "Acumulação de origem mista"@pt,
+        "Acumulare de origine mixtă"@ro ;
+    skos:inScheme p13_3: ;
+    skos:notation "MISTO" ;
+    skos:prefLabel "تراكم مختلط"@ar,
+        "Acumulació mixta"@ca,
+        "Gemischte Akkumulation"@de,
+        "Μικτή συσσώρευση"@el,
+        "Mixed accumulation"@en,
+        "Acumulación mixta"@es,
+        "Accumulation mixte"@fr,
+        "Accumulo misto"@it,
+        "Nagromadzenie mieszane"@pl,
+        "Acumulação mista"@pt,
+        "Acumulare mixtă"@ro ;
+    skos:topConceptOf p13_3: .
+
+p13_4:rimaneggiata a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.4 «Deposizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "ترسيب مضطرب"@ar,
+        "Deposició alterada"@ca,
+        "Gestörte Ablagerung"@de,
+        "Disturbed deposition"@en,
+        "Deposición alterada"@es,
+        "Dépôt perturbé"@fr,
+        "Deposizione disturbata"@it,
+        "Depozycja zaburzona"@pl,
+        "Deposição perturbada"@pt,
+        "Depunere perturbată"@ro ;
+    skos:inScheme p13_4: ;
+    skos:notation "RIMANEGGIATA" ;
+    skos:prefLabel "ترسيب مقلّب"@ar,
+        "Deposició remenada"@ca,
+        "Umgelagerte Ablagerung"@de,
+        "Διαταραγμένη απόθεση"@el,
+        "Reworked deposition"@en,
+        "Deposición removida"@es,
+        "Dépôt remanié"@fr,
+        "Deposizione rimaneggiata"@it,
+        "Depozycja przemieszana"@pl,
+        "Deposição remexida"@pt,
+        "Depunere remaniată"@ro ;
+    skos:topConceptOf p13_4: .
+
+p13_5:parziale a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.5 «Stato frammentazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "عظم محفوظ جزئيا"@ar,
+        "Os parcialment conservat"@ca,
+        "Teilweise erhaltener Knochen"@de,
+        "Οστό μερικώς σωζόμενο"@el,
+        "Partially preserved bone"@en,
+        "Hueso parcialmente conservado"@es,
+        "Os partiellement conservé"@fr,
+        "Osso parzialmente conservato"@it,
+        "Kość częściowo zachowana"@pl,
+        "Osso parcialmente conservado"@pt,
+        "Os parțial conservat"@ro ;
+    skos:inScheme p13_5: ;
+    skos:notation "PARZIALE" ;
+    skos:prefLabel "جزئي"@ar,
+        "Parcial"@ca,
+        "Teilweise"@de,
+        "Μερικό"@el,
+        "Partial"@en,
+        "Parcial"@es,
+        "Partiel"@fr,
+        "Parziale"@it,
+        "Częściowa"@pl,
+        "Parcial"@pt,
+        "Parțial"@ro ;
+    skos:topConceptOf p13_5: .
+
+p13_6:mediocre a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.6 «Stato conservazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "حالة حفظ متوسطة"@ar,
+        "Estat de conservació mediocre"@ca,
+        "Mäßiger Erhaltungszustand"@de,
+        "Μέτρια κατάσταση διατήρησης"@el,
+        "Fair state of preservation"@en,
+        "Estado de conservación mediocre"@es,
+        "État de conservation médiocre"@fr,
+        "Stato di conservazione mediocre"@it,
+        "Mierny stan zachowania"@pl,
+        "Estado de conservação medíocre"@pt,
+        "Stare de conservare mediocră"@ro ;
+    skos:inScheme p13_6: ;
+    skos:notation "MEDIOCRE" ;
+    skos:prefLabel "متوسط الجودة"@ar,
+        "Mediocre"@ca,
+        "Mäßig"@de,
+        "Μέτρια"@el,
+        "Fair"@en,
+        "Mediocre"@es,
+        "Médiocre"@fr,
+        "Mediocre"@it,
+        "Mierny"@pl,
+        "Medíocre"@pt,
+        "Mediocru"@ro ;
+    skos:topConceptOf p13_6: .
+
+p13_7:media a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.7 «Affidabilità stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "موثوقية طبقية متوسطة"@ar,
+        "Fiabilitat estratigràfica mitjana"@ca,
+        "Mittlere stratigraphische Zuverlässigkeit"@de,
+        "Μέση στρωματογραφική αξιοπιστία"@el,
+        "Medium stratigraphic reliability"@en,
+        "Fiabilidad estratigráfica media"@es,
+        "Fiabilité stratigraphique moyenne"@fr,
+        "Media affidabilità stratigrafica"@it,
+        "Średnia wiarygodność stratygraficzna"@pl,
+        "Fiabilidade estratigráfica média"@pt,
+        "Fiabilitate stratigrafică medie"@ro ;
+    skos:inScheme p13_7: ;
+    skos:notation "MEDIA" ;
+    skos:prefLabel "موثوقية متوسطة"@ar,
+        "Fiabilitat mitjana"@ca,
+        "Mittlere Zuverlässigkeit"@de,
+        "Μέση αξιοπιστία"@el,
+        "Medium reliability"@en,
+        "Fiabilidad media"@es,
+        "Fiabilité moyenne"@fr,
+        "Media affidabilità"@it,
+        "Średnia wiarygodność"@pl,
+        "Fiabilidade média"@pt,
+        "Fiabilitate medie"@ro ;
+    skos:topConceptOf p13_7: .
+
+p13_8:diffuse a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.8 «Tracce combustione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "آثار احتراق منتشرة"@ar,
+        "Traces de combustió difuses"@ca,
+        "Ausgedehnte Brandspuren"@de,
+        "Διάχυτα ίχνη καύσης"@el,
+        "Widespread traces of burning"@en,
+        "Huellas de combustión difusas"@es,
+        "Traces de combustion diffuses"@fr,
+        "Tracce di combustione diffuse"@it,
+        "Rozległe ślady spalenia"@pl,
+        "Vestígios de combustão difusos"@pt,
+        "Urme de ardere difuze"@ro ;
+    skos:inScheme p13_8: ;
+    skos:notation "DIFFUSE" ;
+    skos:prefLabel "منتشرة"@ar,
+        "Difuses"@ca,
+        "Ausgedehnt"@de,
+        "Διάχυτα"@el,
+        "Widespread"@en,
+        "Difusas"@es,
+        "Diffuses"@fr,
+        "Diffuse"@it,
+        "Rozległe"@pl,
+        "Difusas"@pt,
+        "Difuze"@ro ;
+    skos:topConceptOf p13_8: .
+
+p13_9:parziale a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.9 «Tipo combustione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "احتراق جزئي"@ar,
+        "Combustió parcial"@ca,
+        "Teilweise Verbrennung"@de,
+        "Μερική καύση"@el,
+        "Partial burning"@en,
+        "Combustión parcial"@es,
+        "Combustion partielle"@fr,
+        "Combustione parziale"@it,
+        "Częściowe spalenie"@pl,
+        "Combustão parcial"@pt,
+        "Ardere parțială"@ro ;
+    skos:inScheme p13_9: ;
+    skos:notation "PARZIALE" ;
+    skos:prefLabel "جزئي"@ar,
+        "Parcial"@ca,
+        "Teilweise"@de,
+        "Μερική"@el,
+        "Partial"@en,
+        "Parcial"@es,
+        "Partielle"@fr,
+        "Parziale"@it,
+        "Częściowe"@pl,
+        "Parcial"@pt,
+        "Parțială"@ro ;
+    skos:topConceptOf p13_9: .
+
+p13_10:no a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.10 «Connessione anatomica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "عظام مفككة"@ar,
+        "Ossos desarticulats"@ca,
+        "Disartikulierte Knochen"@de,
+        "Αποαρθρωμένα οστά"@el,
+        "Disarticulated bones"@en,
+        "Huesos desarticulados"@es,
+        "Os désarticulés"@fr,
+        "Ossa disarticolate"@it,
+        "Kości rozczłonkowane"@pl,
+        "Ossos desarticulados"@pt,
+        "Oase dezarticulate"@ro ;
+    skos:inScheme p13_10: ;
+    skos:notation "NO" ;
+    skos:prefLabel "غير متصل تشريحيا"@ar,
+        "Sense connexió"@ca,
+        "Nicht im Verband"@de,
+        "Εκτός ανατομικής σύνδεσης"@el,
+        "Disarticulated"@en,
+        "Sin conexión"@es,
+        "Non en connexion"@fr,
+        "Non in connessione"@it,
+        "Poza układem anatomicznym"@pl,
+        "Sem conexão"@pt,
+        "Fără conexiune"@ro ;
+    skos:topConceptOf p13_10: .
+
+p13_10:si a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.10 «Connessione anatomica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "عظام في اتصال تشريحي"@ar,
+        "Ossos en connexió anatòmica"@ca,
+        "Knochen im anatomischen Verband"@de,
+        "Οστά σε ανατομική σύνδεση"@el,
+        "Bones in anatomical articulation"@en,
+        "Huesos en conexión anatómica"@es,
+        "Os en connexion anatomique"@fr,
+        "Ossa in connessione anatomica"@it,
+        "Kości w układzie anatomicznym"@pl,
+        "Ossos em conexão anatómica"@pt,
+        "Oase în conexiune anatomică"@ro ;
+    skos:inScheme p13_10: ;
+    skos:notation "SI" ;
+    skos:prefLabel "في وضع تشريحي متصل"@ar,
+        "En connexió"@ca,
+        "Im Verband"@de,
+        "Σε ανατομική σύνδεση"@el,
+        "Articulated"@en,
+        "En conexión"@es,
+        "En connexion"@fr,
+        "In connessione"@it,
+        "W układzie anatomicznym"@pl,
+        "Em conexão"@pt,
+        "În conexiune"@ro ;
+    skos:topConceptOf p13_10: .
+
+p13_11:bos-taurus a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.11 «Specie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "ماشية منزلية"@ar,
+        "Boví domèstic"@ca,
+        "Hausrind"@de,
+        "Κατοικίδιο βοοειδές"@el,
+        "Domestic cattle"@en,
+        "Bovino doméstico"@es,
+        "Bœuf domestique"@fr,
+        "Bovino domestico"@it,
+        "Bydło domowe"@pl,
+        "Bovino doméstico"@pt,
+        "Bovină domestică"@ro ;
+    skos:inScheme p13_11: ;
+    skos:notation "BOS_TAURUS" ;
+    skos:prefLabel "Bos taurus"@ar,
+        "Bos taurus"@ca,
+        "Bos taurus"@de,
+        "Bos taurus"@el,
+        "Bos taurus"@en,
+        "Bos taurus"@es,
+        "Bos taurus"@fr,
+        "Bos taurus"@it,
+        "Bos taurus"@pl,
+        "Bos taurus"@pt,
+        "Bos taurus"@ro ;
+    skos:topConceptOf p13_11: .
+
+p13_11:ovis-aries a skos:Concept ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.11 «Specie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "خروف منزلي"@ar,
+        "Ovella domèstica"@ca,
+        "Hausschaf"@de,
+        "Κατοικίδιο πρόβατο"@el,
+        "Domestic sheep"@en,
+        "Oveja doméstica"@es,
+        "Mouton domestique"@fr,
+        "Pecora domestica"@it,
+        "Owca domowa"@pl,
+        "Ovelha doméstica"@pt,
+        "Oaie domestică"@ro ;
+    skos:inScheme p13_11: ;
+    skos:notation "OVIS_ARIES" ;
+    skos:prefLabel "Ovis aries"@ar,
+        "Ovis aries"@ca,
+        "Ovis aries"@de,
+        "Ovis aries"@el,
+        "Ovis aries"@en,
+        "Ovis aries"@es,
+        "Ovis aries"@fr,
+        "Ovis aries"@it,
+        "Ovis aries"@pl,
+        "Ovis aries"@pt,
+        "Ovis aries"@ro ;
+    skos:topConceptOf p13_11: .
 
 p13_2:manuale a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.2 «Metodologia recupero», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Recupero manuale durante lo scavo"@it ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.2 «Metodologia recupero», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "استرجاع يدوي أثناء الحفر"@ar,
+        "Recuperació manual durant l'excavació"@ca,
+        "Manuelle Bergung während der Grabung"@de,
+        "Χειρωνακτική περισυλλογή κατά την ανασκαφή"@el,
+        "Manual recovery during excavation"@en,
+        "Recuperación manual durante la excavación"@es,
+        "Récupération manuelle pendant la fouille"@fr,
+        "Recupero manuale durante lo scavo"@it,
+        "Ręczne zbieranie podczas eksploracji"@pl,
+        "Recolha manual durante a escavação"@pt,
+        "Recuperare manuală în timpul săpăturii"@ro ;
     skos:inScheme p13_2: ;
     skos:notation "MANUALE" ;
-    skos:prefLabel "Raccolta manuale"@it ;
-    skos:topConceptOf p13_2: .
-
-p13_2:mth1 a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.2 «Metodologia recupero», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:inScheme p13_2: ;
-    skos:notation "MTH1" ;
-    skos:prefLabel "Manual collection"@en ;
-    skos:topConceptOf p13_2: .
-
-p13_2:mth2 a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.2 «Metodologia recupero», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:inScheme p13_2: ;
-    skos:notation "MTH2" ;
-    skos:prefLabel "Sieving"@en ;
+    skos:prefLabel "جمع يدوي"@ar,
+        "Recollida manual"@ca,
+        "Handaufsammlung"@de,
+        "Χειρωνακτική συλλογή"@el,
+        "Manual collection"@en,
+        "Recogida manual"@es,
+        "Collecte manuelle"@fr,
+        "Raccolta manuale"@it,
+        "Zbieranie ręczne"@pl,
+        "Recolha manual"@pt,
+        "Colectare manuală"@ro ;
     skos:topConceptOf p13_2: .
 
 p13_2:setaccio a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.2 «Metodologia recupero», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Recupero mediante setacciatura"@it ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.2 «Metodologia recupero», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "استرجاع بواسطة الغربلة"@ar,
+        "Recuperació mitjançant garbellat"@ca,
+        "Bergung durch Siebung"@de,
+        "Περισυλλογή με κοσκίνισμα"@el,
+        "Recovery by sieving"@en,
+        "Recuperación mediante cribado"@es,
+        "Récupération par tamisage"@fr,
+        "Recupero mediante setacciatura"@it,
+        "Pozyskanie przez przesiewanie"@pl,
+        "Recolha por crivagem"@pt,
+        "Recuperare prin cernere"@ro ;
     skos:inScheme p13_2: ;
     skos:notation "SETACCIO" ;
-    skos:prefLabel "Setacciatura"@it ;
+    skos:prefLabel "غربلة"@ar,
+        "Garbellat"@ca,
+        "Siebung"@de,
+        "Κοσκίνισμα"@el,
+        "Sieving"@en,
+        "Cribado"@es,
+        "Tamisage"@fr,
+        "Setacciatura"@it,
+        "Przesiewanie"@pl,
+        "Crivagem"@pt,
+        "Cernere"@ro ;
     skos:topConceptOf p13_2: .
 
-p13_3:acc1 a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.3 «Tipologia accumulo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:inScheme p13_3: ;
-    skos:notation "ACC1" ;
-    skos:prefLabel "Natural accumulation"@en ;
-    skos:topConceptOf p13_3: .
-
-p13_3:acc2 a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.3 «Tipologia accumulo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:inScheme p13_3: ;
-    skos:notation "ACC2" ;
-    skos:prefLabel "Anthropic accumulation"@en ;
-    skos:topConceptOf p13_3: .
-
 p13_3:antropico a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.3 «Tipologia accumulo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Accumulo per attività umana"@it ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.3 «Tipologia accumulo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "تراكم بفعل النشاط البشري"@ar,
+        "Acumulació per activitat humana"@ca,
+        "Akkumulation durch menschliche Aktivität"@de,
+        "Συσσώρευση από ανθρώπινη δραστηριότητα"@el,
+        "Accumulation due to human activity"@en,
+        "Acumulación por actividad humana"@es,
+        "Accumulation due à l'activité humaine"@fr,
+        "Accumulo per attività umana"@it,
+        "Nagromadzenie w wyniku działalności człowieka"@pl,
+        "Acumulação por atividade humana"@pt,
+        "Acumulare prin activitate umană"@ro ;
     skos:inScheme p13_3: ;
     skos:notation "ANTROPICO" ;
-    skos:prefLabel "Accumulo antropico"@it ;
-    skos:topConceptOf p13_3: .
-
-p13_3:misto a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.3 «Tipologia accumulo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Accumulo di origine mista"@it ;
-    skos:inScheme p13_3: ;
-    skos:notation "MISTO" ;
-    skos:prefLabel "Accumulo misto"@it ;
+    skos:prefLabel "تراكم بشري"@ar,
+        "Acumulació antròpica"@ca,
+        "Anthropogene Akkumulation"@de,
+        "Ανθρωπογενής συσσώρευση"@el,
+        "Anthropic accumulation"@en,
+        "Acumulación antrópica"@es,
+        "Accumulation anthropique"@fr,
+        "Accumulo antropico"@it,
+        "Nagromadzenie antropogeniczne"@pl,
+        "Acumulação antrópica"@pt,
+        "Acumulare antropică"@ro ;
     skos:topConceptOf p13_3: .
 
 p13_3:naturale a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.3 «Tipologia accumulo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Accumulo per cause naturali"@it ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.3 «Tipologia accumulo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "تراكم لأسباب طبيعية"@ar,
+        "Acumulació per causes naturals"@ca,
+        "Akkumulation durch natürliche Ursachen"@de,
+        "Συσσώρευση από φυσικά αίτια"@el,
+        "Accumulation due to natural causes"@en,
+        "Acumulación por causas naturales"@es,
+        "Accumulation d'origine naturelle"@fr,
+        "Accumulo per cause naturali"@it,
+        "Nagromadzenie z przyczyn naturalnych"@pl,
+        "Acumulação por causas naturais"@pt,
+        "Acumulare din cauze naturale"@ro ;
     skos:inScheme p13_3: ;
     skos:notation "NATURALE" ;
-    skos:prefLabel "Accumulo naturale"@it ;
+    skos:prefLabel "تراكم طبيعي"@ar,
+        "Acumulació natural"@ca,
+        "Natürliche Akkumulation"@de,
+        "Φυσική συσσώρευση"@el,
+        "Natural accumulation"@en,
+        "Acumulación natural"@es,
+        "Accumulation naturelle"@fr,
+        "Accumulo naturale"@it,
+        "Nagromadzenie naturalne"@pl,
+        "Acumulação natural"@pt,
+        "Acumulare naturală"@ro ;
     skos:topConceptOf p13_3: .
 
-p13_4:dep1 a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.4 «Deposizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:inScheme p13_4: ;
-    skos:notation "DEP1" ;
-    skos:prefLabel "Primary deposition"@en ;
-    skos:topConceptOf p13_4: .
-
-p13_4:dep2 a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.4 «Deposizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:inScheme p13_4: ;
-    skos:notation "DEP2" ;
-    skos:prefLabel "Secondary deposition"@en ;
-    skos:topConceptOf p13_4: .
-
 p13_4:primaria a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.4 «Deposizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Deposizione in situ"@it ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.4 «Deposizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "ترسيب في الموضع"@ar,
+        "Deposició in situ"@ca,
+        "Ablagerung in situ"@de,
+        "Απόθεση in situ"@el,
+        "In situ deposition"@en,
+        "Deposición in situ"@es,
+        "Dépôt in situ"@fr,
+        "Deposizione in situ"@it,
+        "Depozycja in situ"@pl,
+        "Deposição in situ"@pt,
+        "Depunere in situ"@ro ;
     skos:inScheme p13_4: ;
     skos:notation "PRIMARIA" ;
-    skos:prefLabel "Deposizione primaria"@it ;
-    skos:topConceptOf p13_4: .
-
-p13_4:rimaneggiata a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.4 «Deposizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Deposizione disturbata"@it ;
-    skos:inScheme p13_4: ;
-    skos:notation "RIMANEGGIATA" ;
-    skos:prefLabel "Deposizione rimaneggiata"@it ;
+    skos:prefLabel "ترسيب أولي"@ar,
+        "Deposició primària"@ca,
+        "Primäre Ablagerung"@de,
+        "Πρωτογενής απόθεση"@el,
+        "Primary deposition"@en,
+        "Deposición primaria"@es,
+        "Dépôt primaire"@fr,
+        "Deposizione primaria"@it,
+        "Depozycja pierwotna"@pl,
+        "Deposição primária"@pt,
+        "Depunere primară"@ro ;
     skos:topConceptOf p13_4: .
 
 p13_4:secondaria a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.4 «Deposizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Deposizione dopo spostamento"@it ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.4 «Deposizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "ترسيب بعد النقل"@ar,
+        "Deposició després de desplaçament"@ca,
+        "Ablagerung nach Verlagerung"@de,
+        "Απόθεση μετά από μετακίνηση"@el,
+        "Deposition after displacement"@en,
+        "Deposición tras desplazamiento"@es,
+        "Dépôt après déplacement"@fr,
+        "Deposizione dopo spostamento"@it,
+        "Depozycja po przemieszczeniu"@pl,
+        "Deposição após deslocação"@pt,
+        "Depunere după deplasare"@ro ;
     skos:inScheme p13_4: ;
     skos:notation "SECONDARIA" ;
-    skos:prefLabel "Deposizione secondaria"@it ;
+    skos:prefLabel "ترسيب ثانوي"@ar,
+        "Deposició secundària"@ca,
+        "Sekundäre Ablagerung"@de,
+        "Δευτερογενής απόθεση"@el,
+        "Secondary deposition"@en,
+        "Deposición secundaria"@es,
+        "Dépôt secondaire"@fr,
+        "Deposizione secondaria"@it,
+        "Depozycja wtórna"@pl,
+        "Deposição secundária"@pt,
+        "Depunere secundară"@ro ;
     skos:topConceptOf p13_4: .
 
 p13_5:frammentato a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.5 «Stato frammentazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Osso frammentato"@it ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.5 «Stato frammentazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "عظم مجزأ"@ar,
+        "Os fragmentat"@ca,
+        "Fragmentierter Knochen"@de,
+        "Θραυσματικό οστό"@el,
+        "Fragmented bone"@en,
+        "Hueso fragmentado"@es,
+        "Os fragmenté"@fr,
+        "Osso frammentato"@it,
+        "Kość pofragmentowana"@pl,
+        "Osso fragmentado"@pt,
+        "Os fragmentat"@ro ;
     skos:inScheme p13_5: ;
     skos:notation "FRAMMENTATO" ;
-    skos:prefLabel "Frammentato"@it ;
-    skos:topConceptOf p13_5: .
-
-p13_5:frg1 a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.5 «Stato frammentazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:inScheme p13_5: ;
-    skos:notation "FRG1" ;
-    skos:prefLabel "Complete"@en ;
-    skos:topConceptOf p13_5: .
-
-p13_5:frg2 a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.5 «Stato frammentazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:inScheme p13_5: ;
-    skos:notation "FRG2" ;
-    skos:prefLabel "Fragmented"@en ;
+    skos:prefLabel "مجزأ"@ar,
+        "Fragmentat"@ca,
+        "Fragmentiert"@de,
+        "Θραυσματικό"@el,
+        "Fragmented"@en,
+        "Fragmentado"@es,
+        "Fragmenté"@fr,
+        "Frammentato"@it,
+        "Fragmentaryczna"@pl,
+        "Fragmentado"@pt,
+        "Fragmentat"@ro ;
     skos:topConceptOf p13_5: .
 
 p13_5:integro a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.5 «Stato frammentazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Osso completo"@it ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.5 «Stato frammentazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "عظم كامل"@ar,
+        "Os complet"@ca,
+        "Vollständiger Knochen"@de,
+        "Ακέραιο οστό"@el,
+        "Complete bone"@en,
+        "Hueso completo"@es,
+        "Os complet"@fr,
+        "Osso completo"@it,
+        "Kość kompletna"@pl,
+        "Osso completo"@pt,
+        "Os complet"@ro ;
     skos:inScheme p13_5: ;
     skos:notation "INTEGRO" ;
-    skos:prefLabel "Integro"@it ;
-    skos:topConceptOf p13_5: .
-
-p13_5:parziale a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.5 «Stato frammentazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Osso parzialmente conservato"@it ;
-    skos:inScheme p13_5: ;
-    skos:notation "PARZIALE" ;
-    skos:prefLabel "Parziale"@it ;
+    skos:prefLabel "سليم"@ar,
+        "Íntegre"@ca,
+        "Vollständig"@de,
+        "Ακέραιο"@el,
+        "Complete"@en,
+        "Íntegro"@es,
+        "Entier"@fr,
+        "Integro"@it,
+        "Kompletna"@pl,
+        "Íntegro"@pt,
+        "Întreg"@ro ;
     skos:topConceptOf p13_5: .
 
 p13_6:buono a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.6 «Stato conservazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Buono stato di conservazione"@it ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.6 «Stato conservazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "حالة حفظ جيدة"@ar,
+        "Bon estat de conservació"@ca,
+        "Guter Erhaltungszustand"@de,
+        "Καλή κατάσταση διατήρησης"@el,
+        "Good state of preservation"@en,
+        "Buen estado de conservación"@es,
+        "Bon état de conservation"@fr,
+        "Buono stato di conservazione"@it,
+        "Dobry stan zachowania"@pl,
+        "Bom estado de conservação"@pt,
+        "Stare bună de conservare"@ro ;
     skos:inScheme p13_6: ;
     skos:notation "BUONO" ;
-    skos:prefLabel "Buono"@it ;
+    skos:prefLabel "جيد"@ar,
+        "Bo"@ca,
+        "Gut"@de,
+        "Καλή"@el,
+        "Good"@en,
+        "Bueno"@es,
+        "Bon"@fr,
+        "Buono"@it,
+        "Dobry"@pl,
+        "Bom"@pt,
+        "Bun"@ro ;
     skos:topConceptOf p13_6: .
 
 p13_6:cattivo a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.6 «Stato conservazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Cattivo stato di conservazione"@it ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.6 «Stato conservazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "حالة حفظ سيئة"@ar,
+        "Mal estat de conservació"@ca,
+        "Schlechter Erhaltungszustand"@de,
+        "Κακή κατάσταση διατήρησης"@el,
+        "Poor state of preservation"@en,
+        "Mal estado de conservación"@es,
+        "Mauvais état de conservation"@fr,
+        "Cattivo stato di conservazione"@it,
+        "Zły stan zachowania"@pl,
+        "Mau estado de conservação"@pt,
+        "Stare proastă de conservare"@ro ;
     skos:inScheme p13_6: ;
     skos:notation "CATTIVO" ;
-    skos:prefLabel "Cattivo"@it ;
-    skos:topConceptOf p13_6: .
-
-p13_6:con1 a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.6 «Stato conservazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:inScheme p13_6: ;
-    skos:notation "CON1" ;
-    skos:prefLabel "Good"@en ;
-    skos:topConceptOf p13_6: .
-
-p13_6:con2 a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.6 «Stato conservazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:inScheme p13_6: ;
-    skos:notation "CON2" ;
-    skos:prefLabel "Poor"@en ;
-    skos:topConceptOf p13_6: .
-
-p13_6:mediocre a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.6 «Stato conservazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Stato di conservazione mediocre"@it ;
-    skos:inScheme p13_6: ;
-    skos:notation "MEDIOCRE" ;
-    skos:prefLabel "Mediocre"@it ;
+    skos:prefLabel "سيئ"@ar,
+        "Dolent"@ca,
+        "Schlecht"@de,
+        "Κακή"@el,
+        "Poor"@en,
+        "Malo"@es,
+        "Mauvais"@fr,
+        "Cattivo"@it,
+        "Zły"@pl,
+        "Mau"@pt,
+        "Rău"@ro ;
     skos:topConceptOf p13_6: .
 
 p13_7:alta a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.7 «Affidabilità stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Alta affidabilità stratigrafica"@it ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.7 «Affidabilità stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "موثوقية طبقية عالية"@ar,
+        "Fiabilitat estratigràfica alta"@ca,
+        "Hohe stratigraphische Zuverlässigkeit"@de,
+        "Υψηλή στρωματογραφική αξιοπιστία"@el,
+        "High stratigraphic reliability"@en,
+        "Fiabilidad estratigráfica alta"@es,
+        "Fiabilité stratigraphique élevée"@fr,
+        "Alta affidabilità stratigrafica"@it,
+        "Wysoka wiarygodność stratygraficzna"@pl,
+        "Fiabilidade estratigráfica alta"@pt,
+        "Fiabilitate stratigrafică ridicată"@ro ;
     skos:inScheme p13_7: ;
     skos:notation "ALTA" ;
-    skos:prefLabel "Alta affidabilità"@it ;
+    skos:prefLabel "موثوقية عالية"@ar,
+        "Fiabilitat alta"@ca,
+        "Hohe Zuverlässigkeit"@de,
+        "Υψηλή αξιοπιστία"@el,
+        "High reliability"@en,
+        "Fiabilidad alta"@es,
+        "Fiabilité élevée"@fr,
+        "Alta affidabilità"@it,
+        "Wysoka wiarygodność"@pl,
+        "Fiabilidade alta"@pt,
+        "Fiabilitate ridicată"@ro ;
     skos:topConceptOf p13_7: .
 
 p13_7:bassa a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.7 «Affidabilità stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Bassa affidabilità stratigrafica"@it ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.7 «Affidabilità stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "موثوقية طبقية منخفضة"@ar,
+        "Fiabilitat estratigràfica baixa"@ca,
+        "Geringe stratigraphische Zuverlässigkeit"@de,
+        "Χαμηλή στρωματογραφική αξιοπιστία"@el,
+        "Low stratigraphic reliability"@en,
+        "Fiabilidad estratigráfica baja"@es,
+        "Fiabilité stratigraphique faible"@fr,
+        "Bassa affidabilità stratigrafica"@it,
+        "Niska wiarygodność stratygraficzna"@pl,
+        "Fiabilidade estratigráfica baixa"@pt,
+        "Fiabilitate stratigrafică scăzută"@ro ;
     skos:inScheme p13_7: ;
     skos:notation "BASSA" ;
-    skos:prefLabel "Bassa affidabilità"@it ;
-    skos:topConceptOf p13_7: .
-
-p13_7:media a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.7 «Affidabilità stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Media affidabilità stratigrafica"@it ;
-    skos:inScheme p13_7: ;
-    skos:notation "MEDIA" ;
-    skos:prefLabel "Media affidabilità"@it ;
-    skos:topConceptOf p13_7: .
-
-p13_7:rel1 a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.7 «Affidabilità stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:inScheme p13_7: ;
-    skos:notation "REL1" ;
-    skos:prefLabel "High reliability"@en ;
-    skos:topConceptOf p13_7: .
-
-p13_7:rel2 a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.7 «Affidabilità stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:inScheme p13_7: ;
-    skos:notation "REL2" ;
-    skos:prefLabel "Low reliability"@en ;
+    skos:prefLabel "موثوقية منخفضة"@ar,
+        "Fiabilitat baixa"@ca,
+        "Geringe Zuverlässigkeit"@de,
+        "Χαμηλή αξιοπιστία"@el,
+        "Low reliability"@en,
+        "Fiabilidad baja"@es,
+        "Fiabilité faible"@fr,
+        "Bassa affidabilità"@it,
+        "Niska wiarygodność"@pl,
+        "Fiabilidade baixa"@pt,
+        "Fiabilitate scăzută"@ro ;
     skos:topConceptOf p13_7: .
 
 p13_8:assenti a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.8 «Tracce combustione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Nessuna traccia di combustione"@it ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.8 «Tracce combustione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "لا توجد آثار احتراق"@ar,
+        "Cap traça de combustió"@ca,
+        "Keine Brandspuren"@de,
+        "Κανένα ίχνος καύσης"@el,
+        "No traces of burning"@en,
+        "Ninguna huella de combustión"@es,
+        "Aucune trace de combustion"@fr,
+        "Nessuna traccia di combustione"@it,
+        "Brak śladów spalenia"@pl,
+        "Nenhum vestígio de combustão"@pt,
+        "Nicio urmă de ardere"@ro ;
     skos:inScheme p13_8: ;
     skos:notation "ASSENTI" ;
-    skos:prefLabel "Assenti"@it ;
-    skos:topConceptOf p13_8: .
-
-p13_8:cmb1 a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.8 «Tracce combustione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:inScheme p13_8: ;
-    skos:notation "CMB1" ;
-    skos:prefLabel "Present"@en ;
-    skos:topConceptOf p13_8: .
-
-p13_8:cmb2 a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.8 «Tracce combustione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:inScheme p13_8: ;
-    skos:notation "CMB2" ;
-    skos:prefLabel "Absent"@en ;
-    skos:topConceptOf p13_8: .
-
-p13_8:diffuse a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.8 «Tracce combustione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Tracce di combustione diffuse"@it ;
-    skos:inScheme p13_8: ;
-    skos:notation "DIFFUSE" ;
-    skos:prefLabel "Diffuse"@it ;
+    skos:prefLabel "غائبة"@ar,
+        "Absents"@ca,
+        "Fehlend"@de,
+        "Απόντα"@el,
+        "Absent"@en,
+        "Ausentes"@es,
+        "Absentes"@fr,
+        "Assenti"@it,
+        "Brak"@pl,
+        "Ausentes"@pt,
+        "Absente"@ro ;
     skos:topConceptOf p13_8: .
 
 p13_8:presenti a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.8 «Tracce combustione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Tracce di combustione presenti"@it ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.8 «Tracce combustione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "آثار احتراق موجودة"@ar,
+        "Traces de combustió presents"@ca,
+        "Brandspuren vorhanden"@de,
+        "Υπάρχουν ίχνη καύσης"@el,
+        "Traces of burning present"@en,
+        "Huellas de combustión presentes"@es,
+        "Traces de combustion présentes"@fr,
+        "Tracce di combustione presenti"@it,
+        "Obecne ślady spalenia"@pl,
+        "Vestígios de combustão presentes"@pt,
+        "Urme de ardere prezente"@ro ;
     skos:inScheme p13_8: ;
     skos:notation "PRESENTI" ;
-    skos:prefLabel "Presenti"@it ;
+    skos:prefLabel "موجودة"@ar,
+        "Presents"@ca,
+        "Vorhanden"@de,
+        "Παρόντα"@el,
+        "Present"@en,
+        "Presentes"@es,
+        "Présentes"@fr,
+        "Presenti"@it,
+        "Obecne"@pl,
+        "Presentes"@pt,
+        "Prezente"@ro ;
     skos:topConceptOf p13_8: .
 
 p13_9:calcinazione a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.9 «Tipo combustione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Combustione con calcinazione"@it ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.9 «Tipo combustione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "احتراق مع تكلس"@ar,
+        "Combustió amb calcinació"@ca,
+        "Verbrennung mit Kalzinierung"@de,
+        "Καύση με ασβεστοποίηση"@el,
+        "Burning with calcination"@en,
+        "Combustión con calcinación"@es,
+        "Combustion avec calcination"@fr,
+        "Combustione con calcinazione"@it,
+        "Spalenie z kalcynacją"@pl,
+        "Combustão com calcinação"@pt,
+        "Ardere cu calcinare"@ro ;
     skos:inScheme p13_9: ;
     skos:notation "CALCINAZIONE" ;
-    skos:prefLabel "Calcinazione"@it ;
+    skos:prefLabel "تكلس"@ar,
+        "Calcinació"@ca,
+        "Kalzinierung"@de,
+        "Ασβεστοποίηση"@el,
+        "Calcination"@en,
+        "Calcinación"@es,
+        "Calcination"@fr,
+        "Calcinazione"@it,
+        "Kalcynacja"@pl,
+        "Calcinação"@pt,
+        "Calcinare"@ro ;
     skos:topConceptOf p13_9: .
 
 p13_9:carbonizzazione a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.9 «Tipo combustione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Combustione con carbonizzazione"@it ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.9 «Tipo combustione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    skos:definition "احتراق مع تفحم"@ar,
+        "Combustió amb carbonització"@ca,
+        "Verbrennung mit Verkohlung"@de,
+        "Καύση με απανθράκωση"@el,
+        "Burning with carbonization"@en,
+        "Combustión con carbonización"@es,
+        "Combustion avec carbonisation"@fr,
+        "Combustione con carbonizzazione"@it,
+        "Spalenie ze zwęgleniem"@pl,
+        "Combustão com carbonização"@pt,
+        "Ardere cu carbonizare"@ro ;
     skos:inScheme p13_9: ;
     skos:notation "CARBONIZZAZIONE" ;
-    skos:prefLabel "Carbonizzazione"@it ;
-    skos:topConceptOf p13_9: .
-
-p13_9:parziale a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.9 «Tipo combustione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:definition "Combustione parziale"@it ;
-    skos:inScheme p13_9: ;
-    skos:notation "PARZIALE" ;
-    skos:prefLabel "Parziale"@it ;
-    skos:topConceptOf p13_9: .
-
-p13_9:tcm1 a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.9 «Tipo combustione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:inScheme p13_9: ;
-    skos:notation "TCM1" ;
-    skos:prefLabel "Carbonized"@en ;
-    skos:topConceptOf p13_9: .
-
-p13_9:tcm2 a skos:Concept ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.9 «Tipo combustione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    skos:inScheme p13_9: ;
-    skos:notation "TCM2" ;
-    skos:prefLabel "Calcined"@en ;
+    skos:prefLabel "تفحم"@ar,
+        "Carbonització"@ca,
+        "Verkohlung"@de,
+        "Απανθράκωση"@el,
+        "Carbonization"@en,
+        "Carbonización"@es,
+        "Carbonisation"@fr,
+        "Carbonizzazione"@it,
+        "Zwęglenie"@pl,
+        "Carbonização"@pt,
+        "Carbonizare"@ro ;
     skos:topConceptOf p13_9: .
 
 p13_10: a skos:ConceptScheme ;
     dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
     dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.10 «Connessione anatomica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.21.0-alpha" ;
-    skos:hasTopConcept p13_10:anc1,
-        p13_10:anc2,
-        p13_10:no,
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.10 «Connessione anatomica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
+    skos:hasTopConcept p13_10:no,
         p13_10:parziale,
         p13_10:si ;
     skos:prefLabel "pyArchInit — Scheda Fauna, 13.10 Connessione anatomica"@it .
@@ -718,23 +1935,19 @@ p13_10: a skos:ConceptScheme ;
 p13_2: a skos:ConceptScheme ;
     dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
     dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.2 «Metodologia recupero», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.21.0-alpha" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.2 «Metodologia recupero», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
     skos:hasTopConcept p13_2:flottazione,
         p13_2:manuale,
-        p13_2:mth1,
-        p13_2:mth2,
         p13_2:setaccio ;
     skos:prefLabel "pyArchInit — Scheda Fauna, 13.2 Metodologia recupero"@it .
 
 p13_3: a skos:ConceptScheme ;
     dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
     dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.3 «Tipologia accumulo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.21.0-alpha" ;
-    skos:hasTopConcept p13_3:acc1,
-        p13_3:acc2,
-        p13_3:antropico,
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.3 «Tipologia accumulo», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
+    skos:hasTopConcept p13_3:antropico,
         p13_3:misto,
         p13_3:naturale ;
     skos:prefLabel "pyArchInit — Scheda Fauna, 13.3 Tipologia accumulo"@it .
@@ -742,11 +1955,9 @@ p13_3: a skos:ConceptScheme ;
 p13_4: a skos:ConceptScheme ;
     dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
     dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.4 «Deposizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.21.0-alpha" ;
-    skos:hasTopConcept p13_4:dep1,
-        p13_4:dep2,
-        p13_4:primaria,
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.4 «Deposizione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
+    skos:hasTopConcept p13_4:primaria,
         p13_4:rimaneggiata,
         p13_4:secondaria ;
     skos:prefLabel "pyArchInit — Scheda Fauna, 13.4 Deposizione"@it .
@@ -754,11 +1965,9 @@ p13_4: a skos:ConceptScheme ;
 p13_5: a skos:ConceptScheme ;
     dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
     dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.5 «Stato frammentazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.21.0-alpha" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.5 «Stato frammentazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
     skos:hasTopConcept p13_5:frammentato,
-        p13_5:frg1,
-        p13_5:frg2,
         p13_5:integro,
         p13_5:parziale ;
     skos:prefLabel "pyArchInit — Scheda Fauna, 13.5 Stato frammentazione"@it .
@@ -766,35 +1975,29 @@ p13_5: a skos:ConceptScheme ;
 p13_6: a skos:ConceptScheme ;
     dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
     dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.6 «Stato conservazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.21.0-alpha" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.6 «Stato conservazione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
     skos:hasTopConcept p13_6:buono,
         p13_6:cattivo,
-        p13_6:con1,
-        p13_6:con2,
         p13_6:mediocre ;
     skos:prefLabel "pyArchInit — Scheda Fauna, 13.6 Stato conservazione"@it .
 
 p13_7: a skos:ConceptScheme ;
     dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
     dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.7 «Affidabilità stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.21.0-alpha" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.7 «Affidabilità stratigrafica», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
     skos:hasTopConcept p13_7:alta,
         p13_7:bassa,
-        p13_7:media,
-        p13_7:rel1,
-        p13_7:rel2 ;
+        p13_7:media ;
     skos:prefLabel "pyArchInit — Scheda Fauna, 13.7 Affidabilità stratigrafica"@it .
 
 p13_8: a skos:ConceptScheme ;
     dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
     dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.8 «Tracce combustione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.21.0-alpha" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.8 «Tracce combustione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
     skos:hasTopConcept p13_8:assenti,
-        p13_8:cmb1,
-        p13_8:cmb2,
         p13_8:diffuse,
         p13_8:presenti ;
     skos:prefLabel "pyArchInit — Scheda Fauna, 13.8 Tracce combustione"@it .
@@ -802,23 +2005,19 @@ p13_8: a skos:ConceptScheme ;
 p13_9: a skos:ConceptScheme ;
     dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
     dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.9 «Tipo combustione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.21.0-alpha" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.9 «Tipo combustione», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
     skos:hasTopConcept p13_9:calcinazione,
         p13_9:carbonizzazione,
-        p13_9:parziale,
-        p13_9:tcm1,
-        p13_9:tcm2 ;
+        p13_9:parziale ;
     skos:prefLabel "pyArchInit — Scheda Fauna, 13.9 Tipo combustione"@it .
 
 p13_1: a skos:ConceptScheme ;
     dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
     dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.1 «Contesto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.21.0-alpha" ;
-    skos:hasTopConcept p13_1:ctx1,
-        p13_1:ctx2,
-        p13_1:domestico,
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.1 «Contesto», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
+    skos:hasTopConcept p13_1:domestico,
         p13_1:funerario,
         p13_1:produttivo,
         p13_1:rifiuti,
@@ -828,16 +2027,14 @@ p13_1: a skos:ConceptScheme ;
 p13_11: a skos:ConceptScheme ;
     dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
     dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.11 «Specie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.21.0-alpha" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.11 «Specie», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
     skos:hasTopConcept p13_11:bos-taurus,
-        p13_11:bt,
         p13_11:canis-familiaris,
         p13_11:capra-hircus,
         p13_11:cervus-elaphus,
         p13_11:equus-caballus,
         p13_11:indet,
-        p13_11:oa,
         p13_11:ovis-aries,
         p13_11:ovis-capra,
         p13_11:sus-domesticus ;
@@ -846,8 +2043,8 @@ p13_11: a skos:ConceptScheme ;
 p13_13: a skos:ConceptScheme ;
     dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
     dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.13 «Elemento anatomico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.21.0-alpha" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.13 «Elemento anatomico», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
     skos:hasTopConcept p13_13:ast,
         p13_13:cal,
         p13_13:fem,
@@ -864,8 +2061,8 @@ p13_13: a skos:ConceptScheme ;
 p13_12: a skos:ConceptScheme ;
     dct:creator "Enzo Cocca e i contributori di pyArchInit" ;
     dct:license <https://spdx.org/licenses/GPL-2.0-or-later.html> ;
-    dct:source "pyArchInit 5.21.0-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.12 «Parti scheletriche (PSI)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
-    owl:versionInfo "5.21.0-alpha" ;
+    dct:source "pyArchInit 5.33.5-alpha, thesaurus (pyarchinit_thesaurus_sigle), fauna_table 13.12 «Parti scheletriche (PSI)», database d'esempio resources/dbfiles/pyarchinit_db.sqlite" ;
+    owl:versionInfo "5.33.5-alpha" ;
     skos:hasTopConcept p13_12:coste,
         p13_12:cranio,
         p13_12:falangi,
@@ -874,8 +2071,6 @@ p13_12: a skos:ConceptScheme ;
         p13_12:metapodio,
         p13_12:omero,
         p13_12:pelvi,
-        p13_12:psi1,
-        p13_12:psi2,
         p13_12:radio,
         p13_12:scapola,
         p13_12:tibia,
