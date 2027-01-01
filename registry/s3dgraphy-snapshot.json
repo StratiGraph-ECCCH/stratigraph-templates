@@ -1,17 +1,17 @@
 {
   "snapshot_format": 6,
-  "source": "s3dgraphy working tree at ../s3Dgraphy/src/s3dgraphy/JSON_config",
+  "source": "s3dgraphy 1.6.0.dev255 as published on PyPI (wheel s3dgraphy-1.6.0.dev255-py3-none-any.whl), JSON_config of the package",
   "taken_from": {
-    "config_dir": "../s3Dgraphy/src/s3dgraphy/JSON_config",
-    "git_commit": "95fe6341f0dd236638b8dc30c8ddcc8b175d5d79",
+    "config_dir": "s3dgraphy-1.6.0.dev255-py3-none-any.whl:s3dgraphy/JSON_config",
+    "git_commit": "290b6a27111027132290260ddefbfd5979b80772",
     "git_dirty": false
   },
-  "taken_on": "2026-12-29",
-  "node_datamodel_version": "1.6.110",
-  "connections_version": "1.6.96",
+  "taken_on": "2027-01-01",
+  "node_datamodel_version": "1.6.111",
+  "connections_version": "1.6.99",
   "qualia_version": "1.6.42",
   "em_ttl_version": "1.6.63",
-  "s3dgraphy_version": "1.6.0.dev253",
+  "s3dgraphy_version": "1.6.0.dev255",
   "operations": [
     "add_node",
     "update_field",
@@ -2692,6 +2692,36 @@
         "ResourceNode"
       ]
     },
+    "record_status": {
+      "declared_on": "StratigraphicNode",
+      "applies_to": [
+        "ContinuityNode",
+        "DocumentaryStratigraphicUnit",
+        "NegativeStratigraphicUnit",
+        "NeutralStratigraphicUnit",
+        "NonStructuralVirtualStratigraphicUnit",
+        "ReusedSpecialFind",
+        "SeriesOfDocumentaryStratigraphicUnit",
+        "SeriesOfNonStructuralVirtualStratigraphicUnit",
+        "SeriesOfStratigraphicUnit",
+        "SeriesOfStructuralVirtualStratigraphicUnit",
+        "SeriesOfVirtualSpecialFindUnit",
+        "SpecialFindUnit",
+        "StratigraphicEventNode",
+        "StratigraphicNode",
+        "StratigraphicUnit",
+        "StructuralVirtualStratigraphicUnit",
+        "TransformationStratigraphicUnit",
+        "UnknownNode",
+        "VirtualSpecialFindUnit",
+        "VirtualStratigraphicUnit",
+        "WorkingUnit"
+      ],
+      "kind": "node_element",
+      "em_json": "data.record_status",
+      "value": "key",
+      "rdf": null
+    },
     "refers_to": {
       "declared_on": "ExtractorNode",
       "applies_to": [
@@ -2988,19 +3018,19 @@
     }
   },
   "datamodel": {
-    "digest": "sha256:7aa7f28f47f547a02a5acdd926b623dd78964de6695ef47a35f8ed58c0e1a009",
+    "digest": "sha256:9c43542160bfdd030e176beb7d56216c25033be2b8cc2092ea04160740d5cf81",
     "versions": {
-      "nodes": "1.6.110",
-      "node_registry": "1.6.110",
-      "connections": "1.6.96",
+      "nodes": "1.6.111",
+      "node_registry": "1.6.111",
+      "connections": "1.6.99",
       "visual_rules": "1.6.79",
       "qualia": "1.6.42",
       "translations": "1.54"
     },
     "digests": {
-      "nodes": "sha256:1703e01a69edc47eefff29b5cd9fbc56a7070314528357f9644749b97f3df10e",
-      "node_registry": "sha256:19665312981a3b8f499a916848d7239231916aeef866d8848cff8630a2825002",
-      "connections": "sha256:4a4300342d0a1ffb0bd3886dc92bf92b4f94359e74bb77fbfab3e58209c6543b",
+      "nodes": "sha256:6d75c9704f59e9922ae4ccb13e759bac6e46ecbbe7626c5fa70b6ecae1eda91e",
+      "node_registry": "sha256:5a8f26b743a5bb16b4a1aca0d99b1fddae566dc96ef3d33ff51a34dbd82a5825",
+      "connections": "sha256:f9d7e0493ac7aa633e6bfa47f84d9dcf68dbcfcd0ad95f0eda460374178fcd6b",
       "visual_rules": "sha256:4b115233e91096f8c53aea350e8a64ac31cdf9c11992bf122216e4c1deed63ea",
       "qualia": "sha256:483afb3b9e89fae5fbd89183479768ce12f45f001bd8d3699c0630f300058a27",
       "translations": "sha256:cc22880e3de2b4f347411d15c580d199b37d6f185c1c1cb63851255106f75cf0"
@@ -3008,18 +3038,18 @@
     "files": {
       "nodes": {
         "file": "s3Dgraphy_node_datamodel.json",
-        "digest": "sha256:1703e01a69edc47eefff29b5cd9fbc56a7070314528357f9644749b97f3df10e",
-        "version": "1.6.110"
+        "digest": "sha256:6d75c9704f59e9922ae4ccb13e759bac6e46ecbbe7626c5fa70b6ecae1eda91e",
+        "version": "1.6.111"
       },
       "node_registry": {
         "file": "node_registry.generated.json",
-        "digest": "sha256:19665312981a3b8f499a916848d7239231916aeef866d8848cff8630a2825002",
-        "version": "1.6.110"
+        "digest": "sha256:5a8f26b743a5bb16b4a1aca0d99b1fddae566dc96ef3d33ff51a34dbd82a5825",
+        "version": "1.6.111"
       },
       "connections": {
         "file": "s3Dgraphy_connections_datamodel.json",
-        "digest": "sha256:4a4300342d0a1ffb0bd3886dc92bf92b4f94359e74bb77fbfab3e58209c6543b",
-        "version": "1.6.96"
+        "digest": "sha256:f9d7e0493ac7aa633e6bfa47f84d9dcf68dbcfcd0ad95f0eda460374178fcd6b",
+        "version": "1.6.99"
       },
       "visual_rules": {
         "file": "em_visual_rules.json",
