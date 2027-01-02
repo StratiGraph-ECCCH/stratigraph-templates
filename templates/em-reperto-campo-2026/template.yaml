@@ -36,7 +36,12 @@ template:
   # 1.6.0.dev253 (nodi 1.6.110, connessioni 1.6.96, qualia 1.6.42), che
   # registra come qualia proprietà che la 1.1.0 scriveva come non registrate;
   # caselle e valori di un record 1.1.0 restano gli stessi.
-  version: "1.1.1"
+  # 1.1.2 (2027-01-02) = PATCH: ricompilata sul datamodel di s3Dgraphy
+  # 1.6.0.dev259 (nodi 1.6.120, connessioni 1.6.105, qualia 1.6.43), che
+  # dichiara le classi SpecialFindUnit, VirtualSpecialFindUnit e
+  # SeriesOfVirtualSpecialFindUnit: il campo «unita» accetta anche queste come
+  # nodo di partenza; caselle e valori di un record 1.1.1 restano gli stessi.
+  version: "1.1.2"
   standard:
     authority: "Extended Matrix"
     code: "RA-CAMPO"

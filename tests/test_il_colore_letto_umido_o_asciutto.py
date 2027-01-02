@@ -32,7 +32,7 @@ def _colore(t):
 
 def test_COLORE_is_a_list_of_readings_with_their_condition(iccd):
     f = _colore(iccd)
-    assert iccd.version in ("5.0.0", "6.0.0", "6.0.1", "6.0.2")  # 6.0.0 (CAMPIONATURE), 6.0.1 (em-place-level 0.2.0) and 6.0.2 (dev253 qualia) keep it
+    assert iccd.version in ("5.0.0", "6.0.0", "6.0.1", "6.0.2", "6.0.3")  # 6.0.0 (CAMPIONATURE), 6.0.1 (em-place-level 0.2.0) and 6.0.2 (dev253 qualia) keep it
     assert f.type == "term_list" and f.repeatable
     assert f.graph.verdict == "vocabulary" and f.graph.qualia == "color"
     # one quale, the condition its row element

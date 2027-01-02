@@ -3,7 +3,7 @@
   "format_version": "1",
   "header": {
     "id": "iccd-us-2021",
-    "version": "6.0.2",
+    "version": "6.0.3",
     "standard": {
       "authority": "ICCD",
       "code": "US",
@@ -196,7 +196,7 @@
         "license": "CC BY 4.0"
       }
     ],
-    "digest": "sha256:4c421d9b649f46aa1699e12c2777ccda17a4bb224d4ad655df441485b29b06a3"
+    "digest": "sha256:8d13cf041f734bef913538420a4f09b0d7de929858948d1b26407ca443f04154"
   },
   "visual": {
     "identity": {
@@ -2941,6 +2941,11 @@
             "extension": "http://www.cidoc-crm.org/extensions/crmarchaeo/AP21i_is_contained_in",
             "subject": "source",
             "extension_when": {
+              "source_node_class": [
+                "SeriesOfVirtualSpecialFindUnit",
+                "SpecialFindUnit",
+                "VirtualSpecialFindUnit"
+              ],
               "target_node_class": [
                 "StratigraphicUnit"
               ]

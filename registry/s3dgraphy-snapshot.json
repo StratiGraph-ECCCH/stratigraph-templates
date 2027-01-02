@@ -1,17 +1,17 @@
 {
   "snapshot_format": 6,
-  "source": "s3dgraphy 1.6.0.dev255 as published on PyPI (wheel s3dgraphy-1.6.0.dev255-py3-none-any.whl), JSON_config of the package",
+  "source": "s3dgraphy working tree at ../s3Dgraphy/src/s3dgraphy/JSON_config",
   "taken_from": {
-    "config_dir": "s3dgraphy-1.6.0.dev255-py3-none-any.whl:s3dgraphy/JSON_config",
-    "git_commit": "290b6a27111027132290260ddefbfd5979b80772",
+    "config_dir": "../s3Dgraphy/src/s3dgraphy/JSON_config",
+    "git_commit": "683b1bfb8189fc54aac671d7273b7f9190762b4b",
     "git_dirty": false
   },
-  "taken_on": "2027-01-01",
-  "node_datamodel_version": "1.6.111",
-  "connections_version": "1.6.99",
-  "qualia_version": "1.6.42",
-  "em_ttl_version": "1.6.63",
-  "s3dgraphy_version": "1.6.0.dev255",
+  "taken_on": "2027-01-02",
+  "node_datamodel_version": "1.6.120",
+  "connections_version": "1.6.105",
+  "qualia_version": "1.6.43",
+  "em_ttl_version": "1.6.67",
+  "s3dgraphy_version": "1.6.0.dev260",
   "operations": [
     "add_node",
     "update_field",
@@ -25,6 +25,8 @@
     "AuthorAINode",
     "AuthorNode",
     "BR",
+    "COMP",
+    "COMPD",
     "CidocEntityNode",
     "CombinerNode",
     "CommentNode",
@@ -92,6 +94,8 @@
     "VSF",
     "classes",
     "s3Dgraphy_file",
+    "serCOMP",
+    "serCOMPD",
     "serSU",
     "serUSD",
     "serUSVn",
@@ -108,12 +112,14 @@
     "CombinerNode": "combiner",
     "CommentNode": "comment",
     "CommunityNode": "community",
+    "ComponentUnit": "COMP",
     "ContinuityNode": "BR",
     "DTCAcquisitionNode": "dtc_acquisition",
     "DTCDeviceNode": "dtc_device",
     "DTCProcessNode": "dtc_process",
     "DistrictNode": "district",
     "DocumentNode": "document",
+    "DocumentaryComponentUnit": "COMPD",
     "DocumentaryStratigraphicUnit": "USD",
     "EmbargoNode": "embargo",
     "EpochNode": "EpochNode",
@@ -154,6 +160,8 @@
     "ReusedSpecialFind": "RSF",
     "SampleNode": "sample",
     "SemanticShapeNode": "semantic_shape",
+    "SeriesOfComponentUnit": "serCOMP",
+    "SeriesOfDocumentaryComponentUnit": "serCOMPD",
     "SeriesOfDocumentaryStratigraphicUnit": "serUSD",
     "SeriesOfNonStructuralVirtualStratigraphicUnit": "serUSVn",
     "SeriesOfStratigraphicUnit": "serSU",
@@ -1263,6 +1271,11 @@
         "subproperty": null,
         "extension": "http://www.cidoc-crm.org/extensions/crmarchaeo/AP21i_is_contained_in",
         "extension_when": {
+          "source_node_class": [
+            "SeriesOfVirtualSpecialFindUnit",
+            "SpecialFindUnit",
+            "VirtualSpecialFindUnit"
+          ],
           "target_node_class": [
             "StratigraphicUnit"
           ]
@@ -1696,6 +1709,7 @@
     "https://w3id.org/em/ontology#DistrictRural",
     "https://w3id.org/em/ontology#DistrictUrban",
     "https://w3id.org/em/ontology#DocumentaryRepresentation",
+    "https://w3id.org/em/ontology#DocumentaryStratigraphicComponent",
     "https://w3id.org/em/ontology#DocumentaryVirtualSU",
     "https://w3id.org/em/ontology#EMGraph",
     "https://w3id.org/em/ontology#Embargo",
@@ -1748,11 +1762,14 @@
     "https://w3id.org/em/ontology#ReusedSpecialFind",
     "https://w3id.org/em/ontology#SemanticShape",
     "https://w3id.org/em/ontology#SeriesOfDocumentarySU",
+    "https://w3id.org/em/ontology#SeriesOfDocumentaryStratigraphicComponents",
     "https://w3id.org/em/ontology#SeriesOfNonStructuralVirtualSU",
     "https://w3id.org/em/ontology#SeriesOfSU",
+    "https://w3id.org/em/ontology#SeriesOfStratigraphicComponents",
     "https://w3id.org/em/ontology#SeriesOfStructuralVirtualSU",
     "https://w3id.org/em/ontology#SeriesOfVirtualSpecialFind",
     "https://w3id.org/em/ontology#SpecialFindRepresentation",
+    "https://w3id.org/em/ontology#StratigraphicComponent",
     "https://w3id.org/em/ontology#StratigraphicEvent",
     "https://w3id.org/em/ontology#StratigraphicRepresentation",
     "https://w3id.org/em/ontology#StructuralVirtualSU",
@@ -1774,6 +1791,7 @@
     "https://w3id.org/em/ontology#abuts",
     "https://w3id.org/em/ontology#aiAssistedBy",
     "https://w3id.org/em/ontology#aiAssistedField",
+    "https://w3id.org/em/ontology#aiLaunchedBy",
     "https://w3id.org/em/ontology#aiModel",
     "https://w3id.org/em/ontology#aiPromptRef",
     "https://w3id.org/em/ontology#attestedBy",
@@ -1822,6 +1840,7 @@
     "https://w3id.org/em/ontology#locator",
     "https://w3id.org/em/ontology#lodLevel",
     "https://w3id.org/em/ontology#masterKind",
+    "https://w3id.org/em/ontology#measureUnit",
     "https://w3id.org/em/ontology#membersDigest",
     "https://w3id.org/em/ontology#modelIdentifier",
     "https://w3id.org/em/ontology#modifiedAt",
@@ -1966,6 +1985,20 @@
       "value": null,
       "rdf": null
     },
+    "alt_labels": {
+      "declared_on": "CidocEntityNode",
+      "applies_to": [
+        "CidocEntityNode"
+      ],
+      "kind": "node_element",
+      "em_json": "data.alt_labels",
+      "value": null,
+      "rdf": "skos:altLabel",
+      "applies_when": {
+        "node_type": "crm:E55_Type",
+        "id": "an IRI"
+      }
+    },
     "bbox": {
       "declared_on": "ResourceNode",
       "applies_to": [
@@ -2078,6 +2111,16 @@
         "quale_accepts": "container"
       }
     },
+    "content_nature": {
+      "declared_on": "DocumentNode",
+      "applies_to": [
+        "DocumentNode"
+      ],
+      "kind": "node_element",
+      "em_json": "data.content_nature",
+      "value": "enum",
+      "rdf": null
+    },
     "crs": {
       "declared_on": "ResourceNode",
       "applies_to": [
@@ -2107,12 +2150,16 @@
     "definition": {
       "declared_on": "StratigraphicNode",
       "applies_to": [
+        "ComponentUnit",
         "ContinuityNode",
+        "DocumentaryComponentUnit",
         "DocumentaryStratigraphicUnit",
         "NegativeStratigraphicUnit",
         "NeutralStratigraphicUnit",
         "NonStructuralVirtualStratigraphicUnit",
         "ReusedSpecialFind",
+        "SeriesOfComponentUnit",
+        "SeriesOfDocumentaryComponentUnit",
         "SeriesOfDocumentaryStratigraphicUnit",
         "SeriesOfNonStructuralVirtualStratigraphicUnit",
         "SeriesOfStratigraphicUnit",
@@ -2331,6 +2378,16 @@
         "RepresentationModelNode"
       ]
     },
+    "geometry": {
+      "declared_on": "DocumentNode",
+      "applies_to": [
+        "DocumentNode"
+      ],
+      "kind": "node_element",
+      "em_json": "data.geometry",
+      "value": "enum",
+      "rdf": null
+    },
     "geometry_type": {
       "declared_on": "ResourceNode",
       "applies_to": [
@@ -2370,6 +2427,20 @@
       "em_json": "data.interpolation",
       "value": null,
       "rdf": null
+    },
+    "labels": {
+      "declared_on": "CidocEntityNode",
+      "applies_to": [
+        "CidocEntityNode"
+      ],
+      "kind": "node_element",
+      "em_json": "data.labels",
+      "value": null,
+      "rdf": "rdfs:label",
+      "applies_when": {
+        "node_type": "crm:E55_Type",
+        "id": "an IRI"
+      }
     },
     "landmark": {
       "declared_on": "ExtractorNode",
@@ -2695,12 +2766,16 @@
     "record_status": {
       "declared_on": "StratigraphicNode",
       "applies_to": [
+        "ComponentUnit",
         "ContinuityNode",
+        "DocumentaryComponentUnit",
         "DocumentaryStratigraphicUnit",
         "NegativeStratigraphicUnit",
         "NeutralStratigraphicUnit",
         "NonStructuralVirtualStratigraphicUnit",
         "ReusedSpecialFind",
+        "SeriesOfComponentUnit",
+        "SeriesOfDocumentaryComponentUnit",
         "SeriesOfDocumentaryStratigraphicUnit",
         "SeriesOfNonStructuralVirtualStratigraphicUnit",
         "SeriesOfStratigraphicUnit",
@@ -2730,6 +2805,16 @@
       "kind": "node_element",
       "em_json": "data.refers_to",
       "value": "object",
+      "rdf": null
+    },
+    "role": {
+      "declared_on": "DocumentNode",
+      "applies_to": [
+        "DocumentNode"
+      ],
+      "kind": "node_element",
+      "em_json": "data.role",
+      "value": "enum",
       "rdf": null
     },
     "scale": {
@@ -2851,12 +2936,16 @@
     "unnumbered": {
       "declared_on": "StratigraphicNode",
       "applies_to": [
+        "ComponentUnit",
         "ContinuityNode",
+        "DocumentaryComponentUnit",
         "DocumentaryStratigraphicUnit",
         "NegativeStratigraphicUnit",
         "NeutralStratigraphicUnit",
         "NonStructuralVirtualStratigraphicUnit",
         "ReusedSpecialFind",
+        "SeriesOfComponentUnit",
+        "SeriesOfDocumentaryComponentUnit",
         "SeriesOfDocumentaryStratigraphicUnit",
         "SeriesOfNonStructuralVirtualStratigraphicUnit",
         "SeriesOfStratigraphicUnit",
@@ -2986,6 +3075,20 @@
         }
       }
     },
+    "version": {
+      "declared_on": "CidocEntityNode",
+      "applies_to": [
+        "CidocEntityNode"
+      ],
+      "kind": "node_element",
+      "em_json": "data.version",
+      "value": null,
+      "rdf": null,
+      "applies_when": {
+        "node_type": "crm:E55_Type",
+        "id": "an IRI"
+      }
+    },
     "vertical_exaggeration": {
       "declared_on": "LandscapeSurfaceNode",
       "applies_to": [
@@ -2995,6 +3098,20 @@
       "em_json": "data.vertical_exaggeration",
       "value": null,
       "rdf": null
+    },
+    "vocabulary": {
+      "declared_on": "CidocEntityNode",
+      "applies_to": [
+        "CidocEntityNode"
+      ],
+      "kind": "node_element",
+      "em_json": "data.vocabulary",
+      "value": null,
+      "rdf": null,
+      "applies_when": {
+        "node_type": "crm:E55_Type",
+        "id": "an IRI"
+      }
     },
     "z_field": {
       "declared_on": "ResourceNode",
@@ -3018,53 +3135,53 @@
     }
   },
   "datamodel": {
-    "digest": "sha256:9c43542160bfdd030e176beb7d56216c25033be2b8cc2092ea04160740d5cf81",
+    "digest": "sha256:a4a12d87655da4f83d3105d3ecf811178c1f31966d69ff125b0b5c597aa12592",
     "versions": {
-      "nodes": "1.6.111",
-      "node_registry": "1.6.111",
-      "connections": "1.6.99",
-      "visual_rules": "1.6.79",
-      "qualia": "1.6.42",
-      "translations": "1.54"
+      "nodes": "1.6.120",
+      "node_registry": "1.6.120",
+      "connections": "1.6.105",
+      "visual_rules": "1.6.82",
+      "qualia": "1.6.43",
+      "translations": "1.56"
     },
     "digests": {
-      "nodes": "sha256:6d75c9704f59e9922ae4ccb13e759bac6e46ecbbe7626c5fa70b6ecae1eda91e",
-      "node_registry": "sha256:5a8f26b743a5bb16b4a1aca0d99b1fddae566dc96ef3d33ff51a34dbd82a5825",
-      "connections": "sha256:f9d7e0493ac7aa633e6bfa47f84d9dcf68dbcfcd0ad95f0eda460374178fcd6b",
-      "visual_rules": "sha256:4b115233e91096f8c53aea350e8a64ac31cdf9c11992bf122216e4c1deed63ea",
-      "qualia": "sha256:483afb3b9e89fae5fbd89183479768ce12f45f001bd8d3699c0630f300058a27",
-      "translations": "sha256:cc22880e3de2b4f347411d15c580d199b37d6f185c1c1cb63851255106f75cf0"
+      "nodes": "sha256:e27ce74f8fca78b9023fb78b31e5c264ec37f5981d77496dc37545eb94de2cef",
+      "node_registry": "sha256:c43de919e81aab23fdfdd38af5541a16c8cd69560284a114dad78739e50774e3",
+      "connections": "sha256:977c615a20cbc5e092cc81dcdfa05e2a168bf085adbfa5867367ce48700c5b15",
+      "visual_rules": "sha256:ad2e3ee87758070b984be9e80cea6ff30099f68545d5d910137e9ae485a683e8",
+      "qualia": "sha256:c9aa5104003311d0c098e52bde8f2127d5d7f9182703cd91da78e6ad10cfdf71",
+      "translations": "sha256:efe6436eafa391813e1817908179544fd9b00ec2a3fd73fa00601a90430bc5da"
     },
     "files": {
       "nodes": {
         "file": "s3Dgraphy_node_datamodel.json",
-        "digest": "sha256:6d75c9704f59e9922ae4ccb13e759bac6e46ecbbe7626c5fa70b6ecae1eda91e",
-        "version": "1.6.111"
+        "digest": "sha256:e27ce74f8fca78b9023fb78b31e5c264ec37f5981d77496dc37545eb94de2cef",
+        "version": "1.6.120"
       },
       "node_registry": {
         "file": "node_registry.generated.json",
-        "digest": "sha256:5a8f26b743a5bb16b4a1aca0d99b1fddae566dc96ef3d33ff51a34dbd82a5825",
-        "version": "1.6.111"
+        "digest": "sha256:c43de919e81aab23fdfdd38af5541a16c8cd69560284a114dad78739e50774e3",
+        "version": "1.6.120"
       },
       "connections": {
         "file": "s3Dgraphy_connections_datamodel.json",
-        "digest": "sha256:f9d7e0493ac7aa633e6bfa47f84d9dcf68dbcfcd0ad95f0eda460374178fcd6b",
-        "version": "1.6.99"
+        "digest": "sha256:977c615a20cbc5e092cc81dcdfa05e2a168bf085adbfa5867367ce48700c5b15",
+        "version": "1.6.105"
       },
       "visual_rules": {
         "file": "em_visual_rules.json",
-        "digest": "sha256:4b115233e91096f8c53aea350e8a64ac31cdf9c11992bf122216e4c1deed63ea",
-        "version": "1.6.79"
+        "digest": "sha256:ad2e3ee87758070b984be9e80cea6ff30099f68545d5d910137e9ae485a683e8",
+        "version": "1.6.82"
       },
       "qualia": {
         "file": "em_qualia_types.json",
-        "digest": "sha256:483afb3b9e89fae5fbd89183479768ce12f45f001bd8d3699c0630f300058a27",
-        "version": "1.6.42"
+        "digest": "sha256:c9aa5104003311d0c098e52bde8f2127d5d7f9182703cd91da78e6ad10cfdf71",
+        "version": "1.6.43"
       },
       "translations": {
         "file": "datamodel_translations.json",
-        "digest": "sha256:cc22880e3de2b4f347411d15c580d199b37d6f185c1c1cb63851255106f75cf0",
-        "version": "1.54"
+        "digest": "sha256:efe6436eafa391813e1817908179544fd9b00ec2a3fd73fa00601a90430bc5da",
+        "version": "1.56"
       }
     }
   }

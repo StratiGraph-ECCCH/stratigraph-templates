@@ -45,7 +45,7 @@ def test_iccd_la_natura_scrive_la_qualia_del_datamodel(iccd, reg):
     # definizione), 5.0.0 (COLORE, le letture umida e asciutta) e 6.0.0
     # (CAMPIONATURE, i campioni) e 6.0.1 (em-place-level 0.2.0) e 6.0.2 (qualia
     # della dev253) la tengono
-    assert iccd.version == "6.0.2"
+    assert iccd.version == "6.0.3"
     f = _field(iccd, "formazione_natura")
     assert f.graph.verdict == "property" and f.graph.qualia == "origin_type"
     assert not f.graph.property_name
@@ -64,9 +64,9 @@ def test_iccd_le_versioni_vecchie_restano_e_dicono_ancora_formation_mode():
     prop = old["recipe"]["fields"]["formazione_natura"]["property"]
     assert prop == {"property_type": "formation_mode", "registered_qualia": False}
     index = json.loads((DIST / "index.json").read_text(encoding="utf-8"))["schede"]["iccd-us-2021"]
-    assert index["latest"] == "6.0.2"
+    assert index["latest"] == "6.0.3"
     assert {"1.0.0", "1.0.1", "1.0.2", "2.0.0", "2.0.1", "3.0.0", "4.0.0", "4.1.0",
-            "5.0.0", "6.0.0", "6.0.1", "6.0.2"} <= set(index["versions"])
+            "5.0.0", "6.0.0", "6.0.1", "6.0.2", "6.0.3"} <= set(index["versions"])
 
 
 @pytest.mark.parametrize("fid,qualia,scheme", [

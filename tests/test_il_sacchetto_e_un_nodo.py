@@ -120,7 +120,7 @@ def test_the_place_stays_on_the_unit(bag_c):
 # ── the find sheet ───────────────────────────────────────────────────────────
 
 def test_the_find_is_taken_out_of_its_bag(find, find_c, reg):
-    assert find.version == "1.1.1"  # 1.1.0 the minor; 1.1.1 (dev253 qualia) the patch on it
+    assert find.version == "1.1.2"  # 1.1.0 the minor; 1.1.1 (dev253 qualia) the patch on it
     assert _said(find, reg) == ""
     e = find_c["recipe"]["fields"]["dal_sacchetto"]
     assert e["verdict"] == "node"
@@ -150,8 +150,8 @@ def test_the_published_versions_are_untouched():
     index = json.loads((ROOT / "dist/schede/index.json").read_text(encoding="utf-8"))
     assert index["schede"][BAG]["latest"] == "1.2.2"
     assert {"1.1.0", "1.2.0", "1.2.1", "1.2.2"} <= set(index["schede"][BAG]["versions"])
-    assert index["schede"][FIND]["latest"] == "1.1.1"
-    assert {"1.0.1", "1.1.0", "1.1.1"} <= set(index["schede"][FIND]["versions"])
+    assert index["schede"][FIND]["latest"] == "1.1.2"
+    assert {"1.0.1", "1.1.0", "1.1.1", "1.1.2"} <= set(index["schede"][FIND]["versions"])
 
 
 # ── what is refused ──────────────────────────────────────────────────────────

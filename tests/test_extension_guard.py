@@ -31,6 +31,10 @@ USD_CLASSES = ["DocumentaryStratigraphicUnit", "SeriesOfDocumentaryStratigraphic
 DOC_FIELDS = ("piante", "prospetti", "sezioni", "fotografie")
 
 
+SPECIAL_FIND_CLASSES = ["SeriesOfVirtualSpecialFindUnit", "SpecialFindUnit",
+                        "VirtualSpecialFindUnit"]  # dev259: the special-find units join the guard
+
+
 def _minimal():
     return yaml.safe_load((Path(__file__).parent / "fixtures" / "minimal.yaml").read_text())
 
@@ -70,6 +74,7 @@ def test_the_snapshot_records_the_guard(reg):
     assert rdf["extension"] == DERIVED
     assert rdf["extension_when"] == {"source_node_class": USD_CLASSES}
     assert reg.edges["is_part_of"]["rdf"]["extension_when"] == {
+        "source_node_class": SPECIAL_FIND_CLASSES,
         "target_node_class": ["StratigraphicUnit"]}
     # an unconditional extension records no guard
     assert reg.edges["has_author"]["rdf"]["extension"] and \
@@ -90,7 +95,8 @@ def test_iccd_us_carries_ap21i_with_its_guard(reg, vocab):
     doc = compile_template(find_template("iccd-us-2021"), reg, vocab)
     rdf = doc["recipe"]["fields"]["riferimenti_tabelle_materiali"]["edge"]["rdf"]
     assert rdf["extension"] == AP21I
-    assert rdf["extension_when"] == {"target_node_class": ["StratigraphicUnit"]}
+    assert rdf["extension_when"] == {"source_node_class": SPECIAL_FIND_CLASSES,
+                                     "target_node_class": ["StratigraphicUnit"]}
 
 
 def test_a_usd_sheet_carries_derived_from_document(tmp_path, reg, vocab):
